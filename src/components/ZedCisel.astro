@@ -67,6 +67,12 @@ const n = (s: string) => nbsp(s, locale);
   .zed-cta { margin: 22px 0 0; font-size: 17px; }
 
   @media (max-width: 980px) { .zed-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  /* Zkušební varianta pro náhled: na telefonu se pole posouvají vodorovně (adresa s ?zed=vodorovne).
+     Slouží jen k porovnání délky úvodu; po Davidově rozhodnutí se buď stane výchozí, nebo se smaže. */
+  @media (max-width: 640px) {
+    .zed--vodorovne .zed-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin-inline: calc(var(--pad) * -1); padding: 0 var(--pad) 12px; }
+    .zed--vodorovne .zed-pole { flex: 0 0 84%; scroll-snap-align: center; }
+  }
   @media (max-width: 640px) {
     .zed-grid { grid-template-columns: minmax(0, 1fr); }
     .zed-cislo { font-size: 26px; }
@@ -75,3 +81,8 @@ const n = (s: string) => nbsp(s, locale);
     .zed-pole--pointa { padding: 19px 19px; }
   }
 </style>
+
+<script is:inline>
+  // Zkušební varianta zdi pro náhled, viz poznámka ve stylech.
+  if (new URLSearchParams(location.search).get('zed') === 'vodorovne') document.querySelectorAll('.zed').forEach(function (z) { z.classList.add('zed--vodorovne'); });
+</script>
