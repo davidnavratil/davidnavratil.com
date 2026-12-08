@@ -3,86 +3,24 @@ import Base from '../layouts/Base.astro';
 ---
 
 <Base title="404 · Stránka nenalezena | David Navrátil" description="Tato stránka neexistuje nebo byla přesunuta.">
-  <section class="error-page">
-    <div class="error-code">404</div>
-    <h1>Stránka nenalezena</h1>
-    <p>Tato stránka neexistuje nebo byla přesunuta.</p>
-    <div class="error-links">
-      <a href="/" class="error-primary">Zpět na úvod</a>
-      <a href="/analyses/" class="error-secondary">Analýzy</a>
+  <section class="chyba">
+    <div class="wrap">
+      <p class="cislo chyba-cislo" aria-hidden="true"><b>404</b></p>
+      <h1>Stránka nenalezena</h1>
+      <p class="chyba-text">Tato stránka neexistuje nebo byla přesunuta.</p>
+      <div class="chyba-odkazy">
+        <a href="/" class="btn btn--point">Zpět na úvod</a>
+        <a href="/megatrendy/" class="btn btn--ghost">Megatrendy</a>
+        <a href="/analyses/" class="btn btn--ghost">Analýzy</a>
+      </div>
     </div>
   </section>
 </Base>
 
 <style>
-  .error-page {
-    min-height: 60vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 2rem;
-    padding-top: calc(80px + var(--space-xl));
-  }
-
-  .error-code {
-    font-family: var(--font-serif);
-    font-size: clamp(4rem, 12vw, 7rem);
-    font-weight: 700;
-    letter-spacing: -0.04em;
-    background: var(--gradient-accent);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    line-height: 1;
-    margin-bottom: 1rem;
-  }
-
-  h1 {
-    font-family: var(--font-serif);
-    font-size: 1.5rem;
-    font-weight: 600;
-    margin-bottom: 0.75rem;
-  }
-
-  p {
-    color: var(--color-muted);
-    line-height: 1.6;
-    margin-bottom: 2rem;
-  }
-
-  .error-links {
-    display: flex;
-    gap: 1rem;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-
-  .error-links a {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    padding: 0.6rem 1.4rem;
-    border-radius: 8px;
-    font-size: 0.9rem;
-    font-weight: 600;
-    text-decoration: none;
-    transition: transform 0.2s, box-shadow 0.2s;
-  }
-
-  .error-links a:hover {
-    transform: translateY(-1px);
-  }
-
-  .error-primary {
-    background: var(--color-accent-bg);
-    color: #fff;
-  }
-
-  .error-secondary {
-    background: var(--color-surface);
-    color: var(--color-text);
-    border: 1px solid var(--color-border);
-  }
+  .chyba { min-height: 70vh; display: flex; align-items: center; padding: calc(76px + 48px) 0 72px; background: var(--c-bg); }
+  .chyba-cislo { margin: 0 0 8px; font-size: clamp(96px, 18vw, 200px); color: var(--c-point); }
+  .chyba h1 { font-size: clamp(38px, 4.6vw, 64px); }
+  .chyba-text { margin: 16px 0 28px; font-size: 19px; color: var(--c-muted); }
+  .chyba-odkazy { display: flex; flex-wrap: wrap; gap: 14px; }
 </style>

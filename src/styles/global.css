@@ -37,43 +37,8 @@
   --c-ink-muted: #4A5A66; /* tlumený text na světlém */
   --c-ink-line: rgba(13, 36, 54, 0.25);
 
-  /* Přechodné názvy ze starého vzhledu. Ukazují na novou paletu, aby se stránky daly stavět,
-     dokud se komponenty (krok 2) a podstránky z obsah/ (krok 3) nepřepíšou. Potom se smažou. */
-  --font-serif: var(--font-display);
-  --font-sans: var(--font-body);
-  --font-mono: 'SF Mono', 'Fira Code', 'Consolas', monospace;
-  --color-bg: var(--c-bg);
-  --color-surface: var(--c-bg-2);
-  --color-surface-elevated: var(--c-bg-3);
-  --color-text: var(--c-text);
-  --color-text-secondary: var(--c-muted);
-  --color-accent: var(--c-data);
-  --color-accent-bg: var(--c-data-on-light);
-  --color-accent-hover: var(--c-text);
-  --color-accent-glow: rgba(103, 232, 249, 0.10);
-  --color-border: var(--c-line);
-  --color-muted: var(--c-muted);
-  --color-navy: var(--c-caption);
-  --color-olive: var(--c-muted);
-  --color-section-tag: var(--c-data);
-  --color-band: var(--c-bg-2);
-  --gradient-hero: linear-gradient(var(--c-bg), var(--c-bg));
-  --gradient-accent: linear-gradient(var(--c-data-on-light), var(--c-data-on-light));
-  --gradient-card: linear-gradient(var(--c-bg-2), var(--c-bg-2));
-  --gradient-glow: none;
-
   --max-width: 1240px;                  /* šířka obsahu včetně okrajů */
   --pad: clamp(20px, 4vw, 40px);        /* boční okraj obsahu */
-  --space-xs: 0.5rem;
-  --space-sm: 1rem;
-  --space-md: 1.5rem;
-  --space-lg: 2.5rem;
-  --space-xl: 4rem;
-  --space-2xl: 4.5rem;
-  --space-3xl: 5.5rem;
-
-  --radius: 0;
-  --radius-lg: 0;
 }
 
 /* ===== Base ===== */
