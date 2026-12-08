@@ -1,32 +1,45 @@
 ---
 // VYGENEROVÁNO z ../megatrendy.astro skriptem obsah/en/gen_stranky.py: needitovat ručně,
 // změny dělat v české obálce a v tabulce ve skriptu.
-// Vlajková loď webu: katalog „Megatrendy a nejistoty“ (celá mapa vazeb, animace, wow čísla, ukázka rozcestí)
-// a pod ním webové analýzy a newsletter. Obsah je v src/data/megatrendy.html (generuje ho gen_mega.py
-// z katalogu a ze stránky /prednasky); mapa se vytváří z 02_katalog/db/katalog.json (gen_mapa.py).
-import '@fontsource/fraunces/400-italic.css';
-import '@fontsource/fraunces/500.css';
+// Stránka katalogu „Megatrendy a nejistoty“. Pořadí bloků: úvod se čtyřmi počty, mapa, všechny síly podle svazků,
+// zeď čísel, karty čísel, jak katalog funguje, příklad rozcestí, film, oranžový pruh s pozvánkou.
+// Texty a mapa jsou v src/data/megatrendy*.html a vyrábí je obsah/vyrob.sh (obsah/mega/gen_mega.py a gen_mapa.py
+// z katalogu). Tato obálka se upravuje ručně: skládá díly dohromady, vkládá zeď čísel a film
+// a dosazuje počty z katalogu (značky [[sily]], [[vazby]] a další, viz src/i18n/utils.ts).
 import '../../styles/pr.css';
 import Base from '../../layouts/Base.astro';
-import AnalysesSection from '../../components/AnalysesSection.astro';
+import ZedCisel from '../../components/ZedCisel.astro';
 import uvod from '../../data/en/megatrendy-uvod.html?raw';
 import obsah from '../../data/en/megatrendy.html?raw';
+import pocty from '../../data/katalog-pocty.json';
+import { dosad, cislaSablonou } from '../../i18n/utils';
+
+const locale = Astro.currentLocale;
+const d = (text: string) => dosad(text, locale);
+const [mapa, stred, konec] = cislaSablonou(d(obsah)).split(/<!--ZED-->|<!--FILM-->/);
 ---
 
-<Base title="Megatrends and uncertainties: a map of 76 forces to 2031 | David Navrátil" description="A catalogue of 40 trends and 36 uncertainties looking ahead to 2031: what is happening to money, work, technology and the state, and how we will know we are wrong. Every number has a source." image="/images/og/en-megatrendy.jpg">
-  <Fragment set:html={uvod} />
-  <Fragment set:html={obsah} />
-  <div class="pr-after"><AnalysesSection /></div>
-  <p class="pr-nl"><b>Peníze, procenta a&nbsp;prosperita</b> (Money, Percentages and Prosperity): my newsletter on the economy, technology and the state, in Czech. <a href="https://davidnavratil.substack.com/subscribe" target="_blank" rel="noopener">Subscribe free&nbsp;<span aria-hidden="true">→</span></a></p>
+<Base title={d('Megatrends and uncertainties: a map of [[sily]] forces to 2031 | David Navrátil')} description={d('A catalogue of [[trendy]] trends and [[nejistoty]] uncertainties looking ahead to 2031: what is happening to money, work, technology and the state, and how we will know we are wrong. Every number has a source.')} image="/images/og/en-megatrendy.jpg">
+  <Fragment set:html={d(uvod)} />
+  <Fragment set:html={mapa} />
+  <ZedCisel href="#mapa" />
+  <Fragment set:html={stred} />
+  <Fragment set:html={konec} />
+  {/* Kolik trendů a nejistot má která oblast: čte to animace „pole karet“. */}
+  <script type="application/json" id="katalog-oblasti" set:html={JSON.stringify(pocty.oblasti)} />
 </Base>
 
 <script is:inline>
 
     'use strict';
-    // Animace v sekci Metoda: 76 karet katalogu se z pěti oblastí rozdělí na „co víme“ a dvě budoucnosti; rozcestí zůstane stát.
+    // Animace v sekci Metoda: karty katalogu se z pěti oblastí rozdělí na „co víme“ a dvě budoucnosti; rozcestí zůstane stát.
     (function () {
       const W = 560, H = 380, st = document.getElementById('pole-stage'); if (!st) return;
-      const obl = [['Society', 13, 9], ['Economy', 8, 9], ['Technology', 10, 7], ['Regulation and politics', 3, 9], ['Climate and resources', 6, 2]];
+      // Kolik trendů a nejistot má která oblast, dodává stránka z katalogu (prvek #katalog-oblasti); názvy sloupců jsou tady.
+      const popisky = ['Society', 'Economy', 'Technology', 'Regulation and politics', 'Climate and resources'];
+      const zdroj = document.getElementById('katalog-oblasti'); if (!zdroj) return;
+      const obl = JSON.parse(zdroj.textContent).map((o, k) => [popisky[k], o[1], o[2]]);
+      const nT = obl.reduce((s, o) => s + o[1], 0), nN = obl.reduce((s, o) => s + o[2], 0);
       let seed = 20261121; const R = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
       for (let i = 0; i < 5; i++) R();
       const items = []; obl.forEach(([n, t, u], k) => { for (let i = 0; i < t; i++) items.push({k, typ: 't', i}); for (let i = 0; i < u; i++) items.push({k, typ: 'n', i: t + i}); });
@@ -35,18 +48,18 @@ import obsah from '../../data/en/megatrendy.html?raw';
       const el = (cls, css, txt) => { const e = document.createElement('div'); e.className = cls; e.style.cssText = css; if (txt) e.textContent = txt; st.appendChild(e); return e; };
       const line = (x1, y1, x2, y2, c) => { const L = Math.hypot(x2 - x1, y2 - y1), a = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI;
         el('pole-line cC', `left:${x1}px;top:${y1}px;width:${L}px;background:${c};transform:rotate(${a}deg)`); };
-      line(20, H * 0.76, fx, fy, 'rgba(245,241,232,.35)'); line(fx, fy, W - 24, fy - H * 0.38, 'rgba(141,212,203,.6)'); line(fx, fy, W - 24, fy + H * 0.38, 'rgba(224,149,75,.6)');
+      line(20, H * 0.76, fx, fy, 'rgba(238,243,247,.35)'); line(fx, fy, W - 24, fy - H * 0.38, 'rgba(103,232,249,.6)'); line(fx, fy, W - 24, fy + H * 0.38, 'rgba(255,138,31,.6)');
       obl.forEach(([n], k) => el('pole-lab cB', `left:${colW * k + 3}px;width:${colW - 6}px;top:${base + 14}px`, n));
-      el('cC', `position:absolute;left:${fx - 8}px;top:${fy - 8}px;width:16px;height:16px;border-radius:50%;background:#e0954b;box-shadow:0 0 0 7px rgba(224,149,75,.18)`);
-      el('pole-lab cC', `left:${fx - 190}px;top:${fy - 64}px;width:170px;text-align:right;color:#e0954b;font-weight:600`, 'crossroads: the data decide');
-      el('pole-lab cC', `left:${W - 170}px;top:${fy - H * 0.38 - 32}px;width:150px;text-align:right;color:#8dd4cb;font-weight:600`, 'future A');
-      el('pole-lab cC', `left:${W - 170}px;top:${fy + H * 0.38 + 12}px;width:150px;text-align:right;color:#e0954b;font-weight:600`, 'future B');
+      el('cC', `position:absolute;left:${fx - 8}px;top:${fy - 8}px;width:16px;height:16px;border-radius:50%;background:#FF8A1F;box-shadow:0 0 0 7px rgba(255,138,31,.18)`);
+      el('pole-lab cC', `left:${fx - 190}px;top:${fy - 64}px;width:170px;text-align:right;color:#FF8A1F;font-weight:600`, 'crossroads: the data decide');
+      el('pole-lab cC', `left:${W - 170}px;top:${fy - H * 0.38 - 32}px;width:150px;text-align:right;color:#67E8F9;font-weight:600`, 'future A');
+      el('pole-lab cC', `left:${W - 170}px;top:${fy + H * 0.38 + 12}px;width:150px;text-align:right;color:#FF8A1F;font-weight:600`, 'future B');
       items.forEach(it => {
-        const col = it.i % 3, row = Math.floor(it.i / 3);
-        const bx = colW * it.k + colW / 2 + (col - 1) * step - 6, by = base - row * step;
+        const col = it.i % 4, row = Math.floor(it.i / 4);
+        const bx = colW * it.k + colW / 2 + (col - 1.5) * step - 6, by = base - row * step;
         let cx, cy, up = false;
-        if (it.typ === 't') { const s = ti++ / 39; cx = 24 + s * (fx - 50); cy = H * 0.76 - s * (H * 0.76 - fy) + (R() - 0.5) * 22; }
-        else { up = ui % 2 === 0; const s = Math.floor(ui / 2) / 17; ui++; cx = fx + 18 + s * (W - fx - 50); cy = fy + (up ? -1 : 1) * s * (H * 0.38) + (R() - 0.5) * 12; }
+        if (it.typ === 't') { const s = ti++ / Math.max(1, nT - 1); cx = 24 + s * (fx - 50); cy = H * 0.76 - s * (H * 0.76 - fy) + (R() - 0.5) * 22; }
+        else { up = ui % 2 === 0; const s = Math.floor(ui / 2) / Math.max(1, Math.ceil(nN / 2) - 1); ui++; cx = fx + 18 + s * (W - fx - 50); cy = fy + (up ? -1 : 1) * s * (H * 0.38) + (R() - 0.5) * 12; }
         el('pd ' + it.typ + (up ? ' up' : ''), `--bx:${bx.toFixed(0)}px;--by:${by.toFixed(0)}px;--cx:${cx.toFixed(0)}px;--cy:${cy.toFixed(0)}px;animation-delay:-${(R() * 0.5).toFixed(2)}s`);
       });
       const box = st.parentElement;

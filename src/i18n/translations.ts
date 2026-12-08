@@ -264,7 +264,7 @@ export const translations = {
     // Hero
     'hero.greeting': 'David Navrátil',
     'hero.role': 'Chief Economist \u00b7 Analyst \u00b7 Speaker',
-    'hero.eyebrow': 'Interactive analyses of geopolitics, economics and technology risks',
+    'hero.eyebrow': 'Megatrends and Uncertainties catalogue',
     'hero.title': 'A map for a world that stopped',
     'hero.cta.map': 'Explore the map',
     'hero.cta.invite': 'Book a talk',
@@ -276,7 +276,7 @@ export const translations = {
     'motion.start': 'Start motion',
     'hero.title.1': 'Understanding a world',
     'hero.title.2': 'that is changing.',
-    'hero.sub': 'I look for structure in the chaos of polycrisis. I build interactive analyses at the intersection of megatrends, geopolitical risks and global bottlenecks, from AI to supply chains to the future of Europe. Not to make the world look simpler, but to make decisions possible.',
+    'hero.sub': 'Ageing, artificial intelligence, expensive energy and war are usually discussed one at a time. Companies and households meet them all at once. So I draw them on a single map. In the catalogue every force has numbers with a source, and for every uncertainty it is set in advance how I will know I am wrong.',
     'hero.identity': '<strong>Chief Economist at Česká spořitelna</strong>, author of the newsletter Money, rates &\u00a0prosperity',
     'hero.cta.primary': 'Explore analyses',
     'hero.cta.secondary': 'Subscribe to newsletter',
@@ -286,11 +286,11 @@ export const translations = {
     'doors.explore.title': 'Megatrends and analyses',
     'doors.explore.text': 'A map of {sily} forces to 2031 and interactive analyses where you can move the numbers yourself.',
     'doors.invite.kicker': 'Invite',
-    'doors.invite.title': 'Speaking',
+    'doors.invite.title': 'Talks and leadership sessions',
     'doors.invite.text': 'A keynote for a full hall, or a session with the leadership team around one table. Bio, photos and an introduction for the host are ready.',
     'doors.read.kicker': 'Read',
     'doors.read.title': 'Newsletter',
-    'doors.read.text': 'Money, rates & prosperity: the connections before they become headlines.',
+    'doors.read.text': 'Peníze, procenta a prosperita (Money, rates & prosperity): free by e-mail, in Czech.',
 
     // Trust bar
     'trust.label': 'In the media',
@@ -314,10 +314,10 @@ export const translations = {
     'metrics.articles.label': 'articles &\u00a0analyses',
 
     // Analyses section
-    'analyses.title': 'Not opinions. Orientation.',
+    'analyses.title': 'Analyses where you move the numbers yourself',
     'analyses.open': 'Open the analysis',
     'analyses.soon': 'Coming soon',
-    'analyses.subtitle': 'Each analysis connects data, scenarios and visual logic. Not to impress. But to think with.',
+    'analyses.subtitle': 'Each one starts with a question raised by events and ends with what to watch next.',
     'analyses.opportunity-threat.title': 'Opportunity or threat: how the brain switches under pressure',
     'analyses.opportunity-threat.desc': 'The same situation can trigger performance mobilisation or defensive rigidity. An interactive analysis of the neurobiology, physiology and cognitive consequences of challenge/threat framing, backed by meta-analytic data.',
     'analyses.opportunity-threat.why': 'The difference between challenge and threat isn\u2019t in the situation. It\u2019s in the mind.',
@@ -408,7 +408,7 @@ export const translations = {
     'return.item3.desc': 'From geopolitics through supply chains to the Czech economy and corporate decision-making.',
 
     // Speaking section
-    'speaking.title': 'On stage and at the table with leadership',
+    'speaking.title': 'On stage and at one table with the leadership team',
     'speaking.organisers': 'Materials for organisers and press',
     'speaking.desc': 'At a conference I usually have 40 to 60\u00a0minutes, with a leadership team 2 to 3\u00a0hours. In the hall I show the forces that will change your industry by 2031. At the table we also turn them into scenarios and pick the numbers that tell you it is time to change the plan.',
     'speaking.cta': 'Talks and sessions in detail',
@@ -426,10 +426,10 @@ export const translations = {
     'about.photo.alt': 'David Navrátil on a terrace, with Prague’s Pankrác district behind him',
     'about.stat1': 'more than\u00a0<b>50</b> talks a year',
     'about.stat2': 'more than\u00a0<b>15</b> years of economic commentary in the media',
-    'about.lead': 'Chief Economist at Česká spořitelna (Erste Group) and Head of Strategic Research\u00a0&\u00a0Insight.',
-    'about.text': 'I\'m Chief Economist at Česká spořitelna and lead the Strategic Research\u00a0&\u00a0Insight team. I focus on how the economy changes under pressure from technology, geopolitics, demographics and institutions.',
-    'about.text2': 'I don\'t write to add another opinion to the cycle. I\'m interested in where reality breaks: in supply chains, energy prices, investor psychology and how states and companies respond to uncertainty.',
-    'about.text3': 'That\'s why, beyond writing, I build interactive analyses. Some things can only be understood when you can move the pieces yourself.',
+    'about.lead': 'I started at the Czech National Bank; today I lead the economists at Česká spořitelna',
+    'about.text': 'Since 2008 I have led the Economic and Strategic Research team at Česká spořitelna. My long-term interest is how technology, geopolitics, demography and institutions change the economy.',
+    'about.text2': 'What interests me most is where things really get stuck: in supply chains, in energy prices, in how people decide about money, and in how states and companies respond to uncertainty.',
+    'about.text3': 'That is why, beyond writing, I build interactive analyses. Some things you only understand once you can move them yourself.',
     'about.pillar1.title': 'Interactive analyses',
     'about.pillar1.desc': 'Simulators, visualisations and risk maps that help explore complex problems.',
     'about.pillar2.title': 'Newsletter',
@@ -444,29 +444,29 @@ export const translations = {
     'about.credentials.speaking': 'Corporate keynotes and conference speaking',
 
     // Newsletter CTA
-    'newsletter.title': 'A newsletter for people who want to connect the dots before they become headlines',
-    'newsletter.desc': 'Macroeconomics, geopolitics, technology and social trends. Connected so they create clarity, not more noise.',
-    'newsletter.value1': 'new analyses and scenarios',
+    'newsletter.title': 'Money, rates &amp;\u00a0<span class="pasek">prosperity</span>',
+    'newsletter.desc': 'My newsletter, written in Czech, on what is happening to the economy, technology and the state, and what it means for you.',
+    'newsletter.value1': 'one topic, one text, no news round-up',
     'newsletter.value2': 'broader context for current events',
-    'newsletter.value3': 'interpretation, not wire service rewrites',
-    'newsletter.value4': 'spotting signals in the noise',
-    'newsletter.value5': 'essays',
+    'newsletter.value3': 'essays that do not fit into one sentence on social media',
+    'newsletter.value4': '',
+    'newsletter.value5': '',
     'newsletter.cta': 'Subscribe for free',
     'newsletter.placeholder': 'Your email',
     'newsletter.subscribe': 'Subscribe',
-    'newsletter.note': 'Free to start. Then you\'ll know if it\'s worth coming back to.',
+    'newsletter.note': 'Free. You can unsubscribe with one click.',
     'newsletter.bridge.title': 'This is the public layer. The deeper work goes to your inbox.',
     'newsletter.bridge.text': 'The website hosts tools and selected analyses. The newsletter delivers broader context, interpretation and writing that can\'t be compressed into a social media post.',
 
     // Latest articles
     'articles.title': 'From recent issues',
-    'articles.subtitle': 'What recently went out to subscribers',
+    'articles.subtitle': 'What recently went out by e-mail (in Czech)',
     'articles.cta': 'All articles on Substack',
     'articles.read': 'Read on Substack',
 
     // Contact
-    'contact.title': 'Let\'s collaborate',
-    'contact.desc': 'Need a tailored analysis, interactive tool or a keynote? Get in touch.',
+    'contact.title': 'Write to me',
+    'contact.desc': 'A conference invitation, a session with your leadership team, a question from a newsroom: tell me what it is about and by when. I will reply by e-mail.',
     'contact.email': 'Email',
     'contact.newsletter': 'Newsletter',
     'contact.linkedin': 'LinkedIn',
@@ -498,8 +498,8 @@ export const translations = {
     'archive.newsletter.cta': 'Subscribe to newsletter',
 
     // Meta
-    'meta.title': 'David Navrátil · interactive analyses of geopolitics and economics',
-    'meta.description': 'Interactive analyses turning macroeconomic chaos, geopolitical risks and global bottlenecks into clear scenarios and better decisions.',
+    'meta.title': 'David Navrátil · megatrends, uncertainties and interactive analyses',
+    'meta.description': 'The Megatrends and Uncertainties catalogue, interactive analyses and talks by David Navrátil, Chief Economist of Česká spořitelna: {sily} forces to 2031, every number with a source.',
   },
 } as const;
 

@@ -135,10 +135,34 @@ def vytahni(raw):
 
 def preloz(raw, sl):
     p = rozbor(raw); chybi = []; zmeny = []
+    # Počet sil u svazku (<span>8</span>) se mění s katalogem. Slovník proto stačí mít s jakýmkoli počtem:
+    # když přesný úsek chybí, hledá se shoda bez ohledu na číslo a do překladu se dosadí číslo aktuální.
+    POCET = re.compile(r'<span>\d+</span>')
+    bez_poctu = {POCET.sub('<span>#</span>', k): v for k, v in sl.items() if v and POCET.search(k)}
+    # Nasprejované slovo v titulku je obrázek s rozměry, které se při nové výrobě spreje mění. Ve slovníku proto
+    # stojí jen značka: v českém klíči {SPREJ}, v překladu {SPREJ:název obrázku} (viz obsah/sprej/slova.json).
+    SPREJ = re.compile(r'<span class="sprej".*?<img[^>]*></span>')
+    def sprej_en(cs_znacky, text):
+        m = re.search(r'\{SPREJ:([\w-]+)\}', text)
+        if not m:
+            return text
+        import os
+        r = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'src', 'data', 'sprej.json'), encoding='utf8'))[m.group(1)]
+        em = re.search(r'font-size:([\d.]+)em', cs_znacky).group(1)
+        znacky = ('<span class="sprej" data-text="%s" style="font-size:%sem;--sirka:%sem;--pod:%sem;--pomer:%s / %s"><span class="sr-only">%s</span>'
+                  '<img src="/images/sprej/%s.webp" alt="" aria-hidden="true" width="%s" height="%s" decoding="async"></span>'
+                  % (r['text'], em, r['sirka_em'], r['pod_ucarim_em'], r['sirka_px'], r['vyska_px'], r['text'], m.group(1), r['sirka_px'], r['vyska_px']))
+        return text.replace(m.group(0), znacky)
     def tr(t):
         kk = klic(t)
         if kk in sl and sl[kk]:
             return sl[kk]
+        ms = SPREJ.search(kk)
+        if ms and SPREJ.sub('{SPREJ}', kk) in sl:
+            return sprej_en(ms.group(0), sl[SPREJ.sub('{SPREJ}', kk)])
+        m = POCET.search(kk)
+        if m and POCET.sub('<span>#</span>', kk) in bez_poctu:
+            return POCET.sub(m.group(0), bez_poctu[POCET.sub('<span>#</span>', kk)])
         chybi.append(kk); return t
     for a, b, t in p.useky + p.volne:
         zmeny.append((a, b, tr(t)))
@@ -178,6 +202,6 @@ if __name__ == '__main__':
         open(sys.argv[4], 'w', encoding='utf8').write(out)
         if chybi:
             sys.stderr.write('Chybí překlad (%d úseků) pro %s:\n' % (len(chybi), sys.argv[2]))
-            for c in chybi[:40]:
-                sys.stderr.write('  ' + c[:140] + '\n')
+            for c in chybi:
+                sys.stderr.write('  ' + c + '\n')
             sys.exit(2)
