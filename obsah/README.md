@@ -27,7 +27,8 @@ Soubory v `src/data/` jsou výstup: když je upravíš ručně, další běh `vy
 | `video/scenar.json`, `gen_film_data.py` | čísla z filmu a jejich zdroje pod přehrávačem | `src/data/film-cisla.json` |
 | `video/render.py`, `prekryvy.js` | výroba původního filmu z listopadu 2026; s dnešním scénářem už nefunguje. Film verze v3 se vyrábí v `keynote-library/video/film-web-2026-12-08/` | nikam |
 | `sprej/vyrob.mjs`, `sprej/slova.json` | nasprejovaná slova v titulcích jako obrázky | `public/images/sprej/`, `src/data/sprej.json` |
-| `kontrola/mer.mjs`, `kontrola/kontrast.mjs` | měření postaveného webu (šířky, písmo, dotykové plochy, odkazy, kontrast na fotkách) | jen výpis |
+| `kontrola/*.mjs` | kontroly postaveného webu: `mer` (šířky, písmo, dotykové plochy, odkazy), `kontrast` (text na fotkách), `klavesnice` (rámečky a menu), `hlavicky` (pravidla zabezpečení), `vykon` (váha úvodu a Lighthouse), `formulare` (odeslání proti napodobenému serveru) | jen výpis |
+| `og/vyrob.mjs` | obrázky pro sdílení 1200 × 630 | `public/images/og/`, `public/og-image.*` |
 | `astro/src/scripts_pr_animace.js`, `mega/mapa.js` | skripty animace a mapy, vkládají se do stránky | /megatrendy |
 | `mega/pr_extra.css` | doplňkové styly starého vzhledu; od 8. 12. 2026 se nepoužívají, vzhled je celý v `src/styles/pr.css` | nikam |
 
