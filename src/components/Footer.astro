@@ -6,12 +6,9 @@ const year = new Date().getFullYear();
 ---
 
 <footer class="footer">
-  <div class="container footer-inner">
-    <div class="footer-left">
-      <a href={Astro.currentLocale === 'en' ? '/en/' : '/'} class="footer-mark">David Navrátil</a>
-      <p>&copy; {year}</p>
-    </div>
-    <div class="footer-links">
+  <div class="wrap footer-inner">
+    <span class="footer-left"><a href={Astro.currentLocale === 'en' ? '/en/' : '/'} class="footer-mark">David Navrátil</a>&copy; {year}</span>
+    <nav class="footer-links" aria-label={Astro.currentLocale === 'en' ? 'Footer' : 'Patička'}>
       {Astro.currentLocale === 'en' ? (
         <>
           <a href="/en/megatrendy/">Megatrends</a>
@@ -27,61 +24,23 @@ const year = new Date().getFullYear();
           <a href="/analyses/">Analýzy</a>
           <a href="/prednasky/">Přednášky</a>
           <a href="/pro-poradatele/">Pro pořadatele a&nbsp;novináře</a>
-          <a href="/#about">O mně</a>
+          <a href="/#about">O&nbsp;mně</a>
           <a href="/#contact">Kontakt</a>
         </>
       )}
       <a href="https://davidnavratil.substack.com" target="_blank" rel="noopener">Substack</a>
       <a href="https://www.linkedin.com/in/david-navratil/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
+    </nav>
+    <p class="footer-note">{t('footer.disclaimer')}</p>
   </div>
 </footer>
 
 <style>
-  .footer {
-    padding: var(--space-lg) 0;
-    border-top: 1px solid var(--color-border);
-    margin-top: var(--space-xl);
-  }
-  .footer-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .footer-left {
-    display: flex;
-    align-items: baseline;
-    gap: 0.75rem;
-  }
-  .footer-mark {
-    font-family: var(--font-serif);
-    font-size: 1.05rem;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-    color: var(--color-text);
-    text-decoration: none;
-  }
-  .footer-mark:hover { color: var(--color-accent); }
-  .footer-left p {
-    font-size: 0.85rem;
-    color: var(--color-muted);
-  }
-  .footer-links {
-    display: flex;
-    gap: var(--space-md);
-  }
-  .footer-links a {
-    font-size: 0.85rem;
-    color: var(--color-muted);
-    transition: color 0.2s;
-  }
-  .footer-links a:hover {
-    color: var(--color-accent);
-  }
-
-  @media (max-width: 640px) {
-    .footer-inner { flex-direction: column; gap: var(--space-sm); }
-  }
-  .footer-links { flex-wrap: wrap; row-gap: 0.4rem; min-width: 0; }
-  @media (max-width: 640px) { .footer-inner { flex-direction: column; align-items: flex-start; gap: 1rem; } }
+  .footer { background: var(--c-bg-3); border-top: 1px solid var(--c-line-soft); color: var(--c-muted); font-size: 16px; }
+  .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 30px; padding-block: 30px; }
+  .footer-mark { font: 700 22px/1 var(--font-display); color: var(--c-text); text-decoration: none; margin-right: 14px; display: inline-flex; align-items: center; min-height: 44px; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 0 22px; }
+  .footer-links a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: var(--c-muted); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  .footer-links a:hover, .footer-mark:hover { color: var(--c-data); }
+  .footer-note { flex: 1 1 100%; margin: 0; font-size: 15px; }
 </style>

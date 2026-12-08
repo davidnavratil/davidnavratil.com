@@ -19,23 +19,42 @@ Soubory v `src/data/` jsou výstup: když je upravíš ručně, další běh `vy
 | `trim_prednasky.py` | zkrátí /prednasky (2 karty místo 8, krátký blok o katalogu, tlačítko na mobilu) | `src/data/prednasky.html` |
 | `doplnky.py` | pozdější ruční doplňky (odkaz na /pro-poradatele) | `src/data/prednasky.html` |
 | `mega/gen_mega.py` | stránka /megatrendy: hero, mapa, čísla, metoda | `src/data/megatrendy.html`, `megatrendy-uvod.html` |
-| `mega/gen_mapa.py`, `mega/mapa.json` | kruhová mapa 76 sil a 276 vazeb; veřejné názvy sil jsou přímo ve skriptu | mapa na /megatrendy |
+| `mega/gen_mapa.py`, `mega/mapa.json` | kruhová mapa sil a vazeb; veřejné názvy sil jsou přímo ve skriptu | mapa na /megatrendy |
+| `mega/vety_navrh.json` | veřejné názvy a věty nových nebo přejmenovaných sil, které čekají na Davidovo schválení | mapa na /megatrendy |
+| `pocty.py` | počty z katalogu (síly, trendy, nejistoty, vazby, použitá tvrzení, datum stavu) a malá mapa pro úvod | `src/data/katalog-pocty.json`, `mapa-hero.svg` |
 | `mega/vety_verejne.json`, `vety_zdroje.json` | jednověté popisy sil a jejich zdroje v detailu mapy | mapa na /megatrendy |
 | `mega/gen_poradatele.py` | bio ve třech délkách, úvod pro moderátora, technika | `src/data/pro-poradatele.html` |
 | `video/scenar.json`, `gen_film_data.py` | čísla z filmu a jejich zdroje pod přehrávačem | `src/data/film-cisla.json` |
-| `video/render.py`, `prekryvy.js` | výroba samotného filmu (jen pro dokumentaci, `vyrob.sh` ho nespouští) | `public/video/` |
+| `video/render.py`, `prekryvy.js` | výroba původního filmu z listopadu 2026; s dnešním scénářem už nefunguje. Film verze v3 se vyrábí v `keynote-library/video/film-web-2026-12-08/` | nikam |
+| `sprej/vyrob.mjs`, `sprej/slova.json` | nasprejovaná slova v titulcích jako obrázky | `public/images/sprej/`, `src/data/sprej.json` |
+| `kontrola/*.mjs` | kontroly postaveného webu: `mer` (šířky, písmo, dotykové plochy, odkazy), `kontrast` (text na fotkách), `klavesnice` (rámečky a menu), `hlavicky` (pravidla zabezpečení), `vykon` (váha úvodu a Lighthouse), `formulare` (odeslání proti napodobenému serveru) | jen výpis |
+| `og/vyrob.mjs` | obrázky pro sdílení 1200 × 630 | `public/images/og/`, `public/og-image.*` |
 | `astro/src/scripts_pr_animace.js`, `mega/mapa.js` | skripty animace a mapy, vkládají se do stránky | /megatrendy |
-| `mega/pr_extra.css` | doplňkové styly; jsou už ručně sloučené do `src/styles/pr.css` | jen pro dokumentaci |
+| `mega/pr_extra.css` | doplňkové styly starého vzhledu; od 8. 12. 2026 se nepoužívají, vzhled je celý v `src/styles/pr.css` | nikam |
 
 Ručně (mimo generátor) se upravují: obálky stránek `src/pages/prednasky.astro`, `megatrendy.astro`,
 `pro-poradatele.astro`, styly `src/styles/pr.css`, menu a patička v `src/components/`.
 
+## Počty z katalogu se nepíšou ručně
+
+Kolik je sil, trendů, nejistot, vazeb a použitých tvrzení a ke kterému dni katalog je, se na webu nikde nepíše číslem.
+V textech stojí značky `[[sily]]`, `[[trendy]]`, `[[nejistoty]]`, `[[vazby]]`, `[[tvrzeni]]`, `[[stav]]` a `[[z_sily]]`
+(číslo i s předložkou, tedy „z 85“ nebo „ze 76“). Hodnoty za ně dosadí stránka při stavbě webu
+ze `src/data/katalog-pocty.json`. Ten soubor vyrábí `vyrob.sh` z výtahu katalogu.
+
+Když se katalog změní:
+
+1. `python3 obsah/mega/vytah_mapa.py` udělá nový výtah do `obsah/mega/mapa.json`. Vypíše i nesrovnalosti svazků.
+2. `bash obsah/vyrob.sh`. Když v katalogu přibyla síla bez veřejné věty nebo se některá přejmenovala, skript skončí chybou
+   a řekne, které síly to jsou. Jejich veřejný název a větu doplň do `mega/vety_navrh.json` a nech schválit.
+3. `npm run build` a kontrola: `node obsah/kontrola/mer.mjs`.
+
 ## Na co pozor
 
-- **Čísla jsou z katalogu Megatrendy a nejistoty, stav 21. 11. 2026** (karta 41,9 °C: říjnová data ČSÚ, tvrzení expiruje 31. 1. 2027).
-  Katalog je v `~/pracovni/megatrends`. Když se tam změní číslo, které je na webu, je potřeba ho přepsat i tady.
-- **`mega/mapa.json` je výtah z `megatrends/02_katalog/db/katalog.json` k 21. 11. 2026** (jen aktivní faktory).
-  Skript, který výtah dělal, se nedochoval; při změně katalogu (nový faktor, nová vazba) je potřeba ho napsat znovu.
+- **Čísla v kartách na /megatrendy a /prednasky jsou z katalogu Megatrendy a nejistoty** (karta 41,9 °C: říjnová data ČSÚ, tvrzení expiruje 31. 1. 2027).
+  Katalog je v `~/pracovni/megatrends`. Když se tam změní číslo, které je v kartě na webu, je potřeba ho přepsat v `navrh.html`.
+- **Síla se na mapě řadí do svazku podle seznamu členů svazku.** Když v něm chybí, vezme se svazek uvedený na kartě síly.
+  Síla bez svazku skončí ve skupině „Bez svazku“.
 - Pravidla textů: bez dlouhých pomlček, nezlomitelné mezery dělá `final_nbsp.py`, zdroj na webu nejmenuje banku
   jako autora katalogu, interní názvy sil zůstávají jen v katalogu.
 - Skripty běží v dočasné kopii této složky, takže `obsah/` zůstává čistá.

@@ -1,0 +1,38 @@
+{
+ "sily": 85,
+ "trendy": 43,
+ "nejistoty": 42,
+ "vazby": 355,
+ "svazky": 11,
+ "verze": "2026-12-05",
+ "tvrzeni_pouzita": 2485,
+ "vyhled": 2031,
+ "oblasti": [
+  [
+   "Společnost",
+   16,
+   10
+  ],
+  [
+   "Ekonomika",
+   8,
+   9
+  ],
+  [
+   "Technologie",
+   10,
+   8
+  ],
+  [
+   "Regulace a politika",
+   3,
+   12
+  ],
+  [
+   "Fyzický svět",
+   6,
+   3
+  ]
+ ],
+ "neschvalene": []
+}

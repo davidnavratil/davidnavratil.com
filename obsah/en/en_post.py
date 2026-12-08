@@ -27,9 +27,20 @@ ZDROJE = {
 "ČHMÚ, Ročenka klimatologie 2024": "Czech Hydrometeorological Institute, Climatology Yearbook 2024",
 "ČSSZ, Statistická ročenka 2024; do roku 2017 všechny důvody zániku, od roku 2018 jen úmrtí": "Czech Social Security Administration, Statistical Yearbook 2024; up to 2017 all reasons for ending, from 2018 deaths only",
 "ČSÚ, 31. 3. 2026": "Czech Statistical Office, 31 Mar 2026",
+"ECB, šetření o financích a spotřebě domácností (HFCS) 2023": "ECB, Household Finance and Consumption Survey (HFCS) 2023",
+"Federal Register, 90 FR 4544, leden 2025": "Federal Register, 90 FR 4544, January 2025",
+"C. Binder, Journal of Money, Credit and Banking, 2021; Evropská komise, Zpráva o právním státu 2026": "C. Binder, Journal of Money, Credit and Banking, 2021; European Commission, 2026 Rule of Law Report",
+"Eurostat, EU-SILC 2025; OECD, 2025": "Eurostat, EU-SILC 2025; OECD, 2025",
+"NKÚ, kontrolní akce 17/05": "Czech Supreme Audit Office, audit 17/05",
+"Edelman Trust Barometer 2026 (průzkum PR agentury, bez Česka)": "Edelman Trust Barometer 2026 (a PR agency survey, Czechia not included)",
+"IDEA při CERGE-EI, studie 3/2025": "IDEA at CERGE-EI, Study 3/2025",
+"Ministerstvo zdravotnictví a NMS, Zpráva o hazardním hraní v České republice 2026": "Czech Ministry of Health and the National Monitoring Centre, Report on Gambling in the Czech Republic 2026",
+"MMF, 2026; Evropská komise, State aid Scoreboard 2025": "IMF, 2026; European Commission, State aid Scoreboard 2025",
+"World Nuclear Industry Status Report 2026; Evropská komise, rozhodnutí C/2026/2825": "World Nuclear Industry Status Report 2026; European Commission, decision C/2026/2825",
 "ČSÚ, 31. 3. 2026; Eurostat, projekce obyvatelstva": "Czech Statistical Office, 31 Mar 2026; Eurostat, population projections",
 }
 TYP = {"trend": "trend", "nejistota": "uncertainty"}
+BEZ_NBSP = {k.replace('\u00a0', ' '): v for k, v in ZDROJE.items()}
 
 d = sys.argv[1]
 p = d + '/pro-poradatele.html'
@@ -48,7 +59,8 @@ D = json.loads(m.group(2)); chybi = set()
 for f in D['f'].values():
     f['t'] = TYP[f['t']]
     if f.get('z'):
-        if f['z'] in ZDROJE: f['z'] = ZDROJE[f['z']]
+        z = f['z'].replace('\u00a0', ' ')   # nezlomitelné mezery z české sazby se při hledání překladu neberou v úvahu
+        if z in BEZ_NBSP: f['z'] = BEZ_NBSP[z]
         else: chybi.add(f['z'])
 if chybi:
     print('Chybí překlad zdroje:', *chybi, sep='\n  '); sys.exit(2)

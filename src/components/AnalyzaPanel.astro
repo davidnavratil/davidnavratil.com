@@ -1,0 +1,53 @@
+---
+// Tmavý panel karty analýzy, společný pro úvodní stránku i seznam analýz.
+// S obálkou (src/data/obalky.ts a fotka v public/images/obalky/) ukáže číslo z obálky a větu.
+// Bez obálky ukáže pointu analýzy (text "why"); název analýzy je pak jen jednou pod panelem.
+import { useTranslations } from '../i18n/utils';
+import { getObalky } from '../data/obalky';
+import type { Analysis } from '../data/analyses';
+
+interface Props { a: Analysis; hlavni?: boolean }
+const { a, hlavni = false } = Astro.props;
+const t = useTranslations(Astro.currentLocale);
+const c = getObalky(Astro.currentLocale)[a.key];
+/** Číslo z obálky rozdělené na číslice (šablonové písmo) a zbytek (titulkové písmo). */
+const m = c ? c.n.match(/^(\d[\d,.]*)\s*(.*)$/) : null;
+const cislo = m ? m[1] : '';
+const zbytek = c ? (m ? m[2] : c.n) : '';
+---
+<div class:list={['karta-panel', { 'karta-panel--hlavni': hlavni }]}>
+  {c && <img src={`/images/obalky/${a.key}.jpg`} alt="" loading="lazy" decoding="async" width="900" height="600" />}
+  <div class="karta-prechod" aria-hidden="true"></div>
+  <div class="karta-panel-text">
+    {c ? (
+      <>
+        <p class:list={['cislo', 'karta-cislo', { 'karta-cislo--slovo': !cislo }]}>{cislo && <b>{cislo}</b>}{cislo && zbytek ? ' ' : ''}{zbytek}</p>
+        <p class="karta-veta">{c.t}</p>
+      </>
+    ) : (
+      <p class="karta-pointa">{t(`analyses.${a.key}.why` as any)}</p>
+    )}
+  </div>
+</div>
+
+<style>
+  .karta-panel { position: relative; height: 230px; overflow: hidden; background: var(--c-bg); color: var(--c-text); }
+  .karta-panel--hlavni { flex: 1 1 380px; height: auto; min-height: 360px; }
+  .karta-panel img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.5); }
+  .karta-prechod { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,36,54,.25) 0%, rgba(13,36,54,.82) 42%, rgba(13,36,54,.96) 100%); }
+  .karta-panel-text { position: absolute; left: 24px; right: 24px; bottom: 18px; }
+  .karta-panel--hlavni .karta-panel-text { left: 30px; right: 30px; bottom: 26px; }
+  .karta-cislo { margin: 0; font-size: 32px; color: var(--c-text); }
+  .karta-cislo :global(b) { font-size: 72px; }
+  .karta-cislo--slovo { font-size: 38px; }
+  .karta-panel--hlavni .karta-cislo { font-size: 44px; color: var(--c-point); }
+  .karta-panel--hlavni .karta-cislo :global(b) { font-size: 112px; }
+  .karta-veta { margin: 4px 0 0; font-size: 16px; color: var(--c-text); }
+  .karta-panel--hlavni .karta-veta { margin-top: 8px; font-size: 19px; }
+  .karta-pointa { margin: 0; font: 700 26px/1.12 var(--font-display); color: var(--c-text); }
+
+  @media (max-width: 640px) {
+    .karta-panel--hlavni { min-height: 280px; }
+    .karta-panel--hlavni .karta-cislo :global(b) { font-size: 88px; }
+  }
+</style>

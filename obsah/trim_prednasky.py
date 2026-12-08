@@ -16,7 +16,7 @@ h=open(p,encoding='utf8').read()
 a=h.index('<div class="method-layout">'); b=h.index('</section>',a)
 m=re.search(r'<ol class="principles">.*?</ol>',h[a:b],re.S); assert m
 kratky=('<div class="method-short">\n          '+m.group(0)+'\n        </div>\n        '
- '<p class="method-more"><a href="/megatrendy/">Celá mapa 76&nbsp;sil a&nbsp;příklad jednoho rozcestí <span aria-hidden="true">→</span></a></p>\n      </div>\n    ')
+ '<p class="method-more"><a href="/megatrendy/">Celá mapa [[sily]]&nbsp;sil a&nbsp;příklad jednoho rozcestí <span aria-hidden="true">→</span></a></p>\n      </div>\n    ')
 h=h[:a]+kratky+h[b:]
 assert 'pole-panel' not in h and 'fork-ex' not in h
 # Na mobilu zůstává po opuštění úvodu dole tlačítko k poptávce (schová se u formuláře).

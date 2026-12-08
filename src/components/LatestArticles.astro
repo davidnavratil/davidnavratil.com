@@ -108,160 +108,45 @@ articles = formatArticles(rawArticles, Astro.currentLocale);
 ---
 
 {articles.length > 0 && (
-  <section class="latest-articles container" id="articles">
-    <div class="articles-header reveal">
-      <div class="section-tag">
-        {t('articles.subtitle')}
+  <section class="vydani pruh--mensi" id="articles">
+    <div class="wrap">
+      <h2>{t('articles.title')}</h2>
+      <p class="vydani-lead">{t('articles.subtitle')}</p>
+      <div class="vydani-grid">
+        {articles.slice(0, 6).map((article) => (
+          <a href={article.link} target="_blank" rel="noopener" class="vydani-karta">
+            {/* Náhled ze Substacku tónovaný do palety: méně barev a tmavý modrý překryv. */}
+            <span class="vydani-nahled">{article.image && <img src={article.image} alt="" loading="lazy" decoding="async" width="400" height="220" />}</span>
+            <span class="vydani-telo">
+              <time class="vydani-datum">{article.date}</time>
+              <span class="vydani-nazev">{article.title}</span>
+              <span class="vydani-popis">{article.description}</span>
+              <span class="vydani-cist" aria-hidden="true">{t('articles.read')}</span>
+            </span>
+          </a>
+        ))}
       </div>
-      <h2 set:html={t('articles.title')} />
-    </div>
-    <div class="articles-grid reveal">
-      {articles.slice(0, 6).map((article) => (
-        <a href={article.link} target="_blank" rel="noopener" class="article-card">
-          {article.image && (
-            <div class="article-image">
-              <img src={article.image} alt="" loading="lazy" width="400" height="220" />
-            </div>
-          )}
-          <div class="article-body">
-          <time class="article-date">{article.date}</time>
-          <h3 class="article-title">{article.title}</h3>
-          <p class="article-desc">{article.description}</p>
-          <span class="article-link">
-            {t('articles.read')}
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-          </span>
-          </div>
-        </a>
-      ))}
-    </div>
-    <div class="articles-footer reveal">
-      <a href="https://davidnavratil.substack.com" target="_blank" rel="noopener" class="articles-all">
-        {t('articles.cta')}
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
+      <p class="vydani-vse"><a class="tlink" href="https://davidnavratil.substack.com" target="_blank" rel="noopener">{t('articles.cta')}</a></p>
     </div>
   </section>
 )}
 
 <style>
-  .latest-articles {
-    margin-bottom: var(--space-2xl);
-  }
-  .articles-header {
-    margin-bottom: var(--space-lg);
-  }
-  .section-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.8rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--color-section-tag);
-    margin-bottom: var(--space-xs);
-  }
-  .articles-header h2 {
-    font-family: var(--font-serif);
-    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
-    color: var(--color-text);
-    line-height: 1.3;
-  }
-  .articles-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: var(--space-md);
-    margin-bottom: var(--space-lg);
-  }
-  .article-card {
-    display: flex;
-    flex-direction: column;
-    border-radius: var(--radius);
-    background: var(--color-surface);
-    border: 1px solid var(--color-border);
-    text-decoration: none;
-    overflow: hidden;
-    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-  }
-  .article-card:hover {
-    transform: translateY(-2px);
-    border-color: var(--color-accent);
-    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
-  }
-  .article-image {
-    aspect-ratio: 16/9;
-    overflow: hidden;
-    background: var(--color-band);
-  }
-  .article-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.3s ease;
-  }
-  .article-card:hover .article-image img {
-    transform: scale(1.03);
-  }
-  .article-body {
-    padding: var(--space-md);
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-  }
-  .article-date {
-    font-size: 0.78rem;
-    color: var(--color-muted);
-    margin-bottom: 0.4rem;
-  }
-  .article-title {
-    font-family: var(--font-serif);
-    font-size: 1.05rem;
-    font-weight: 600;
-    color: var(--color-text);
-    line-height: 1.4;
-    margin-bottom: 0.5rem;
-  }
-  .article-desc {
-    font-size: 0.88rem;
-    color: var(--color-text-secondary);
-    line-height: 1.55;
-    flex-grow: 1;
-    margin-bottom: 0.75rem;
-  }
-  .article-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.3rem;
-    font-size: 0.82rem;
-    font-weight: 600;
-    color: var(--color-accent);
-  }
-  .articles-footer {
-    text-align: center;
-  }
-  .articles-all {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--color-accent);
-    text-decoration: none;
-    transition: color 0.2s;
-  }
-  .articles-all:hover {
-    color: var(--color-accent-hover);
-  }
-
-  @media (max-width: 640px) {
-    .article-card:nth-child(n + 4) { display: none; }
-    .articles-grid {
-      grid-template-columns: 1fr;
-    }
-    .article-card {
-      padding: var(--space-sm);
-    }
-  }
+  .vydani { background: var(--c-bg); }
+  .vydani h2 { font-size: clamp(34px, 3.8vw, 52px); margin-bottom: 8px; }
+  .vydani-lead { margin: 0 0 26px; color: var(--c-muted); }
+  .vydani-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .vydani-karta { min-width: 0; display: flex; flex-direction: column; text-decoration: none; color: var(--c-text); background: var(--c-bg-2); border: 1px solid rgba(159,178,194,.28); }
+  .vydani-karta:hover { border-color: var(--c-data); color: var(--c-text); }
+  .vydani-nahled { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; background: #173C58; overflow: hidden; }
+  .vydani-nahled img { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(.55); }
+  .vydani-nahled::after { content: ''; position: absolute; inset: 0; background: rgba(13,36,54,.3); }
+  .vydani-telo { display: flex; flex-direction: column; gap: 8px; padding: 20px 22px 22px; flex: 1; }
+  .vydani-datum { color: var(--c-muted); font-size: 16px; }
+  .vydani-nazev { font: 700 28px/1.1 var(--font-display); }
+  .vydani-popis { color: var(--c-muted); font-size: 17px; }
+  .vydani-cist { margin-top: auto; padding-top: 8px; color: var(--c-data); font-weight: 600; }
+  .vydani-vse { margin: 24px 0 0; }
+  @media (max-width: 980px) { .vydani-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .vydani-grid { grid-template-columns: minmax(0, 1fr); } }
 </style>

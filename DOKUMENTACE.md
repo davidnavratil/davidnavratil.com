@@ -13,6 +13,76 @@ Editorská analytická platforma hlavního ekonoma České spořitelny. Interakt
 
 ---
 
+## Vzhled od prosince 2026: směr 5, Modrý antracit
+
+Tahle kapitola platí pro obal webu: úvod, Megatrendy, Přednášky, Pro pořadatele, seznam analýz a stránku 404, česky i anglicky.
+Starší kapitoly níže (Design systém, Chronologie) popisují předchozí krémový vzhled a zůstávají jen jako historie.
+Zadání přestavby: `~/pracovni/keynote-library/_design/web-2026-12-08/ZADANI-CLAUDE-CODE.md`. Pravidla identity:
+`~/pracovni/.claude/skills/distribuce/references/vizualni-identita.md`.
+
+### Co kde změnit
+
+| Chci změnit | Kde | Jak |
+|---|---|---|
+| barvu nebo písmo | `src/styles/global.css`, blok „Barvy a písma“ nahoře | Přepsat hodnotu proměnné, například `--c-point` (oranžová). Jinde se barvy nepíšou. |
+| číslo na zdi čísel | `src/data/zed-cisel.json` | Každé pole má číslo po částech, větu, krátký a plný zdroj a datum `zkontrolovat_do`. Česky i anglicky. |
+| text na úvodní stránce | `src/i18n/translations.ts` | Česká část nahoře, anglická dole, stejné klíče. |
+| text na Megatrendech, Přednáškách, Pro pořadatele | složka `obsah/` | Viz `obsah/README.md`. Pak `bash obsah/vyrob.sh`. |
+| počty sil, trendů, nejistot, vazeb | nikde ručně | Berou se z katalogu. Postup je v `obsah/README.md`, kapitola „Počty z katalogu se nepíšou ručně“. |
+| seznam analýz | `src/data/analyses.ts`, obálky v `src/data/obalky.ts` | Karta bez obálky ukáže tmavý panel s pointou analýzy. |
+| nasprejované slovo v titulku | `obsah/sprej/slova.json` | Přidat nebo přepsat slovo a spustit `node obsah/sprej/vyrob.mjs`. Vzniknou obrázky v `public/images/sprej/`. |
+| obrázky pro sdílení | `obsah/og/vyrob.mjs`, pole `OBRAZKY` | Přepsat text a spustit `node obsah/og/vyrob.mjs`. |
+| film | `public/video/` a `obsah/video/scenar.json` | Film se vyrábí v `~/pracovni/keynote-library/video/film-web-2026-12-08/`. Scénář sem zkopírovat, aby seznam čísel pod filmem odpovídal. |
+
+### Postup při každé změně
+
+1. Udělat změnu podle tabulky.
+2. Postavit web: `npm run build`.
+3. Pustit kontroly (každá vypíše „bez nálezů“, nebo řekne, co je špatně):
+   - `node obsah/kontrola/mer.mjs` (šířky, nejmenší písmo, dotykové plochy, odkazy)
+   - `node obsah/kontrola/kontrast.mjs` (čitelnost textu na fotkách)
+   - `node obsah/kontrola/klavesnice.mjs` (ovládání klávesnicí)
+   - `node obsah/kontrola/hlavicky.mjs` (pravidla zabezpečení nic neblokují)
+   - `node obsah/kontrola/formulare.mjs` (formuláře odešlou správná pole)
+   - `node obsah/kontrola/vykon.mjs` (váha úvodu a Lighthouse, trvá několik minut)
+4. Prohlédnout náhled. V aplikaci Claude: náhled `davidnavratil.com-nahled` (adresa http://localhost:4322, ukazuje poslední stavbu).
+5. Commit. **Push do větve `main` web do minuty nasadí.** Práce ve vlastní větvi se nenasazuje.
+
+### Jak vrátit web k podobě před přestavbou
+
+Před přestavbou vznikla v gitu značka `pred-smer5-2026-12-08`. Návrat má dvě cesty:
+
+- vrátit slučovací commit: `git revert -m 1 <slučovací commit>` a `git push origin main`, nebo
+- nasadit značku: `git checkout -B main pred-smer5-2026-12-08` a push do `main` (přepíše historii větve, proto jen po domluvě).
+
+Server dostane předchozí podobu při další stavbě, zhruba do minuty.
+
+### Podrobnosti
+
+- **Písma** (Barlow, Barlow Condensed, Saira Stencil One) leží na serveru webu, z Googlu se nic nenačítá. Načítá je `src/layouts/Base.astro`.
+  Šablonové písmo je jen pro hlavní čísla a jen pro číslice.
+- **Přepínač světlého a tmavého režimu je zrušený.** Web má jeden vzhled: tmavý podklad a světlé pruhy v barvě oceli.
+- **Pohyb v úvodu:** video v podkladu se načte až po zobrazení stránky a jen na širší obrazovce. Mapa se otáčí jednou za 240 sekund.
+  Tlačítko „Zastavit pohyb“ zastaví obojí. Kdo má v systému nastavený omezený pohyb, nedostane ani jedno.
+- **Zeď čísel se sama neskrývá.** Datum `zkontrolovat_do` u každého pole říká, do kdy je potřeba číslo ověřit.
+  Hlídání těch dat zatím není napojené na týdenní kontrolu, je to úkol k dodělání.
+- **Zkušební varianta zdi pro telefon:** adresa s `?zed=vodorovne` přepne pole na vodorovné posouvání. Čeká na rozhodnutí, která varianta zůstane.
+- **Jediný cizí zdroj na webu** jsou náhledy článků ze Substacku na úvodní stránce (`substackcdn.com`) a měření návštěvnosti Plausible.
+- **Hlavičky zabezpečení** jsou v `server/snippets/security-headers.conf`. Skript `scripts/update-csp.mjs` je při nasazení nahraje na server.
+  Ručně ho pouštět jen s `--dry-run`, jinak zapisuje na živý server.
+
+### Co zůstalo ve starém vzhledu (podklad pro druhou vlnu)
+
+- **Jednotlivé analýzy** pod `/analyses/<název>/`: Potravinový šok, Rýn, Výzva nebo ohrožení, Index silnějších regionů, Cesta nafty,
+  simulátor Hormuzu, Katar, Když se zavře brána, Hormuz živě. Mají krémový podklad, písma Fraunces a Inter a vlastní hlavičku a patičku.
+- **Šablona nových analýz** `~/pracovni/analysis-starter-template` včetně sdílené vrstvy značky.
+- **Sdílené styly analýz** `public/shared/brand.css` (kopie se rozdávají do projektů analýz).
+- **Obrázky pro sdílení jednotlivých analýz** (každá analýza má vlastní).
+- **Staré soubory, které obal webu už nepoužívá, ale zůstaly na místě,** protože na ně můžou odkazovat analýzy nebo starší odkazy zvenku:
+  `public/images/david-*.jpg` a `.webp`, `public/images/preview-*.png` a `.jpg`. Před smazáním ověřit na serveru.
+- **Starý nástroj na výrobu filmu** `obsah/video/render.py` a `obsah/video/prekryvy.js`: s dnešním scénářem a bez písma Fraunces nefunguje. Lze smazat.
+- **Styly starého vzhledu podstránek** `obsah/mega/pr_extra.css` a blok stylů uvnitř `obsah/navrh.html`: nepoužívají se. Lze smazat.
+
 ## Architektura
 
 ### Adresářová struktura
@@ -76,7 +146,7 @@ HomePage.astro je tenký orchestrátor, který importuje 10 sekcí v pořadí:
 8. **SpeakingSection** — nadpis, popis, 3 mini-case příklady, foto galerie
 9. **ContactSection** — Formspree formulář v tmavé kartě
 
-### Design systém
+### Design systém (předchozí krémový vzhled, do prosince 2026)
 
 **Petrolejová editoriální paleta (Teal Editorial):**
 

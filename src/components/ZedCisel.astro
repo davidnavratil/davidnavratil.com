@@ -1,0 +1,88 @@
+---
+// Zeď čísel: devět polí 3 × 3, jedno oranžové. Stejná komponenta na úvodu i na Megatrendech.
+// Data: src/data/zed-cisel.json (číslo se mění tam). Každé pole má krátký zdroj a po rozbalení plný zdroj s odkazem.
+// Aktuálnost hlídá datum "zkontrolovat_do" v datech; pole se samo neskryje.
+import zed from '../data/zed-cisel.json';
+import { useTranslations, nbsp } from '../i18n/utils';
+
+interface Props { /** Kam vede odkaz pod zdí. Výchozí je mapa na stránce Megatrendy. */ href?: string }
+const locale = Astro.currentLocale;
+const en = locale === 'en';
+const t = useTranslations(locale);
+const { href = en ? '/en/megatrendy/#mapa' : '/megatrendy/#mapa' } = Astro.props;
+const pole = zed.pole.map((p) => ({ ...p, text: en ? p.en : p.cs }));
+const n = (s: string) => nbsp(s, locale);
+---
+
+<section class="zed pruh" aria-labelledby="zed-title">
+  <img class="zed-foto" src="/images/uvod/boure.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+  <div class="zed-shade" aria-hidden="true"></div>
+  <div class="wrap zed-in">
+    <h2 id="zed-title">{t('wall.title')}</h2>
+    <p class="zed-lead">{t('wall.lead')}</p>
+    <ul class="zed-grid">
+      {pole.map((p) => (
+        <li class:list={['zed-pole', { 'zed-pole--pointa': p.pointa }]}>
+          <p class="zed-hlava"><span class="zed-oblast">{n(p.text.oblast)}</span><span>{n(p.text.doba)}</span></p>
+          <p class="cislo zed-cislo">{p.text.cislo.map(([cast, druh]) => (druh === 'c' ? <b>{cast}</b> : n(cast)))}</p>
+          <p class="zed-veta">{n(p.text.veta)}</p>
+          <details class="zed-zdroj">
+            <summary><span class="zed-kratky">{t('wall.source')}: {n(p.text.zdroj)}</span></summary>
+            <p>{n(p.text.zdroj_plny)}{p.odkaz && <> <a href={p.odkaz} target="_blank" rel="noopener" aria-label={`${t('wall.open')}: ${p.text.oblast}`}>{t('wall.open')}</a></>}</p>
+          </details>
+        </li>
+      ))}
+    </ul>
+    <p class="zed-cta"><a class="tlink" href={href}>{t('wall.cta')}</a></p>
+  </div>
+</section>
+
+<style>
+  .zed { position: relative; overflow: hidden; background: var(--c-bg-3); }
+  .zed-foto, .zed-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .zed-foto { object-fit: cover; }
+  .zed-shade { background: rgba(8,24,38,.62); }
+  .zed-in { position: relative; }
+  .zed-lead { margin: 14px 0 30px; max-width: 34em; font-size: 19px; }
+
+  .zed-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  /* Pole má vlastní tmavou výplň, aby čísla zůstala čitelná nad fotkou */
+  .zed-pole { min-width: 0; background: rgba(10,29,44,.9); border: 1px solid var(--c-line); padding: 22px 26px; }
+  .zed-pole--pointa { border: 2px solid var(--c-point); padding: 21px 25px; }
+  .zed-hlava { margin: 0; display: flex; justify-content: space-between; gap: 12px; font-size: 16px; color: var(--c-muted); }
+  .zed-oblast { font-weight: 600; color: var(--c-data); }
+  .zed-cislo { margin: 10px 0 0; font-size: clamp(24px, 2.1vw, 30px); color: var(--c-text); overflow-wrap: anywhere; }
+  .zed-cislo :global(b) { font-size: clamp(46px, 4.3vw, 62px); }
+  .zed-pole--pointa .zed-cislo { color: var(--c-point); }
+  .zed-veta { margin: 12px 0 6px; font-size: 18px; }
+
+  .zed-zdroj { font-size: 15px; color: var(--c-muted); }
+  .zed-zdroj summary { cursor: pointer; display: flex; align-items: center; gap: 8px; min-height: 44px; list-style: none; }
+  .zed-zdroj summary::-webkit-details-marker { display: none; }
+  .zed-zdroj summary::after { content: '+'; margin-left: auto; font: 700 22px/1 var(--font-display); color: var(--c-data); }
+  .zed-zdroj[open] summary::after { content: '\2212'; }
+  .zed-zdroj summary:hover { color: var(--c-text); }
+  .zed-zdroj p { margin: 0 0 4px; color: var(--c-caption); }
+  .zed-zdroj a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+  .zed-cta { margin: 22px 0 0; font-size: 17px; }
+
+  @media (max-width: 980px) { .zed-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  /* Zkušební varianta pro náhled: na telefonu se pole posouvají vodorovně (adresa s ?zed=vodorovne).
+     Slouží jen k porovnání délky úvodu; po Davidově rozhodnutí se buď stane výchozí, nebo se smaže. */
+  @media (max-width: 640px) {
+    .zed--vodorovne .zed-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin-inline: calc(var(--pad) * -1); padding: 0 var(--pad) 12px; }
+    .zed--vodorovne .zed-pole { flex: 0 0 84%; scroll-snap-align: center; }
+  }
+  @media (max-width: 640px) {
+    .zed-grid { grid-template-columns: minmax(0, 1fr); }
+    .zed-cislo { font-size: 26px; }
+    .zed-cislo :global(b) { font-size: 52px; }
+    .zed-pole { padding: 20px 20px; }
+    .zed-pole--pointa { padding: 19px 19px; }
+  }
+</style>
+
+<script is:inline>
+  // Zkušební varianta zdi pro náhled, viz poznámka ve stylech.
+  if (new URLSearchParams(location.search).get('zed') === 'vodorovne') document.querySelectorAll('.zed').forEach(function (z) { z.classList.add('zed--vodorovne'); });
+</script>

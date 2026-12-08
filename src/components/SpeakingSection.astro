@@ -2,222 +2,52 @@
 import { useTranslations } from '../i18n/utils';
 
 const t = useTranslations(Astro.currentLocale);
+const en = Astro.currentLocale === 'en';
+const prednasky = en ? '/en/prednasky/' : '/prednasky/';
+const poradatele = en ? '/en/pro-poradatele/' : '/pro-poradatele/';
+const temata = [t('speaking.case1'), t('speaking.case2'), t('speaking.case3')];
 ---
 
-<section class="speaking band" id="speaking">
-  <div class="container">
-  <div class="speaking-layout reveal">
-    <div class="speaking-content">
-      <div class="section-tag">
-        {t('nav.speaking')}
-      </div>
+<!-- Fotka ze sálu přes celou šířku, text vlevo na ztmavené části. Pásky s tématy vedou na stránku Přednášky. -->
+<section class="pred pruh" id="speaking">
+  <img class="pred-foto" src="/images/uvod/sal.webp" alt="" loading="lazy" decoding="async" width="1086" height="724" />
+  <div class="pred-shade" aria-hidden="true"></div>
+  <div class="wrap pred-in">
+    <div class="pred-text">
       <h2 set:html={t('speaking.title')} />
-      <p class="speaking-lead" set:html={t('speaking.desc')} />
-      <div class="speaking-tags" set:html={t('speaking.tags')} />
-      <div class="speaking-cases">
-        <div class="case-item">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          <span>{t('speaking.case1')}</span>
-        </div>
-        <div class="case-item">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          <span>{t('speaking.case2')}</span>
-        </div>
-        <div class="case-item">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          <span>{t('speaking.case3')}</span>
-        </div>
-      </div>
-      <a href={Astro.currentLocale === 'en' ? '/en/prednasky/' : '/prednasky/'} class="btn-primary">
-        {t('speaking.cta')}
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-      {Astro.currentLocale === 'en'
-        ? <p class="speaking-org"><a href="/en/pro-poradatele/">Materials for organisers and press</a></p>
-        : <p class="speaking-org"><a href="/pro-poradatele/">Podklady pro pořadatele a&nbsp;novináře</a></p>}
-    </div>
-    <div class="speaking-gallery">
-      <div class="gallery-item gallery-large">
-        <img src="/images/david-keynote.webp" alt="David Navrátil přednáší v Parlamentu ČR s grafem HDP" loading="lazy" width="600" height="400" />
-      </div>
-      <div class="gallery-item gallery-small-top">
-        <img src="/images/david-data.webp" alt="David Navrátil přednáší o ekonomických datech před publikem" loading="lazy" width="400" height="300" />
-      </div>
-      <div class="gallery-item gallery-small-bottom">
-        <img src="/images/david-speaking.webp" alt="David Navrátil, close-up na konferenčním pódiu" loading="lazy" width="400" height="300" />
+      <p class="pred-lead" set:html={t('speaking.desc')} />
+      <ul class="pred-pasky">
+        {temata.map((tema) => <li><a href={`${prednasky}#temata`}>{tema}</a></li>)}
+      </ul>
+      <p class="pred-kde" set:html={t('speaking.tags')} />
+      <div class="pred-cta">
+        <a href={prednasky} class="btn btn--light">{t('speaking.cta')}</a>
+        <a href={poradatele} class="btn btn--ghost">{t('speaking.organisers')}</a>
       </div>
     </div>
-  </div>
   </div>
 </section>
 
 <style>
-  .speaking-org { margin: 0.9rem 0 0; font-size: 0.9rem; }
-  .speaking-org a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-  .section-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.8rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--color-section-tag);
-    margin-bottom: var(--space-sm);
+  .pred { position: relative; overflow: hidden; background: var(--c-bg); }
+  .pred-foto, .pred-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .pred-foto { object-fit: cover; object-position: 60% 40%; filter: saturate(.6); }
+  .pred-shade { background: linear-gradient(90deg, rgba(13,36,54,.96) 0%, rgba(13,36,54,.86) 48%, rgba(13,36,54,.35) 100%); }
+  .pred-in { position: relative; }
+  .pred-text { max-width: 640px; }
+  .pred-lead { margin: 20px 0 0; font-size: 19px; }
+  .pred-pasky { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .pred-pasky a {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 7px 14px;
+    font: 700 clamp(22px, 2.2vw, 28px)/1.15 var(--font-display);
+    background: var(--c-text); color: var(--c-ink); text-decoration: none;
   }
-
-  .speaking {
-    padding-top: var(--space-xl);
-    padding-bottom: var(--space-xl);
-    margin-bottom: var(--space-2xl);
-  }
-  .speaking-layout {
-    display: grid;
-    grid-template-columns: 1fr 1.2fr;
-    gap: var(--space-2xl);
-    align-items: center;
-  }
-  .speaking-content h2 {
-    font-family: var(--font-serif);
-    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
-    margin-bottom: var(--space-sm);
-    line-height: 1.3;
-    color: var(--color-text);
-  }
-  .speaking-lead {
-    color: var(--color-muted);
-    line-height: 1.6;
-    margin-bottom: var(--space-md);
-  }
-  .speaking-tags {
-    font-size: 0.85rem;
-    color: var(--color-muted);
-    margin-bottom: var(--space-md);
-    letter-spacing: 0.02em;
-  }
-  .speaking-cases {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    margin-bottom: var(--space-lg);
-  }
-  .case-item {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.9rem;
-    color: var(--color-text-secondary);
-  }
-  .case-item svg {
-    color: var(--color-accent);
-    flex-shrink: 0;
-  }
-  .speaking-stats {
-    display: flex;
-    gap: var(--space-xl);
-    margin-bottom: var(--space-lg);
-  }
-  .speaking-stat {}
-  .stat-value {
-    display: block;
-    font-family: var(--font-serif);
-    font-size: 2rem;
-    font-weight: 400;
-    color: var(--color-accent);
-    line-height: 1;
-  }
-  .stat-label {
-    font-size: 0.85rem;
-    color: var(--color-muted);
-  }
-
-  .btn-primary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.75rem 1.5rem;
-    border-radius: 10px;
-    background: var(--gradient-accent);
-    color: white;
-    font-weight: 600;
-    font-size: 0.95rem;
-    transition: transform 0.2s, box-shadow 0.2s;
-    box-shadow: 0 4px 15px var(--color-accent-glow);
-    text-decoration: none;
-  }
-  .btn-primary:hover {
-    color: white;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 25px var(--color-accent-glow);
-  }
-
-  /* Gallery */
-  .speaking-gallery {
-    display: grid;
-    grid-template-columns: 1.3fr 1fr;
-    grid-template-rows: 1fr 1fr;
-    gap: var(--space-sm);
-    height: 420px;
-  }
-  .gallery-item {
-    border-radius: var(--radius);
-    overflow: hidden;
-    background: linear-gradient(135deg, var(--color-surface-elevated) 0%, color-mix(in srgb, var(--color-accent) 8%, var(--color-surface)) 100%);
-  }
-  .gallery-item img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.4s ease;
-  }
-  .gallery-item:hover img {
-    transform: scale(1.04);
-  }
-  .gallery-large {
-    grid-row: 1 / 3;
-  }
-  .gallery-small-top {
-    grid-column: 2;
-    grid-row: 1;
-  }
-  .gallery-small-bottom {
-    grid-column: 2;
-    grid-row: 2;
-  }
-
-  @media (max-width: 900px) {
-    .speaking-layout { grid-template-columns: 1fr; }
-    .speaking-gallery { height: 300px; }
-  }
-
-  @media (max-width: 640px) {
-    .speaking {
-      padding-top: var(--space-lg);
-      padding-bottom: var(--space-lg);
-      margin-bottom: var(--space-xl);
-    }
-    /* Mobil: velká fotka přes celou šířku, dvě menší pod ní vedle sebe */
-    .speaking-gallery {
-      grid-template-columns: 1fr 1fr;
-      grid-template-rows: auto auto;
-      height: auto;
-    }
-    .gallery-large { grid-column: 1 / 3; grid-row: 1; aspect-ratio: 16 / 10; }
-    .gallery-small-top { grid-column: 1; grid-row: 2; aspect-ratio: 4 / 3; }
-    .gallery-small-bottom { grid-column: 2; grid-row: 2; aspect-ratio: 4 / 3; }
-    .btn-primary {
-      min-height: 44px;
-    }
-    .speaking-stats {
-      gap: var(--space-lg);
-    }
-    .stat-value {
-      font-size: 1.6rem;
-    }
-  }
-
-  @media (max-width: 400px) {
-    .speaking-gallery { height: auto; }
-  }
+  .pred-pasky li:nth-child(1) a { transform: rotate(-.8deg); }
+  .pred-pasky li:nth-child(2) a { transform: rotate(.6deg); }
+  .pred-pasky li:nth-child(3) a { transform: rotate(-.4deg); }
+  .pred-pasky a:hover { background: var(--c-point); color: var(--c-ink); }
+  .pred-kde { margin: 22px 0 0; color: var(--c-muted); font-size: 17px; }
+  .pred-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  /* Na telefonu leží text přes celou fotku, proto je ztmavená celá. */
+  @media (max-width: 860px) { .pred-shade { background: rgba(13,36,54,.9); } }
 </style>

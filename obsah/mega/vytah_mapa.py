@@ -19,6 +19,17 @@ faktory = [{
 } for f in aktivni]
 svazky = [{'kod': s['kod'], 'nazev': s['nazev'], 'otazka': s.get('zastresujici_otazka', ''), 'clenove': s['clenove']}
           for s in k['svazky']]
-out = {'verze': k.get('verze', ''), 'pocty': {'faktory_aktivni': len(faktory)}, 'svazky': svazky, 'faktory': faktory}
+# Počty se nepíšou ručně: přebírají se z katalogu a web je čte odtud (obsah/pocty.py).
+pocty = dict(k.get('pocty', {}))
+pocty['faktory_aktivni'] = len(faktory)
+out = {'verze': k.get('verze', ''), 'pocty': pocty, 'svazky': svazky, 'faktory': faktory}
 open(OUT, 'w', encoding='utf8').write(json.dumps(out, ensure_ascii=False, indent=1) + '\n')
 print('mapa.json: %d aktivních sil, %d svazků, katalog verze %s' % (len(faktory), len(svazky), out['verze']))
+# Kontrola souladu svazků: síla má být v seznamu členů svazku, ke kterému se hlásí. Katalog se tu neopravuje, jen se hlásí.
+clenove = {s['kod']: set(s['clenove']) for s in svazky}
+for f in faktory:
+    if not f['svazky']:
+        print('  POZOR:', f['id'], 'nemá v katalogu žádný svazek')
+    for kod in f['svazky']:
+        if f['id'] not in clenove.get(kod, set()):
+            print('  POZOR:', f['id'], 'se hlásí ke svazku', kod + ', ale v jeho seznamu členů není')

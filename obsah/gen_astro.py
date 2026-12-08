@@ -101,8 +101,6 @@ astro=f'''---
 // Obsah je v src/data/prednasky.html, aby se text dal upravovat bez zásahu do kódu.
 // Čísla na stránce pocházejí z ověřeného katalogu „Megatrendy a nejistoty“ (stav 21. 11. 2026).
 // Formulář posílá na /api/poptavka (služba poptavky na serveru, viz server/poptavky/).
-import '@fontsource/fraunces/400-italic.css';
-import '@fontsource/fraunces/500.css';
 import Base from '../layouts/Base.astro';
 import obsah from '../data/prednasky.html?raw';
 ---

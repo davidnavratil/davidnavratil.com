@@ -1,0 +1,21 @@
+---
+// Nasprejované slovo v titulku. Obrázek je ozdoba, text slova zůstává v HTML pro čtečky a vyhledávače.
+// Obrázky a jejich rozměry vyrábí `node obsah/sprej/vyrob.mjs` ze seznamu obsah/sprej/slova.json.
+// Pravidlo identity: jedno slovo v titulku úvodu a Megatrendů, jinde ne.
+import rozmery from '../data/sprej.json';
+
+interface Props {
+  /** Název souboru bez přípony, tedy klíč ze slova.json (například "prehledny"). */
+  slovo: keyof typeof rozmery;
+  /** Velikost vůči okolnímu titulku. Na slidech i v návrhu webu 1,2. */
+  em?: number;
+}
+const { slovo, em = 1.2 } = Astro.props;
+const r = rozmery[slovo];
+---
+<span class="sprej" data-text={r.text} style={`font-size:${em}em;--sirka:${r.sirka_em}em;--pod:${r.pod_ucarim_em}em;--pomer:${r.sirka_px} / ${r.vyska_px}`}>
+  <span class="sr-only">{r.text}</span>
+  <img src={`/images/sprej/${slovo}.webp`} alt="" aria-hidden="true" width={r.sirka_px} height={r.vyska_px} decoding="async" />
+</span>
+
+{/* Vzhled je v src/styles/global.css (třída .sprej), protože stejné značky vyrábí i obsah/mega/gen_mega.py. */}

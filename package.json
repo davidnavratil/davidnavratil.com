@@ -13,8 +13,14 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",
-    "@fontsource/fraunces": "^5.2.9",
-    "@fontsource/inter": "^5.2.8",
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/saira-stencil-one": "^5.3.1",
     "astro": "^7.4.13"
+  },
+  "devDependencies": {
+    "@fontsource/rubik-spray-paint": "^5.3.1",
+    "playwright": "^1.65.2",
+    "sharp": "^0.35.6"
   }
 }
