@@ -178,8 +178,6 @@ desc = 'Podklady pro pořadatele akcí s Davidem Navrátilem: bio ve třech dél
 astro = f'''---
 // Stránka pro pořadatele a média. Obsah je v src/data/pro-poradatele.html (generuje gen_poradatele.py).
 // Fotky v public/images/pro-poradatele/ jsou bez metadat EXIF (poloha, zařízení).
-import '@fontsource/fraunces/400-italic.css';
-import '@fontsource/fraunces/500.css';
 import '../styles/pr.css';
 import Base from '../layouts/Base.astro';
 import NewsletterCTA from '../components/NewsletterCTA.astro';

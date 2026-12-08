@@ -61,7 +61,7 @@ STRANKY = {
     ("d('Megatrendy a nejistoty: mapa [[sily]] sil do roku 2031 | David Navrátil')", "d('Megatrends and uncertainties: a map of [[sily]] forces to 2031 | David Navrátil')"),
     ("d('Katalog [[trendy]] trendů a [[nejistoty]] nejistot s výhledem do roku 2031: co se děje s penězi, prací, technologiemi a státem a podle čeho poznáme, že se mýlíme. Každé číslo má zdroj.')",
      "d('A catalogue of [[trendy]] trends and [[nejistoty]] uncertainties looking ahead to 2031: what is happening to money, work, technology and the state, and how we will know we are wrong. Every number has a source.')"),
-    ('image="/images/megatrendy/megatrendy-og.jpg"', 'image="/images/og/en-megatrendy.jpg"'),
+    ('image="/images/og/megatrendy.jpg"', 'image="/images/og/en-megatrendy.jpg"'),
     ('  <FilmSection />\n', ''),  # film je česky
     ("det.setAttribute('aria-label', 'Detail síly');", "det.setAttribute('aria-label', 'Force detail');"),
     ('aria-label="Zavřít detail"', 'aria-label="Close detail"'),

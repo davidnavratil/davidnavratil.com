@@ -18,7 +18,7 @@ const d = (text: string) => dosad(text, locale);
 const [mapa, stred, konec] = cislaSablonou(d(obsah)).split(/<!--ZED-->|<!--FILM-->/);
 ---
 
-<Base title={d('Megatrendy a nejistoty: mapa [[sily]] sil do roku 2031 | David Navrátil')} description={d('Katalog [[trendy]] trendů a [[nejistoty]] nejistot s výhledem do roku 2031: co se děje s penězi, prací, technologiemi a státem a podle čeho poznáme, že se mýlíme. Každé číslo má zdroj.')} image="/images/megatrendy/megatrendy-og.jpg">
+<Base title={d('Megatrendy a nejistoty: mapa [[sily]] sil do roku 2031 | David Navrátil')} description={d('Katalog [[trendy]] trendů a [[nejistoty]] nejistot s výhledem do roku 2031: co se děje s penězi, prací, technologiemi a státem a podle čeho poznáme, že se mýlíme. Každé číslo má zdroj.')} image="/images/og/megatrendy.jpg">
   <Fragment set:html={d(uvod)} />
   <Fragment set:html={mapa} />
   <ZedCisel href="#mapa" />

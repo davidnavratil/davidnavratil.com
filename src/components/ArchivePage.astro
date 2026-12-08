@@ -29,7 +29,7 @@ const datum = (d: string) => { const [y, m] = d.split('-'); const i = Number(m) 
 const stitky = (tags: readonly string[]) => tags.map((tag) => { const s = t(tag as any); return /^[A-ZÁ-Ž]{2}/.test(s) || en ? s : s.charAt(0).toLowerCase() + s.slice(1); }).join(', ');
 ---
 
-<Base title={`${t('archive.title')} · David Navrátil`} description={t('archive.subtitle')}>
+<Base title={`${t('archive.title')} · David Navrátil`} description={t('archive.subtitle')} image={en ? '/images/og/en-analyzy.jpg' : '/images/og/analyzy.jpg'}>
   <section class="archiv na-svetle">
     <img class="archiv-foto" src="/images/uvod/hut-svetla.webp" alt="" width="1280" height="720" decoding="async" />
     <div class="archiv-zavoj" aria-hidden="true"></div>

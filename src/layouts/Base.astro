@@ -17,7 +17,7 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description?: string;
-  /** Obrázek pro náhled při sdílení, vždy 1200 × 630; výchozí je /images/og/uvod.jpg. Zdroj obrázků: obsah/og/render.py. */
+  /** Obrázek pro náhled při sdílení, vždy 1200 × 630; výchozí je /images/og/uvod.jpg. Obrázky vyrábí: node obsah/og/vyrob.mjs. */
   image?: string;
 }
 

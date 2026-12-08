@@ -15,8 +15,6 @@
     "@astrojs/sitemap": "^3.7.3",
     "@fontsource/barlow": "^5.3.1",
     "@fontsource/barlow-condensed": "^5.3.1",
-    "@fontsource/fraunces": "^5.2.9",
-    "@fontsource/inter": "^5.2.8",
     "@fontsource/saira-stencil-one": "^5.3.1",
     "astro": "^7.4.13"
   },
