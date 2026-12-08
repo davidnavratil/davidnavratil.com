@@ -1,0 +1,79 @@
+{
+ "_navod": "Veřejné názvy a věty pro síly, které v katalogu přibyly a na webu ještě nebyly. Navrhl Claude Code 8. 12. 2026 podle karet katalogu verze 5. 12. 2026. Po Davidově schválení se u síly nastaví \"schvaleno\": true; věta se pak může přesunout do vety_verejne.json a zdroj do vety_zdroje.json. Interní název zůstává v katalogu. Tři síly dole (NEW-03, SP-15, SP-16) nejsou nové: v katalogu se mezi 21. 11. a 5. 12. 2026 přejmenovaly, SP-16 navíc změnila téma, proto má i novou větu.",
+ "sily": {
+  "FS-08": {
+   "schvaleno": false,
+   "nazev": "Jaderná renesance: dodá jádro včas a za rozumnou cenu?",
+   "veta": "Jádro se vrací do plánů, ale žádný ze 16 reaktorů připojených ve světě v letech 2023 až 2025 nebyl dokončen v termínu. První nový blok v Dukovanech má být připojen v prosinci 2036. Nevíme, jestli termín a cena vydrží.",
+   "zdroj": "World Nuclear Industry Status Report 2026; Evropská komise, rozhodnutí C/2026/2825"
+  },
+  "RE-16": {
+   "schvaleno": false,
+   "nazev": "Umí stát stavět a rozhodovat?",
+   "veta": "Příprava dálnice trvala podle NKÚ v průměru 13 let, v roce 2024 přitom Česko otevřelo rekordních 111 km dálnic. Nevíme, jestli se stát do roku 2031 naučí rozhodovat a stavět rychleji.",
+   "zdroj": "NKÚ, kontrolní akce 17/05"
+  },
+  "RE-17": {
+   "schvaleno": false,
+   "nazev": "Stát se vrací do firem: dotace, podíly a pravidlo „kupuj domácí“",
+   "veta": "Opatření průmyslové politiky bylo ve světě v roce 2025 dvaapůlkrát víc než před pandemií. Vyplacená státní podpora v EU ale čtyři roky po sobě klesá. Nevíme, jestli návrat státu do ekonomiky vydrží a vyplatí se.",
+   "zdroj": "MMF, 2026; Evropská komise, State aid Scoreboard 2025"
+  },
+  "RE-18": {
+   "schvaleno": false,
+   "nazev": "Rozhodčí pod tlakem: zůstanou centrální banky, soudy a statistici nezávislí?",
+   "veta": "Politickému tlaku čelí v průměrném roce asi desetina centrálních bank, i když jejich zákonná nezávislost ve světě roste. V Česku považuje soudy za nezávislé 70 % lidí. Nevíme, jestli si to rozhodčí udrží do roku 2031.",
+   "zdroj": "C. Binder, Journal of Money, Credit and Banking, 2021; Evropská komise, Zpráva o právním státu 2026"
+  },
+  "SP-24": {
+   "schvaleno": false,
+   "nazev": "Když lidé přestanou věřit, že bude líp",
+   "veta": "V průzkumu ve 28 zemích věří jen menšina lidí, že se příští generace bude mít lépe. Moje teze je, že s touto vírou mizí ochota hledat řešení, na kterých vydělají všichni. Data ji zatím podporují jen zčásti.",
+   "zdroj": "Edelman Trust Barometer 2026 (průzkum PR agentury, bez Česka)"
+  },
+  "SP-25": {
+   "schvaleno": false,
+   "nazev": "Víc sami, ne nutně osamělí",
+   "veta": "Každou třetí českou domácnost tvoří jeden dospělý a s přáteli se denně vídá čím dál méně lidí. Osamělých ale podle evropských dat nepřibylo.",
+   "zdroj": "Eurostat, EU-SILC 2025; OECD, 2025"
+  },
+  "SP-26": {
+   "schvaleno": false,
+   "nazev": "Dva z tisíce, nebo deset ze sta? Česko hledá nadané málo",
+   "veta": "Podle školních výkazů jsou nadaní dva žáci z tisíce. V testech přitom dosahuje nejvyšší úrovně v matematice zhruba každý desátý. Nadané děti Česko soustavně nehledá.",
+   "zdroj": "IDEA při CERGE-EI, studie 3/2025"
+  },
+  "SP-27": {
+   "schvaleno": false,
+   "nazev": "Hazard v kapse: šest korun z deseti Češi prohrají online",
+   "veta": "Češi v roce 2025 prohráli v hazardu 68 miliard korun, šest korun z deseti už online. Jestli hazard v mobilu ubírá z úspor domácností, u nás zatím nikdo nezměřil.",
+   "zdroj": "Ministerstvo zdravotnictví a NMS, Zpráva o hazardním hraní v České republice 2026"
+  },
+  "TE-19": {
+   "schvaleno": false,
+   "nazev": "Bude se špičková AI prodávat podle pasu?",
+   "veta": "O přístupu k nejlepším čipům a modelům nerozhoduje jen trh, ale i stát, ze kterého technologie pochází. USA v roce 2025 zařadily Česko do druhé kategorie zemí pro dovoz AI čipů. Nevíme, jestli jde o výjimky, nebo o nové pravidlo.",
+   "zdroj": "Federal Register, 90 FR 4544, leden 2025"
+  },
+  "NEW-03": {
+   "schvaleno": false,
+   "prejmenovana": true,
+   "nazev": "Zvedne AI produktivitu, nebo jen zklame očekávání?",
+   "drive_na_webu": "AI dodá, nebo zklame?"
+  },
+  "SP-15": {
+   "schvaleno": false,
+   "prejmenovana": true,
+   "nazev": "Gramotnost v éře AI: naučí nás víc, nebo nás odnaučí myslet?",
+   "drive_na_webu": "Gramotnost v éře AI: tutor, nebo berlička?"
+  },
+  "SP-16": {
+   "schvaleno": false,
+   "prejmenovana": true,
+   "nazev": "Generace nájmu, nebo generace dědiců?",
+   "drive_na_webu": "Mezigenerační smlouva: růstové, nebo nulové myšlení?",
+   "veta": "Mladé české domácnosti do 34 let vlastní bydlení skoro dvakrát častěji než v eurozóně: 50,7 proti 26,3 %. Mladí, kteří bydlí u rodičů, se do toho nepočítají. Nevíme, jestli k majetku povede vlastní práce a úvěr, nebo rodinné zázemí.",
+   "zdroj": "ECB, šetření o financích a spotřebě domácností (HFCS) 2023"
+  }
+ }
+}

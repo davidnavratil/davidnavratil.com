@@ -13,6 +13,9 @@ const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const D = path.join(R, 'dist');
 const TEXTY = {
   '/': ['.hero-eyebrow', '.hero-title', '.hero-sub', '.hero-identity', '.hero-counts', '.zed h2', '.zed-lead', '.zed-cta a', '.pred h2', '.pred-lead', '.pred-kde', '.karta-veta', '.karta-cislo'],
+  // Titulek s bílým páskem a řádek s fotkou autora se neměří celé (pásek a fotka by dávaly falešný nález).
+  '/prednasky/': ['.hero .eyebrow', '.hero-copy', '.hero-person > div', '.hero-actions .text-link'],
+  '/megatrendy/': ['.zed h2', '.zed-lead', '.zed-cta a'],
   '/en/': ['.hero-eyebrow', '.hero-title', '.hero-sub', '.hero-identity', '.hero-counts', '.zed h2', '.zed-lead', '.pred h2', '.pred-lead', '.pred-kde'],
 };
 const MIME = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.woff2': 'font/woff2', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml' };

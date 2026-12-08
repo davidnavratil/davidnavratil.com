@@ -1,10 +1,51 @@
 {
- "sily": 76,
- "trendy": 40,
- "nejistoty": 36,
- "vazby": 276,
- "svazky": 10,
- "verze": "2026-11-21",
- "tvrzeni_pouzita": 1902,
- "vyhled": 2031
+ "sily": 85,
+ "trendy": 43,
+ "nejistoty": 42,
+ "vazby": 355,
+ "svazky": 11,
+ "verze": "2026-12-05",
+ "tvrzeni_pouzita": 2485,
+ "vyhled": 2031,
+ "oblasti": [
+  [
+   "Společnost",
+   16,
+   10
+  ],
+  [
+   "Ekonomika",
+   8,
+   9
+  ],
+  [
+   "Technologie",
+   10,
+   8
+  ],
+  [
+   "Regulace a politika",
+   3,
+   12
+  ],
+  [
+   "Fyzický svět",
+   6,
+   3
+  ]
+ ],
+ "neschvalene": [
+  "FS-08",
+  "NEW-03",
+  "RE-16",
+  "RE-17",
+  "RE-18",
+  "SP-15",
+  "SP-16",
+  "SP-24",
+  "SP-25",
+  "SP-26",
+  "SP-27",
+  "TE-19"
+ ]
 }

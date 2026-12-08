@@ -1,4 +1,4 @@
-# Mapa 76 sil pro davidnavratil.com/megatrendy: kruhová mapa podle svazků (port mapSvg z prohlížeče katalogu).
+# Mapa sil pro davidnavratil.com/megatrendy: kruhová mapa podle svazků (port mapSvg z prohlížeče katalogu).
 # Vstup: mapa.json (výtah z 02_katalog/db/katalog.json, jen aktivní faktory). Výstup: mapa_fragment.html
 # (SVG + legenda + data pro interakci). Barvy jsou pevné (tmavý pás funguje ve světlém i tmavém motivu).
 import json, math, html, re, sys, os, collections
@@ -18,6 +18,8 @@ VEREJNE_SVAZKY = {
     'Kdo nese škodu': ('Kdo zaplatí škodu', None),
     'Makro režim, sazby a veřejné finance': ('Růst, úroky a veřejné finance', None),
 }
+# Klíč je název síly v katalogu. Když se síla v katalogu přejmenuje, je potřeba klíč přepsat (skript na to upozorní chybou).
+# Stav klíčů: katalog verze 5. 12. 2026.
 VEREJNE_SILY = {
     'Úzká hrdla elektroenergetiky: místo v síti chybí dnes, zimní výkon od roku 2028': 'Úzká hrdla elektroenergetiky: místo v síti chybí dnes, zimní výkon možná od roku 2028',
     'Stát začíná regulovat pozornost dětí': 'Stát se chystá regulovat pozornost dětí',
@@ -27,7 +29,7 @@ VEREJNE_SILY = {
     'Kde se usadí rada v penzích: v přechodech a výplatní fázi, nebo nikde?': 'Kdo poradí s penzí při změně spoření a při výplatě?',
     'Migrace bohatých: rekordní stěhování majetku': 'Stěhování bohatých za nižšími daněmi',
     'Makro režim do roku 2031: měkký růst, nebo období opakovaných šoků a stagflace?': 'Ekonomika do roku 2031: klidný růst, nebo opakované šoky a stagflace?',
-    'Zaplatí lidé rozdíl mezi radou a odpovědnou navigací?': 'Zaplatí lidé za radu, za kterou někdo ručí?',
+    'Zaplatí lidé za radu, kterou vidí na účtu?': 'Zaplatí lidé za radu, za kterou někdo ručí?',
     'Datová mobilita: papír, nebo skutečnost?': 'Přenos dat mezi bankami: na papíře, nebo doopravdy?',
     'Přechodové klimatické riziko: postupný přechod, nebo skokové zdražení uhlíku?': 'Cena uhlíku: postupný růst, nebo skok?',
     'Kritéria plníme, euro nechceme': 'Většinu kritérií plníme, euro nechceme',
@@ -43,14 +45,21 @@ VEREJNE_SILY = {
     'Depozita: lepivá, nebo prchavá?': 'Vklady: zůstanou, nebo utečou?',
     'Tokenizace peněz: eroze depozit, nebo nová vrstva?': 'Tokenizace peněz: odliv vkladů, nebo nová vrstva?',
     'Private markets pro retail: demokratizace, nebo past?': 'Soukromé trhy pro drobné investory: demokratizace, nebo past?',
-    'Vznikne evropský frontier model?': 'Vznikne evropská špičková AI?',
+    'Stavět, nebo používat: potřebuje Evropa vlastní špičkovou AI?': 'Vznikne evropská špičková AI?',
     'Sektorová daň: banky ušetří, nebo zaplatí konsolidaci 2028?': 'Kdo zaplatí konsolidaci rozpočtu v roce 2028?',
     'Bez migrace se Česko zmenšuje: cizinci jako milionový segment': 'Bez migrace se Česko zmenšuje: cizinci jako velká skupina obyvatel',
     'Nevěříme všem stejně: banky zatím patří k nejdůvěryhodnějším': 'Nevěříme všem stejně: komu Češi věří a komu ne',
     'Protection gap: co nejde pojistit, nejde financovat': 'Nepojištěná rizika: co nejde pojistit, nejde ani financovat',
-    'Voda je nová zástava. Banky ji zatím neoceňují.': 'Voda jako nová zástava: kdo ocení riziko sucha?',
+    'Voda je nová zástava. Promítne se sucho do úvěrů i cen potravin?': 'Voda jako nová zástava: kdo ocení riziko sucha?',
     'Polykrize: některé šoky známe předem, připravenost ale často chybí': 'Krize se vrství: některé šoky známe předem, připravenost ale často chybí',
 }
+# Nové síly, které ještě nemají schválený veřejný název a větu: obsah/mega/vety_navrh.json.
+# Dokud u nich není "schvaleno": true, vyrob.sh na to upozorní a kontrola před nasazením (obsah/kontrola) neprojde.
+TU = os.path.dirname(os.path.abspath(__file__))
+NAVRH = json.load(open(os.path.join(TU, 'vety_navrh.json'), encoding='utf8')) if os.path.exists(os.path.join(TU, 'vety_navrh.json')) else {'sily': {}}
+for i, n in NAVRH['sily'].items():
+    if i in F and n.get('nazev'):
+        F[i]['nazev'] = n['nazev']
 _pouzito = set()
 for f in F.values():
     k = re.sub(r'^SYNTÉZA:\s*', '', str(f['nazev'])).strip()
@@ -64,7 +73,7 @@ for sv in SV:
 _chybi = (set(VEREJNE_SILY) | set(VEREJNE_SVAZKY)) - _pouzito
 assert not _chybi, 'přejmenování bez protějšku v katalogu: %s' % _chybi
 MAPCOL = ['#67e8f9', '#fbbf24', '#34d399', '#f87171', '#a78bfa', '#f472b6', '#60a5fa', '#fb923c', '#a3e635', '#2dd4bf', '#e879f9', '#facc15']
-BG = '#102d47'  # var(--night) pásu .method
+BG = '#0D2436'  # podklad pruhu s mapou (--c-bg)
 esc = lambda t: html.escape(str(t), quote=True)
 
 
@@ -97,6 +106,14 @@ for i, s in enumerate(SV):
     for c in s['clenove']:
         if c in F and c not in home:
             home[c] = i
+# Síla, která v seznamu členů žádného svazku není, se zařadí podle svazku uvedeného na své kartě
+# (v katalogu verze 5. 12. 2026 se seznamy členů u několika nových sil rozcházejí s kartami).
+KODY = {s['kod']: i for i, s in enumerate(SV)}
+for x, f in F.items():
+    if x not in home:
+        for kod in f.get('svazky', []):
+            if kod in KODY:
+                home[x] = KODY[kod]; break
 groups = []
 for i, s in enumerate(SV):
     ids = sorted([x for x in F if home.get(x) == i], key=lambda x: (0 if F[x]['typ'] == 'trend' else 1, x))
@@ -152,7 +169,7 @@ def P(x):
 
 cr = R + 24
 s = [f'<svg viewBox="0 0 {W} {H}" data-crop="{cx - cr} {cy - cr} {2 * cr} {2 * cr}" role="group" aria-labelledby="mapa-svg-title" class="mapa-svg" font-family="Inter, Arial, sans-serif">',
-     f'<title id="mapa-svg-title">Mapa vazeb mezi {len(F)} silami katalogu Megatrendy a nejistoty</title>']
+     f'<title id="mapa-svg-title">Mapa vazeb mezi [[sily]] silami katalogu Megatrendy a nejistoty</title>']
 for g in groups:
     r = R - 16
     x0, y0 = cx + math.cos(g['a0']) * r, cy + math.sin(g['a0']) * r
@@ -187,7 +204,7 @@ s.append('</svg>')
 svg = '\n'.join(s)
 
 # Varianta pro úvodní stránku: jen kruh, bez popisků, vazby se postupně vykreslí (CSS v HeroSection.astro)
-h = [f'<svg viewBox="{cx - cr} {cy - cr} {2 * cr} {2 * cr}" class="hm-svg" role="img" aria-label="Mapa vazeb mezi {len(F)} silami katalogu Megatrendy a nejistoty">']
+h = [f'<svg viewBox="{cx - cr} {cy - cr} {2 * cr} {2 * cr}" class="hm-svg" role="img" aria-label="Mapa vazeb mezi [[sily]] silami katalogu Megatrendy a nejistoty">']
 for g in groups:
     r = R - 16
     x0, y0 = cx + math.cos(g['a0']) * r, cy + math.sin(g['a0']) * r
@@ -215,23 +232,31 @@ for g in groups:
     leg.append(f'<li><button type="button" data-g="{g["i"]}" title="{esc(g["otazka"])}"><i style="background:{g["col"]}"></i>{esc(nbsp(g["nazev"]))} <span>{len(g["ids"])}</span></button></li>')
 leg.append('</ul>')
 seznam = ['<div class="mapa-seznam">']
-for g in groups:
+for n, g in enumerate(groups):
     tr = [x for x in g['ids'] if F[x]['typ'] == 'trend']
     nj = [x for x in g['ids'] if F[x]['typ'] != 'trend']
-    seznam.append(f'<div><h4><i style="background:{g["col"]}"></i>{esc(nbsp(g["nazev"]))}</h4>')
+    seznam.append(f'<details{" open" if n == 0 else ""}><summary><i style="background:{g["col"]}"></i><strong>{esc(nbsp(g["nazev"]))}</strong><span>{len(g["ids"])}</span></summary>')
     if g['otazka']:
         seznam.append(f'<p class="mq">{esc(nbsp(g["otazka"]))}</p>')
-    seznam.append('<ul>' + ''.join(f'<li class="{"t" if F[x]["typ"] == "trend" else "n"}">{esc(nbsp(cisty_nazev(F[x]["nazev"])))}</li>' for x in tr + nj) + '</ul></div>')
+    seznam.append('<ul>' + ''.join(f'<li class="{"t" if F[x]["typ"] == "trend" else "n"}">{esc(nbsp(cisty_nazev(F[x]["nazev"])))}</li>' for x in tr + nj) + '</ul></details>')
 seznam.append('</div>')
 
-VETY = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'vety_verejne.json'), encoding='utf8'))
-assert set(VETY) == set(F), set(F) ^ set(VETY)
-ZDR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'vety_zdroje.json'), encoding='utf8'))
+VETY = json.load(open(os.path.join(TU, 'vety_verejne.json'), encoding='utf8'))
+ZDR = json.load(open(os.path.join(TU, 'vety_zdroje.json'), encoding='utf8'))
+for i, n in NAVRH['sily'].items():
+    if i in F and n.get('veta'):
+        VETY[i] = n['veta']
+        if n.get('zdroj'): ZDR[i] = n['zdroj']
+assert set(VETY) == set(F), 'síly bez veřejné věty nebo věty navíc: %s' % sorted(set(F) ^ set(VETY))
+_neschvalene = sorted(i for i, n in NAVRH['sily'].items() if i in F and not n.get('schvaleno'))
+if _neschvalene:
+    print('POZOR: veřejný název a věta čekají na schválení:', ', '.join(_neschvalene), file=sys.stderr)
 data = {x: {'n': nbsp(cisty_nazev(F[x]['nazev'])), 'v': nbsp(VETY[x]), 'z': nbsp(ZDR.get(x, '')), 't': 'trend' if F[x]['typ'] == 'trend' else 'nejistota',
             'g': pos[x]['g']['i'], 'nb': sorted(nb[x], key=lambda y: (pos[y]['g']['i'], y))} for x in F}
 gdata = {g['i']: {'n': nbsp(g['nazev']), 'c': g['col']} for g in groups}
 frag = {'svg': svg, 'svg_hero': svg_hero, 'legenda': '\n'.join(leg), 'seznam': '\n'.join(seznam),
         'data': json.dumps({'f': data, 'g': gdata}, ensure_ascii=False, separators=(',', ':')),
+        'neschvalene': _neschvalene,
         'pocty': {'sily': len(F), 'trendy': sum(1 for f in F.values() if f['typ'] == 'trend'), 'nejistoty': sum(1 for f in F.values() if f['typ'] != 'trend'), 'vazby': len(E), 'svazky': len(groups)}}
 json.dump(frag, open(OUT, 'w', encoding='utf8'), ensure_ascii=False)
 print(frag['pocty'], len(svg), 'B svg')

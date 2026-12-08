@@ -33,7 +33,7 @@ const MERENI = () => {
     if (el.scrollWidth > el.clientWidth + 1 && el.clientWidth > 0 && !schovane && !/^(HTML|BODY)$/.test(el.tagName) && cs.display !== 'inline') out.sirsi.push(popis(el) + ` obsah ${el.scrollWidth} > ${el.clientWidth}`);
     const maText = [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim().length > 0);
     if (maText && parseFloat(cs.fontSize) < 14 && !schovane) out.male.push(popis(el) + ` ${cs.fontSize}`);
-    if (el.matches('a,button,input:not([type=hidden]),select,textarea,summary') && !el.closest('.sr-only, .form-honeypot, svg') && !el.matches('.form-honeypot')) {
+    if (el.matches('a,button,input:not([type=hidden]),select,textarea,summary') && !el.closest('.sr-only, .form-honeypot, .hp, svg') && !el.matches('.form-honeypot')) {
       // Odkaz uvnitř věty má plochu danou řádkem textu; hlídáme samostatné odkazy a ovládací prvky.
       const veVete = el.matches('a') && cs.display === 'inline';
       if (!veVete && (r.height < 43.5 || r.width < 43.5)) out.cile.push(popis(el));
