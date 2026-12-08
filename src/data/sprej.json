@@ -1,0 +1,34 @@
+{
+  "prehledny": {
+    "text": "přehledný",
+    "sirka_px": 1113,
+    "vyska_px": 303,
+    "sirka_em": 5.565,
+    "vyska_em": 1.515,
+    "pod_ucarim_em": 0.445
+  },
+  "nejistoty": {
+    "text": "nejistoty",
+    "sirka_px": 1014,
+    "vyska_px": 293,
+    "sirka_em": 5.07,
+    "vyska_em": 1.465,
+    "pod_ucarim_em": 0.535
+  },
+  "making-sense": {
+    "text": "making sense",
+    "sirka_px": 1541,
+    "vyska_px": 266,
+    "sirka_em": 7.705,
+    "vyska_em": 1.33,
+    "pod_ucarim_em": 0.49
+  },
+  "uncertainties": {
+    "text": "uncertainties",
+    "sirka_px": 1507,
+    "vyska_px": 278,
+    "sirka_em": 7.535,
+    "vyska_em": 1.39,
+    "pod_ucarim_em": 0.375
+  }
+}

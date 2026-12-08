@@ -1,5 +1,4 @@
 ---
-import ThemeToggle from './ThemeToggle.astro';
 import { useTranslations, getAlternatePath } from '../i18n/utils';
 
 const locale = Astro.currentLocale;
@@ -29,7 +28,6 @@ const active = (href: string) => path.startsWith(href) ? 'page' : undefined;
       <a href={`${home}#newsletter`} class="nav-link">{t('nav.newsletter')}</a>
       <span class="nav-tools">
         <a href={switchHref} class="lang-switch" hreflang={locale === 'en' ? 'cs' : 'en'}>{t('lang.code')}</a>
-        <ThemeToggle />
       </span>
       <a href={`${home}#newsletter`} class="nav-cta-btn">{t('nav.subscribe')}</a>
     </nav>
@@ -52,7 +50,6 @@ const active = (href: string) => path.startsWith(href) ? 'page' : undefined;
     <a href={`${home}#newsletter`} class="mobile-link">{t('nav.newsletter')}</a>
     <div class="mobile-bottom">
       <a href={switchHref} class="lang-switch">{t('lang.code')}</a>
-      <ThemeToggle />
     </div>
     <a href={`${home}#newsletter`} class="mobile-cta-btn">{t('nav.subscribe')}</a>
   </div>
@@ -88,8 +85,6 @@ const active = (href: string) => path.startsWith(href) ? 'page' : undefined;
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
   }
-  :global([data-theme="dark"]) .header--overlay.is-scrolled,
-  :global([data-theme="dark"]) .header--overlay.is-open { background: rgba(28, 27, 24, 0.97); }
   /* Na úvodní stránce je obsah úvodu širší než běžný obsah; lišta se zarovná s ním */
   .header--overlay .header-inner { max-width: calc(1115px + 2 * var(--space-md)); }
 

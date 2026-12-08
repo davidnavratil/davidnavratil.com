@@ -5,34 +5,62 @@
   padding: 0;
 }
 
-/* ===== Theme tokens ===== */
+/* ===== Barvy a písma: směr 5, Modrý antracit =====
+   Jediné místo, kde se mění barvy a písma obalu webu.
+   Pravidla: .claude/skills/distribuce/references/vizualni-identita.md (v pracovním prostoru). */
 :root {
-  /* Typography */
-  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  /* Písma. Soubory jsou na serveru webu (balíčky @fontsource, načítá je src/layouts/Base.astro). */
+  --font-display: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; /* titulky, váha 700 */
+  --font-body: 'Barlow', Arial, sans-serif;                              /* text, váhy 400, 500, 600 */
+  --font-stencil: 'Saira Stencil One', 'Barlow Condensed', sans-serif;   /* jen hlavní čísla, jen číslice */
+
+  /* Tmavý podklad */
+  --c-bg: #0D2436;        /* podklad stránky */
+  --c-bg-2: #0A1D2C;      /* tmavší pruh */
+  --c-bg-3: #081826;      /* nejtmavší pruh, patička */
+  --c-text: #EEF3F7;      /* text na tmavém */
+  --c-muted: #9FB2C2;     /* tlumený text na tmavém */
+  --c-caption: #C3CEDA;   /* popisky na fotce */
+  --c-line: rgba(159, 178, 194, 0.34);       /* linky a rámečky na tmavém */
+  --c-line-soft: rgba(159, 178, 194, 0.22);
+
+  /* Barvy s rolí */
+  --c-data: #67E8F9;          /* data: tyrkysová na tmavém */
+  --c-data-on-light: #0B6E82; /* data na světlém */
+  --c-point: #FF8A1F;         /* pointa: oranžová */
+  --c-point-on-light: #B8500A;/* oranžový text na světlém */
+
+  /* Světlý podklad */
+  --c-steel: #E6E8EA;     /* ocel */
+  --c-card: #F4F5F6;      /* karta na oceli */
+  --c-ink: #0D2436;       /* text na světlém */
+  --c-ink-muted: #4A5A66; /* tlumený text na světlém */
+  --c-ink-line: rgba(13, 36, 54, 0.25);
+
+  /* Přechodné názvy ze starého vzhledu. Ukazují na novou paletu, aby se stránky daly stavět,
+     dokud se komponenty (krok 2) a podstránky z obsah/ (krok 3) nepřepíšou. Potom se smažou. */
+  --font-serif: var(--font-display);
+  --font-sans: var(--font-body);
   --font-mono: 'SF Mono', 'Fira Code', 'Consolas', monospace;
-
-  /* Light mode - warm editorial palette */
-  --color-bg: #F5F1E8;
-  --color-surface: #FFFFFF;
-  --color-surface-elevated: #FAF8F3;
-  --color-text: #111111;
-  --color-text-secondary: #4B4B4B;
-  --color-accent: #176F7B;
-  --color-accent-bg: #176F7B; /* plocha pod bílým textem (tlačítka, štítky), kontrast aspoň 4,5:1 */
-  --color-accent-hover: #135E69;
-  --color-accent-glow: rgba(27, 125, 138, 0.12);
-  --color-border: #E0DCD4;
-  --color-muted: #6A645B;
-  --color-navy: #163A5F;
-  --color-olive: #69735F;
-  --color-section-tag: #163A5F;
-  --color-band: #EDE9E0;
-
-  --gradient-hero: linear-gradient(135deg, #163A5F 0%, #1E3A5F 50%, #0F2A4A 100%);
-  --gradient-accent: linear-gradient(#176F7B, #176F7B); /* plná barva jako tlačítka na podstránkách */
-  --gradient-card: linear-gradient(145deg, rgba(255,255,255,0.95), rgba(250,248,243,0.6));
-  --gradient-glow: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(27,125,138,0.04), transparent 40%);
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-bg-2);
+  --color-surface-elevated: var(--c-bg-3);
+  --color-text: var(--c-text);
+  --color-text-secondary: var(--c-muted);
+  --color-accent: var(--c-data);
+  --color-accent-bg: var(--c-data-on-light);
+  --color-accent-hover: var(--c-text);
+  --color-accent-glow: rgba(103, 232, 249, 0.10);
+  --color-border: var(--c-line);
+  --color-muted: var(--c-muted);
+  --color-navy: var(--c-caption);
+  --color-olive: var(--c-muted);
+  --color-section-tag: var(--c-data);
+  --color-band: var(--c-bg-2);
+  --gradient-hero: linear-gradient(var(--c-bg), var(--c-bg));
+  --gradient-accent: linear-gradient(var(--c-data-on-light), var(--c-data-on-light));
+  --gradient-card: linear-gradient(var(--c-bg-2), var(--c-bg-2));
+  --gradient-glow: none;
 
   --max-width: 1080px;
   --space-xs: 0.5rem;
@@ -43,38 +71,15 @@
   --space-2xl: 4.5rem;
   --space-3xl: 5.5rem;
 
-  --radius: 3px;
-  --radius-lg: 4px;
-}
-
-[data-theme="dark"] {
-  --color-bg: #1C1B18;
-  --color-surface: #2A2824;
-  --color-surface-elevated: #363430;
-  --color-text: #F0EDE6;
-  --color-text-secondary: #A8A49C;
-  --color-accent: #5B9EAD;
-  --color-accent-hover: #7AB4C0;
-  --color-accent-glow: rgba(91, 158, 173, 0.10);
-  --color-border: #3D3B36;
-  --color-muted: #A09C94;
-  --color-navy: #6FA6D6;
-  --color-olive: #9AAB8C;
-  --color-section-tag: #7AB4C0;
-  --color-band: #2A2824;
-  --gradient-accent: linear-gradient(#1A7884, #1A7884);
-  --color-accent-bg: #1A7884;
-
-  --gradient-hero: linear-gradient(135deg, #1C1B18 0%, #2A2824 50%, #1C1B18 100%);
-  --gradient-card: linear-gradient(145deg, rgba(42,40,36,0.8), rgba(28,27,24,0.4));
-  --gradient-glow: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(91,158,173,0.04), transparent 40%);
+  --radius: 0;
+  --radius-lg: 0;
 }
 
 /* ===== Base ===== */
 html {
-  font-family: var(--font-sans);
-  font-size: 17px;
-  line-height: 1.7;
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.55;
   color: var(--color-text);
   background-color: var(--color-bg);
   -webkit-font-smoothing: antialiased;
@@ -105,11 +110,11 @@ main {
 
 /* ===== Typography ===== */
 h1, h2, h3, h4 {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  line-height: 1.12;
-  color: var(--color-text);
-  letter-spacing: -0.03em;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.02;
+  color: var(--c-text);
+  letter-spacing: -0.005em;
 }
 
 h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
@@ -185,24 +190,12 @@ a:hover {
 
 /* ===== Responsive ===== */
 @media (max-width: 640px) {
-  html { font-size: 16px; }
   .container { padding-inline: var(--space-sm); }
 }
 
-@media (max-width: 400px) {
-  html { font-size: 15px; }
-  .container { padding-inline: 1rem; }
-}
-
-/* ===== Jeden vizuální jazyk s podstránkami (/megatrendy, /prednasky): lehký serif s tyrkysovou kurzívou,
-   hranaté karty a tlačítka v plné barvě. Přebíjí zaoblení zapsaná přímo v komponentách. ===== */
-h1 em, h2 em { font-style: italic; font-weight: 400; color: var(--color-accent); }
-h3 { font-weight: 500; letter-spacing: -0.015em; }
-.btn-primary, .btn-secondary, .newsletter-btn, .form-submit, .card-cta, .nav-cta-btn, .mobile-cta-btn,
-.door, .analysis-card, .card-image, .contact-card, .newsletter-card, .article-card, .article-image,
-.about-photo, .about-photo img, .gallery-item, .gallery-item img, .contact-link,
-.contact-form input, .contact-form textarea, .card-tags span, .card-badge { border-radius: 3px !important; }
-.btn-primary, .newsletter-btn, .form-submit { box-shadow: none !important; }
+/* ===== Společné drobnosti ===== */
+h1 em, h2 em { font-style: normal; color: var(--c-data); }
+:focus-visible { outline: 3px solid var(--c-point); outline-offset: 3px; }
 
 /* Úvodní stránka končí tmavým pruhem Kontakt: patička na něj navazuje bez mezery a bez linky. */
 body:has(.contact--full) .footer { margin-top: 0 !important; border-top: 0 !important; }

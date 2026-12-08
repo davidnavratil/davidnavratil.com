@@ -1,0 +1,42 @@
+---
+// Nasprejované slovo v titulku. Obrázek je ozdoba, text slova zůstává v HTML pro čtečky a vyhledávače.
+// Obrázky a jejich rozměry vyrábí `node obsah/sprej/vyrob.mjs` ze seznamu obsah/sprej/slova.json.
+// Pravidlo identity: jedno slovo v titulku úvodu a Megatrendů, jinde ne.
+import rozmery from '../data/sprej.json';
+
+interface Props {
+  /** Název souboru bez přípony, tedy klíč ze slova.json (například "prehledny"). */
+  slovo: keyof typeof rozmery;
+  /** Velikost vůči okolnímu titulku. Na slidech i v návrhu webu 1,2. */
+  em?: number;
+}
+const { slovo, em = 1.2 } = Astro.props;
+const r = rozmery[slovo];
+---
+<span class="sprej" data-text={r.text} style={`font-size:${em}em;--sirka:${r.sirka_em}em;--pod:${r.pod_ucarim_em}em;--pomer:${r.sirka_px} / ${r.vyska_px}`}>
+  <span class="sr-only">{r.text}</span>
+  <img src={`/images/sprej/${slovo}.webp`} alt="" aria-hidden="true" width={r.sirka_px} height={r.vyska_px} decoding="async" />
+</span>
+
+<style>
+  /* Prázdná krabička stojí na účaří titulku, obrázek se k ní přichytí zdola. Řádkování titulku se tím nemění. */
+  .sprej {
+    display: inline-block;
+    position: relative;
+    width: min(var(--sirka), 100%);
+    height: 0.7em;
+    vertical-align: baseline;
+    white-space: nowrap;
+  }
+  .sprej img {
+    position: absolute;
+    left: 0;
+    bottom: calc(var(--pod) * -1);
+    width: 100%;
+    height: auto;
+    aspect-ratio: var(--pomer);
+    max-width: none;
+    pointer-events: none;
+    user-select: none;
+  }
+</style>
