@@ -1,121 +1,91 @@
 ---
-// Film „Svět se nemění po kapitolách“ (bez zvuku): skutečné záběry (Mixkit, licence bez uvedení autora),
-// čísla z ověřeného katalogu Megatrendy a nejistoty, závěr s mapou 76 sil.
-// Dvě verze ze stejných scén: krátká (12 čísel, úvodní stránka) a plná (20 čísel, /megatrendy).
-// Zdroj střihu: megatrends/04_vystupy/video_intro/ (scenar.json, render.py); seznam čísel generuje gen_film_data.py.
-// Spustí se sám, až na něj čtenář dojede, a zastaví se, když odjede. Kdo si nepřeje pohyb, spustí ho tlačítkem.
+// Film „Svět se nemění po kapitolách“, verze v3: jedna minuta, bez zvuku, jen česky. Jedna verze na úvodu i na Megatrendech.
+// Záběry jsou z Mixkit. Pozor na licenci: 11 ze 14 klipů má na stránce Mixkit licenci jen pro osobní užití.
+// David o tom ví a klipy 8. 12. 2026 ponechal (zápis: megatrends/04_vystupy/video_intro/zdroje/ZDROJE.txt v pracovním prostoru).
+// Film se vyrábí mimo web (keynote-library/video/film-web-2026-12-08/film.py). Seznam čísel pod ním vzniká
+// z kopie scénáře v obsah/video/scenar.json (obsah/video/gen_film_data.py), aby odpovídal tomu, co ve filmu je.
+// Video se nenačítá, dokud čtenář neklikne na přehrání.
 import cisla from '../data/film-cisla.json';
+import { useTranslations } from '../i18n/utils';
 
-interface Props { verze?: 'kratka' | 'plna' }
-const { verze = 'kratka' } = Astro.props;
-const plna = verze === 'plna';
-const seznam = plna ? cisla : cisla.filter((c) => c.kratka);
-const src = plna ? '/video/svet-se-nemeni-po-kapitolach.mp4' : '/video/svet-se-nemeni-po-kapitolach-kratka.mp4';
-const delka = plna ? '1,5 minuty' : '1 minuta';
-const popisFilmu = `Krátký film, ${seznam.length} čísel o bezpečnosti, surovinách, čipech, energii, počasí, demografii, důvěře a práci; na konci mapa 76 sil katalogu Megatrendy a nejistoty.`;
-const idSeznamu = `film-cisla-${verze}`;
+interface Props { /** Dřívější rozlišení krátké a plné verze; od verze v3 je film jeden a hodnota se nepoužívá. */ verze?: string }
+const t = useTranslations(Astro.currentLocale);
+const popisFilmu = `Krátký film bez zvuku: ${cisla.length} čísel z oblastí ${[...new Set(cisla.map((c) => c.oblast.toLowerCase()))].join(', ')}. Všechna čísla jsou vypsaná v seznamu vedle filmu.`;
 ---
 
-<section class="film" aria-labelledby={`film-title-${verze}`}>
-  <div class="film-inner">
-    <p class="film-kicker" id={`film-title-${verze}`}>Svět se nemění po kapitolách · {delka}</p>
+<section class="film pruh" aria-labelledby="film-title">
+  <div class="wrap film-grid">
+    <div class="film-text">
+      <p class="eyebrow">{t('film.eyebrow')}</p>
+      <h2 id="film-title">{t('film.title')}</h2>
+      <details class="film-cisla" id="film-cisla">
+        <summary class="tlink">{t('film.sources')}</summary>
+        <ol>
+          {cisla.map((c) => (
+            <li>
+              <span class="fc-n">{c.cislo}</span>
+              <span class="fc-t">{c.popis}</span>
+              <span class="fc-z">{t('wall.source')}: {c.zdroj}</span>
+            </li>
+          ))}
+        </ol>
+      </details>
+    </div>
     <div class="film-box">
       <video
         class="film-video"
-        src={src}
-        poster="/video/svet-poster.jpg"
+        data-src="/video/svet-se-nemeni-po-kapitolach-v3.mp4"
+        poster="/video/svet-plakat-v3.jpg"
         width="1280"
         height="720"
         muted
         playsinline
-        loop
         preload="none"
         aria-label={popisFilmu}
-        aria-describedby={idSeznamu}
+        aria-describedby="film-cisla"
       ></video>
-      <button type="button" class="film-toggle" aria-pressed="false" data-film-toggle>
-        <span class="film-play" aria-hidden="true">▶</span><span class="film-pause" aria-hidden="true">❚❚</span>
-        <span class="film-label">Přehrát</span>
+      <button type="button" class="film-play" aria-label={t('film.play')} data-film-play>
+        <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z" fill="currentColor"/></svg>
       </button>
     </div>
-    <p class="film-note">Čísla z&nbsp;ověřené části katalogu Megatrendy a&nbsp;nejistoty, stav 21.&nbsp;11.&nbsp;2026. Výjimkou je údaj o&nbsp;dronech (17&nbsp;vozidel): výsledek cvičení podle novinového komentáře, bez oficiálního vyhodnocení. Zdroje a&nbsp;výhrady jsou v&nbsp;seznamu níže.</p>
-    <details class="film-cisla" id={idSeznamu}>
-      <summary>Čísla z&nbsp;filmu a&nbsp;jejich zdroje ({seznam.length})</summary>
-      <ol>
-        {seznam.map((c) => (
-          <li>
-            <span class="fc-n">{c.cislo}</span>
-            <span class="fc-t">{c.popis}</span>
-            <span class="fc-z">Zdroj: {c.zdroj}</span>
-          </li>
-        ))}
-      </ol>
-    </details>
   </div>
 </section>
 
 <style>
-  .film {
-    background: #07121d;
-    padding: clamp(40px, 6vw, 72px) max(16px, env(safe-area-inset-left, 0px)) clamp(36px, 5vw, 60px);
+  .film { background: var(--c-bg); }
+  .film-grid { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 56px; }
+  .film-text { flex: 1 1 320px; min-width: 0; }
+  .film-text h2 { font-size: clamp(36px, 4vw, 56px); line-height: 1; }
+  .film-box { flex: 1.7 1 440px; min-width: 0; position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--c-bg-3); }
+  .film-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  /* Tlačítko je v rohu, aby nezakrývalo obraz */
+  .film-play {
+    position: absolute; right: clamp(12px, 2vw, 28px); bottom: clamp(12px, 2vw, 28px);
+    width: clamp(56px, 7vw, 88px); height: clamp(56px, 7vw, 88px); border-radius: 50%; border: 0;
+    background: var(--c-point); color: var(--c-ink); cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
   }
-  .film-inner { max-width: 1080px; margin: 0 auto; }
-  .film-kicker {
-    margin: 0 0 16px;
-    font-family: var(--font-sans);
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: #8dd4cb;
-  }
-  .film-box { position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45); background: #000; }
-  .film-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
-  .film-toggle {
-    position: absolute;
-    right: 14px;
-    bottom: 14px;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 14px;
-    border: 1px solid rgba(255, 255, 255, 0.35);
-    border-radius: 999px;
-    background: rgba(7, 18, 29, 0.62);
-    color: #ffffff;
-    font: 600 13px var(--font-sans);
-    cursor: pointer;
-    backdrop-filter: blur(6px);
-  }
-  .film-toggle:hover, .film-toggle:focus-visible { background: rgba(7, 18, 29, 0.85); outline: none; border-color: #ffffff; }
-  .film-pause { display: none; letter-spacing: -2px; font-size: 11px; }
-  .film-toggle[aria-pressed='true'] .film-play { display: none; }
-  .film-toggle[aria-pressed='true'] .film-pause { display: inline; }
-  .film-note { margin: 14px 0 0; font-family: var(--font-sans); font-size: 0.8rem; line-height: 1.5; color: rgba(255, 255, 255, 0.66); }
-  .film-cisla { margin-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.16); padding-top: 14px; color: #dce6ee; font-family: var(--font-sans); }
-  .film-cisla summary { cursor: pointer; font-size: 0.95rem; font-weight: 600; color: #ffffff; }
-  .film-cisla summary:focus-visible { outline: 2px solid #8dd4cb; outline-offset: 3px; }
-  .film-cisla ol { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px 32px; }
-  .film-cisla li { display: grid; gap: 4px; min-width: 0; align-content: start; }
-  .fc-n { font-family: var(--font-serif); font-size: 1.5rem; line-height: 1.1; color: #ffffff; }
-  .fc-t { font-size: 0.9rem; line-height: 1.5; color: #dce6ee; }
-  .fc-z { font-size: 0.78rem; line-height: 1.45; color: #a9bccb; }
+  .film-play:hover { background: var(--c-text); }
+
+  .film-cisla { margin-top: 14px; font-size: 17px; }
+  .film-cisla summary { cursor: pointer; list-style-position: outside; }
+  .film-cisla ol { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 0; }
+  .film-cisla li { display: grid; gap: 2px; padding: 12px 0; border-top: 1px solid var(--c-line-soft); }
+  .fc-n { font: 700 24px/1.1 var(--font-display); color: var(--c-text); }
+  .fc-t { color: var(--c-text); }
+  .fc-z { font-size: 15px; color: var(--c-muted); }
 </style>
 
 <script is:inline>
+  // Film se stáhne až po kliknutí. Potom má běžné ovládání přehrávače.
   (function () {
-    document.querySelectorAll('.film').forEach(function (sec) {
-      var v = sec.querySelector('video'), b = sec.querySelector('[data-film-toggle]'), lab = b.querySelector('.film-label');
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var userPaused = false;
-      function sync() { var on = !v.paused; b.setAttribute('aria-pressed', String(on)); lab.textContent = on ? 'Pozastavit' : 'Přehrát'; }
-      function play() { v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-      v.addEventListener('play', sync); v.addEventListener('pause', sync);
-      b.addEventListener('click', function () { if (v.paused) { userPaused = false; play(); } else { userPaused = true; v.pause(); } });
-      if (reduce || !('IntersectionObserver' in window)) return;
-      new IntersectionObserver(function (es) {
-        es.forEach(function (e) { if (e.isIntersecting && !userPaused) play(); else if (!e.isIntersecting && !v.paused) v.pause(); });
-      }, { threshold: 0.45 }).observe(v);
+    document.querySelectorAll('[data-film-play]').forEach(function (b) {
+      var v = b.parentNode.querySelector('video');
+      b.addEventListener('click', function () {
+        v.src = v.dataset.src; v.controls = true; b.hidden = true;
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+        v.focus();
+      });
     });
   })();
 </script>

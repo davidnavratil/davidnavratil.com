@@ -1,0 +1,477 @@
+{
+ "_navod": "Zeď čísel na úvodu a na Megatrendech. Číslo je po částech: \"c\" je číslice (šablonové písmo), \"j\" jednotka nebo spojka. Šipka jen u změny v čase. Pole s \"pointa\": true je oranžové, smí být jen jedno. Po datu \"zkontrolovat_do\" je potřeba číslo ověřit, samo se neskryje.",
+ "pole": [
+  {
+   "id": "demografie",
+   "zkontrolovat_do": "2027-06-30",
+   "odkaz": null,
+   "cs": {
+    "oblast": "Demografie",
+    "doba": "1970 a 2024",
+    "cislo": [
+     [
+      "11",
+      "c"
+     ],
+     [
+      " → ",
+      "j"
+     ],
+     [
+      "25",
+      "c"
+     ],
+     [
+      " let",
+      "j"
+     ]
+    ],
+    "veta": "trval průměrný starobní důchod v Česku",
+    "zdroj": "ČSSZ",
+    "zdroj_plny": "ČSSZ, Statistická ročenka důchodového pojištění. Údaje za roky 1970 a 2024."
+   },
+   "en": {
+    "oblast": "Demography",
+    "doba": "1970 and 2024",
+    "cislo": [
+     [
+      "11",
+      "c"
+     ],
+     [
+      " → ",
+      "j"
+     ],
+     [
+      "25",
+      "c"
+     ],
+     [
+      " years",
+      "j"
+     ]
+    ],
+    "veta": "is how long the average Czech old-age pension lasted",
+    "zdroj": "ČSSZ (Czech Social Security Administration)",
+    "zdroj_plny": "ČSSZ, Statistical Yearbook of Pension Insurance. Figures for 1970 and 2024."
+   },
+   "pointa": true
+  },
+  {
+   "id": "pokrok",
+   "zkontrolovat_do": "2027-01-31",
+   "odkaz": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+   "cs": {
+    "oblast": "Pokrok",
+    "doba": "listopad 2026",
+    "cislo": [
+     [
+      "167",
+      "c"
+     ],
+     [
+      " let, ",
+      "j"
+     ],
+     [
+      "17",
+      "c"
+     ],
+     [
+      " mil.",
+      "j"
+     ]
+    ],
+    "veta": "Tak dlouho čekala Riemannova hypotéza na důkaz. Ten ohlášený má 17 milionů řádků, vznikl s AI a ověřil ho stroj.",
+    "zdroj": "Lean FRO a Mathlib Initiative",
+    "zdroj_plny": "Lean FRO a Mathlib Initiative, společné prohlášení. Hypotéza je z roku 1859, důkaz byl zveřejněn 20. 11. 2026 a strojově ověřen 21. 11. 2026. Původní verze má asi 17,4 milionu řádků; od 25. 11. 2026 existují kratší vydání téhož důkazu, kompaktní má kolem 113 tisíc řádků. Důkaz je ověřený strojově, lidé ho zatím nepochopili."
+   },
+   "en": {
+    "oblast": "Progress",
+    "doba": "November 2026",
+    "cislo": [
+     [
+      "167",
+      "c"
+     ],
+     [
+      " years, ",
+      "j"
+     ],
+     [
+      "17",
+      "c"
+     ],
+     [
+      " m",
+      "j"
+     ]
+    ],
+    "veta": "That is how long the Riemann hypothesis waited for a proof. The one announced runs to 17 million lines, was written with AI and checked by a machine.",
+    "zdroj": "Lean FRO and Mathlib Initiative",
+    "zdroj_plny": "Lean FRO and Mathlib Initiative, joint statement. The hypothesis dates from 1859; the proof was published on 20 November 2026 and machine-checked on 21 November 2026. The original version has about 17.4 million lines; shorter editions of the same proof have existed since 25 November 2026, the compact one at around 113,000 lines. The proof is machine-checked; humans do not yet understand it."
+   }
+  },
+  {
+   "id": "kyberbezpecnost",
+   "zkontrolovat_do": "2027-01-31",
+   "odkaz": "https://www.techtarget.com/cybersecurity/news/366652444/PHP2Shell-22M-exposed-servers-at-risk-as-emergency-patches-released",
+   "cs": {
+    "oblast": "Kyberbezpečnost",
+    "doba": "říjen 2026",
+    "cislo": [
+     [
+      "22,6",
+      "c"
+     ],
+     [
+      " mil.",
+      "j"
+     ]
+    ],
+    "veta": "instalací PHP vystavených internetu mohlo být zranitelných. Chyby přečkaly v kódu přes deset let, našla je AI.",
+    "zdroj": "Palo Alto Networks, BankInfoSecurity",
+    "zdroj_plny": "Palo Alto Networks, 21. 10. 2026: přes 22,6 milionu instalací PHP vystavených internetu (zranitelnost PHP2Shell). Chyby sahají k verzi PHP 5.4.0. Censys později uvádí jinou metrikou 32,5 milionu služeb (27. 10.) a 28,8 milionu (5. 11.)."
+   },
+   "en": {
+    "oblast": "Cybersecurity",
+    "doba": "October 2026",
+    "cislo": [
+     [
+      "22.6",
+      "c"
+     ],
+     [
+      " m",
+      "j"
+     ]
+    ],
+    "veta": "PHP installations exposed to the internet may have been vulnerable. The flaws sat in the code for more than ten years; AI found them.",
+    "zdroj": "Palo Alto Networks, BankInfoSecurity",
+    "zdroj_plny": "Palo Alto Networks, 21 October 2026: more than 22.6 million internet-exposed PHP installations (the PHP2Shell vulnerability). The flaws go back to PHP 5.4.0. Censys later reported 32.5 million services (27 October) and 28.8 million (5 November), using a different metric."
+   }
+  },
+  {
+   "id": "uzka-hrdla",
+   "zkontrolovat_do": "2027-06-30",
+   "odkaz": null,
+   "cs": {
+    "oblast": "Úzká hrdla",
+    "doba": "Suez 2021",
+    "cislo": [
+     [
+      "37",
+      "c"
+     ],
+     [
+      " hrdel, ",
+      "j"
+     ],
+     [
+      "1",
+      "c"
+     ],
+     [
+      " loď",
+      "j"
+     ]
+    ],
+    "veta": "Hormuz, Suez a dalších 35 míst. Suez v roce 2021 ucpala na šest dní jediná loď.",
+    "zdroj": "atlas úzkých hrdel",
+    "zdroj_plny": "Vlastní atlas úzkých hrdel, zatím nezveřejněný, proto bez odkazu. Loď Ever Given ucpala Suezský průplav od 23. do 29. 3. 2021."
+   },
+   "en": {
+    "oblast": "Chokepoints",
+    "doba": "Suez 2021",
+    "cislo": [
+     [
+      "37",
+      "c"
+     ],
+     [
+      " chokepoints, ",
+      "j"
+     ],
+     [
+      "1",
+      "c"
+     ],
+     [
+      " ship",
+      "j"
+     ]
+    ],
+    "veta": "Hormuz, Suez and 35 other places. In 2021 a single ship blocked Suez for six days.",
+    "zdroj": "atlas of chokepoints",
+    "zdroj_plny": "The author’s own atlas of chokepoints, not yet published, hence no link. The Ever Given blocked the Suez Canal from 23 to 29 March 2021."
+   }
+  },
+  {
+   "id": "klima",
+   "zkontrolovat_do": "2027-06-30",
+   "odkaz": null,
+   "cs": {
+    "oblast": "Klima",
+    "doba": "povodně 2024",
+    "cislo": [
+     [
+      "20",
+      "c"
+     ],
+     [
+      " ze ",
+      "j"
+     ],
+     [
+      "70,6",
+      "c"
+     ],
+     [
+      " mld.",
+      "j"
+     ]
+    ],
+    "veta": "korun škod z povodní kryly pojišťovny",
+    "zdroj": "Ministerstvo financí, ČAP",
+    "zdroj_plny": "Povodně 2024: škody 70,6 mld. Kč podle Ministerstva financí, pojištěno asi 20 mld. Kč podle České asociace pojišťoven."
+   },
+   "en": {
+    "oblast": "Climate",
+    "doba": "2024 floods",
+    "cislo": [
+     [
+      "20",
+      "c"
+     ],
+     [
+      " of ",
+      "j"
+     ],
+     [
+      "70.6",
+      "c"
+     ],
+     [
+      " bn",
+      "j"
+     ]
+    ],
+    "veta": "Czech crowns of flood damage was covered by insurers",
+    "zdroj": "Czech Ministry of Finance, ČAP",
+    "zdroj_plny": "2024 floods: damage of CZK 70.6 billion according to the Czech Ministry of Finance, of which about CZK 20 billion was insured according to the Czech Insurance Association (ČAP)."
+   }
+  },
+  {
+   "id": "vzacne-zeminy",
+   "zkontrolovat_do": "2027-06-30",
+   "odkaz": null,
+   "cs": {
+    "oblast": "Vzácné zeminy",
+    "doba": "2025 a 2024",
+    "cislo": [
+     [
+      "85",
+      "c"
+     ],
+     [
+      " % a ",
+      "j"
+     ],
+     [
+      "46",
+      "c"
+     ],
+     [
+      " %",
+      "j"
+     ]
+    ],
+    "veta": "Čína drží 85 % rafinace. EU z ní dováží 46 % vzácných zemin.",
+    "zdroj": "IEA, Eurostat",
+    "zdroj_plny": "IEA, Global Critical Minerals Outlook 2026: největší dodavatel drží 85 % rafinace vzácných zemin (2025). Eurostat: EU dovezla z Číny 46 % vzácných zemin (2024)."
+   },
+   "en": {
+    "oblast": "Rare earths",
+    "doba": "2025 and 2024",
+    "cislo": [
+     [
+      "85",
+      "c"
+     ],
+     [
+      "% and ",
+      "j"
+     ],
+     [
+      "46",
+      "c"
+     ],
+     [
+      "%",
+      "j"
+     ]
+    ],
+    "veta": "China holds 85% of refining. The EU imports 46% of its rare earths from it.",
+    "zdroj": "IEA, Eurostat",
+    "zdroj_plny": "IEA, Global Critical Minerals Outlook 2026: the largest supplier holds 85% of rare-earth refining (2025). Eurostat: the EU imported 46% of its rare earths from China (2024)."
+   }
+  },
+  {
+   "id": "obrana",
+   "zkontrolovat_do": "2027-06-30",
+   "odkaz": "https://www.csis.org/analysis/calculating-cost-effectiveness-russias-drone-strikes",
+   "cs": {
+    "oblast": "Obrana",
+    "doba": "odhady",
+    "cislo": [
+     [
+      "35",
+      "c"
+     ],
+     [
+      " tis. proti ",
+      "j"
+     ],
+     [
+      "4",
+      "c"
+     ],
+     [
+      " mil.",
+      "j"
+     ]
+    ],
+    "veta": "dolarů: útočný dron Shahed a střela Patriot, která ho má sestřelit",
+    "zdroj": "CSIS, rozpočtový úřad Kongresu USA",
+    "zdroj_plny": "CSIS: dron Shahed stojí asi 35 tisíc dolarů (odhad, rozpětí 20 až 50 tisíc). Rozpočtový úřad Kongresu USA (CBO): střela Patriot asi 4 miliony dolarů. Obojí jsou odhady."
+   },
+   "en": {
+    "oblast": "Defence",
+    "doba": "estimates",
+    "cislo": [
+     [
+      "35",
+      "c"
+     ],
+     [
+      " thousand vs ",
+      "j"
+     ],
+     [
+      "4",
+      "c"
+     ],
+     [
+      " million",
+      "j"
+     ]
+    ],
+    "veta": "dollars: a Shahed attack drone and the Patriot missile meant to shoot it down",
+    "zdroj": "CSIS, US Congressional Budget Office",
+    "zdroj_plny": "CSIS: a Shahed drone costs about USD 35,000 (an estimate, range 20,000 to 50,000). US Congressional Budget Office (CBO): a Patriot missile costs about USD 4 million. Both are estimates."
+   }
+  },
+  {
+   "id": "strategicka-autonomie",
+   "zkontrolovat_do": "2027-06-30",
+   "odkaz": "https://www.rhinegroup.eu/background-papers/the-future-of-european-defence",
+   "cs": {
+    "oblast": "Strategická autonomie",
+    "doba": "2026",
+    "cislo": [
+     [
+      "14",
+      "c"
+     ],
+     [
+      " proti ",
+      "j"
+     ],
+     [
+      "1",
+      "c"
+     ]
+    ],
+    "veta": "typů hlavních bojových tanků: Evropa a USA",
+    "zdroj": "Rhine Group podle McKinsey",
+    "zdroj_plny": "M. Schularick, The Future of European Defence, Rhine Group, 4. 12. 2026, s odkazem na McKinsey. Počet závisí na definici typu, jiné zdroje uvádějí 12 až 19."
+   },
+   "en": {
+    "oblast": "Strategic autonomy",
+    "doba": "2026",
+    "cislo": [
+     [
+      "14",
+      "c"
+     ],
+     [
+      " vs ",
+      "j"
+     ],
+     [
+      "1",
+      "c"
+     ]
+    ],
+    "veta": "types of main battle tank: Europe and the US",
+    "zdroj": "Rhine Group, citing McKinsey",
+    "zdroj_plny": "M. Schularick, The Future of European Defence, Rhine Group, 4 December 2026, citing McKinsey. The count depends on how a type is defined; other sources give 12 to 19."
+   }
+  },
+  {
+   "id": "duvera",
+   "zkontrolovat_do": "2027-06-30",
+   "odkaz": null,
+   "cs": {
+    "oblast": "Důvěra",
+    "doba": "2023",
+    "cislo": [
+     [
+      "19",
+      "c"
+     ],
+     [
+      " % proti ",
+      "j"
+     ],
+     [
+      "39",
+      "c"
+     ],
+     [
+      " %",
+      "j"
+     ]
+    ],
+    "veta": "lidí věří vládě: Česko a průměr OECD",
+    "zdroj": "OECD",
+    "zdroj_plny": "OECD, Drivers of Trust in Public Institutions 2024. Šetření proběhlo v roce 2023."
+   },
+   "en": {
+    "oblast": "Trust",
+    "doba": "2023",
+    "cislo": [
+     [
+      "19",
+      "c"
+     ],
+     [
+      "% vs ",
+      "j"
+     ],
+     [
+      "39",
+      "c"
+     ],
+     [
+      "%",
+      "j"
+     ]
+    ],
+    "veta": "of people trust their government: Czechia and the OECD average",
+    "zdroj": "OECD",
+    "zdroj_plny": "OECD, Drivers of Trust in Public Institutions 2024. The survey was carried out in 2023."
+   }
+  }
+ ]
+}

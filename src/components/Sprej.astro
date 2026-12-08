@@ -19,12 +19,13 @@ const r = rozmery[slovo];
 </span>
 
 <style>
-  /* Prázdná krabička stojí na účaří titulku, obrázek se k ní přichytí zdola. Řádkování titulku se tím nemění. */
+  /* Krabička stojí na účaří titulku a je vysoká jako velké písmeno spreje, aby si řádek udělal místo nahoře.
+     Obrázek se k ní přichytí zdola; kapky visí pod účaří do mezery pod titulkem. */
   .sprej {
     display: inline-block;
     position: relative;
     width: min(var(--sirka), 100%);
-    height: 0.7em;
+    height: 0.95em;
     vertical-align: baseline;
     white-space: nowrap;
   }

@@ -1,7 +1,8 @@
 ---
 import { useTranslations } from '../i18n/utils';
 import { analyses as allAnalyses, getHref } from '../data/analyses';
-import { getObalky, obalkaBg } from '../data/obalky';
+import { getObalky } from '../data/obalky';
+import Panel from './AnalyzaPanel.astro';
 
 const t = useTranslations(Astro.currentLocale);
 const locale = Astro.currentLocale ?? 'cs';
@@ -14,312 +15,80 @@ const analyses = [...allAnalyses]
   .sort((a, b) => (a.live === b.live ? 0 : a.live ? -1 : 1))
   .slice(0, MAX_FEATURED);
 
-/** Obálky karet (číslo a věta z názvu a perexu, žádný nový údaj): src/data/obalky.ts */
-const covers = getObalky(locale);
+
+/** Štítky jako jedna věta: první s velkým písmenem, další malým (zkratky zůstávají). */
+const stitky = (tags: readonly string[]) => tags.map((tag, i) => { const s = t(tag as any); return i === 0 || /^[A-ZÁ-Ž]{2}/.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1); }).join(', ');
+const [hlavni, ...dalsi] = analyses;
+const nazev = (a: (typeof analyses)[number]) => t(`analyses.${a.key}.title` as any);
 ---
 
-<section class="analyses container" id="analyzy">
-  <div class="section-header reveal">
-    <div class="section-tag">{t('nav.analyses')}</div>
-    <h2 set:html={t('analyses.title')} />
-    <p class="section-lead">{t('analyses.subtitle')}</p>
-  </div>
+<section class="analyzy na-svetle pruh" id="analyzy">
+  <img class="analyzy-foto" src="/images/uvod/hut-svetla.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+  <div class="analyzy-zavoj" aria-hidden="true"></div>
+  <div class="wrap analyzy-in">
+    <h2>{t('analyses.title')}</h2>
+    <p class="analyzy-lead">{t('analyses.subtitle')}</p>
 
-  <div class="analyses-stack">
-    {analyses.map((analysis, i) => (
-      <a
-        href={getHref(analysis, locale)}
-        class={`analysis-card reveal${i > 0 ? ` reveal-delay-${i}` : ''}`}
-      >
-        {covers[analysis.key] ? (
-          /* Obálka v jednom stylu: ztmavený tematický záběr (Mixkit), přes něj jedno číslo a jedna věta. */
-          <div class="card-cover" aria-hidden="true" style={obalkaBg(analysis.key)}>
-            <strong class={covers[analysis.key].slovo ? 'cover-num cover-word' : 'cover-num'}>{covers[analysis.key].n}</strong>
-            <span class="cover-text">{covers[analysis.key].t}</span>
-          </div>
-        ) : (
-        <div class="card-image">
-          <img
-            src={analysis.image}
-            alt={t(`analyses.${analysis.key}.title`)}
-            loading="lazy"
-            width="800"
-            height="500"
-          />
-        </div>
-        )}
-        <div class="card-content">
-          <div class="card-meta">
-            <div class="card-tags">
-              {analysis.tags.map((tag) => (
-                <span>{t(tag)}</span>
-              ))}
-            </div>
-          </div>
-          <h3>{t(`analyses.${analysis.key}.title`)}</h3>
-          <p class="card-desc" set:html={t(`analyses.${analysis.key}.desc`)} />
-          <p class="card-why">{t(`analyses.${analysis.key}.why`)}</p>
-          <span class="card-cta">
-            {t(`analyses.${analysis.key}.cta`)}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </span>
-        </div>
-      </a>
-    ))}
-  </div>
+    <article class="karta karta--hlavni">
+      <Panel a={hlavni} hlavni />
+      <div class="karta-telo">
+        <p class="karta-stitky">{stitky(hlavni.tags)}</p>
+        <h3>{nazev(hlavni)}</h3>
+        <p class="karta-popis" set:html={t(`analyses.${hlavni.key}.desc` as any)} />
+        <p class="karta-proc">{t(`analyses.${hlavni.key}.why` as any)}</p>
+        {hlavni.live
+          ? <a href={getHref(hlavni, locale)} class="btn btn--ink" aria-label={`${t('analyses.open')}: ${nazev(hlavni)}`}>{t('analyses.open')}</a>
+          : <span class="karta-brzy">{t('analyses.soon')}</span>}
+      </div>
+    </article>
 
-  <div class="analyses-footer reveal">
-    <a href={locale === 'en' ? '/en/analyses/' : '/analyses/'} class="analyses-all">
-      {t('archive.explore.all')}
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
+    <div class="karty">
+      {dalsi.map((a) => (
+        <article class="karta">
+          <Panel a={a} />
+          <div class="karta-telo">
+            <h3>{nazev(a)}</h3>
+            <p class="karta-proc-maly">{t(`analyses.${a.key}.why` as any)}</p>
+            {a.live
+              ? <a href={getHref(a, locale)} class="tlink" aria-label={`${t('analyses.open')}: ${nazev(a)}`}>{t('analyses.open')}</a>
+              : <span class="karta-brzy">{t('analyses.soon')}</span>}
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <p class="analyzy-vse"><a href={locale === 'en' ? '/en/analyses/' : '/analyses/'} class="btn btn--ghost-ink">{t('archive.explore.all')}</a></p>
   </div>
 </section>
 
 <style>
-  /* Section header */
-  .section-tag {
-    font-size: 0.8rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--color-section-tag);
-    margin-bottom: var(--space-sm);
-  }
+  .analyzy { position: relative; overflow: hidden; }
+  .analyzy-foto, .analyzy-zavoj { position: absolute; right: 0; top: 0; width: min(100%, 980px); height: 520px; }
+  .analyzy-foto { object-fit: cover; opacity: .5; }
+  .analyzy-zavoj { background: linear-gradient(90deg, #E6E8EA 0%, rgba(230,232,234,.35) 55%, rgba(230,232,234,.2) 100%), linear-gradient(180deg, rgba(230,232,234,0) 55%, #E6E8EA 100%); }
+  .analyzy-in { position: relative; }
+  .analyzy h2 { max-width: 13em; }
+  .analyzy-lead { margin: 16px 0 40px; max-width: 34em; color: var(--c-ink-muted); font-size: 19px; }
 
-  .section-header {
-    margin-bottom: var(--space-xl);
-  }
+  .karta { display: flex; flex-direction: column; min-width: 0; background: var(--c-card); }
+  .karta--hlavni { flex-direction: row; flex-wrap: wrap; }
+  .karty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
 
-  .section-header h2 {
-    font-family: var(--font-serif);
-    max-width: 700px;
-  }
+  .karta-telo { padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+  .karta--hlavni .karta-telo { flex: 1.5 1 420px; min-width: 0; padding: clamp(26px, 3.4vw, 48px); gap: 0; align-items: flex-start; }
+  .karta-telo p { margin: 0; }
+  .karta-stitky { font-size: 16px; color: var(--c-ink-muted); margin-bottom: 12px !important; }
+  .karta--hlavni h3 { font-size: clamp(30px, 3vw, 40px); line-height: 1.05; }
+  .karta-popis { margin-top: 16px !important; font-size: 19px; }
+  .karta-proc { margin-top: 14px !important; padding-left: 16px; border-left: 4px solid var(--c-data-on-light); color: var(--c-ink-muted); font-size: 17px; }
+  .karta--hlavni .btn { margin-top: 24px; }
+  .karta-proc-maly { font-size: 17px; color: var(--c-ink-muted); }
+  .karta .tlink { margin-top: auto; align-self: flex-start; }
+  .karta-brzy { margin-top: auto; align-self: flex-start; padding: 6px 12px; font-weight: 600; font-size: 16px; background: var(--c-steel); color: var(--c-ink-muted); }
+  .analyzy-vse { margin: 30px 0 0; }
 
-  .section-lead {
-    max-width: 600px;
-    color: var(--color-muted);
-    margin-top: var(--space-xs);
-    line-height: 1.6;
-  }
-
-  .analyses {
-    padding-top: var(--space-2xl);
-    margin-bottom: var(--space-2xl);
-  }
-
-  /* Card stack */
-  .analyses-stack {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-lg);
-  }
-
-  /* Card */
-  .analysis-card {
-    display: grid;
-    grid-template-columns: 2fr 3fr;
-    border-radius: var(--radius-lg);
-    background: var(--color-surface);
-    border: 1px solid var(--color-border);
-    overflow: hidden;
-    text-decoration: none;
-    color: var(--color-text);
-    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-  }
-
-  .analysis-card:hover {
-    color: var(--color-text);
-    transform: translateY(-2px);
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
-    border-color: color-mix(in srgb, var(--color-accent) 40%, var(--color-border));
-  }
-
-  .card-cover {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    gap: 0.6rem;
-    min-height: 240px;
-    padding: 1.6rem 1.7rem;
-    background: #102d47 center / cover no-repeat;
-    border-left: 4px solid #2aa3b0;
-    color: #ffffff;
-  }
-  .cover-num { font-family: var(--font-serif); font-weight: 400; font-size: clamp(2.6rem, 4.4vw, 3.6rem); line-height: 1; letter-spacing: -0.035em; color: #ffffff; }
-  .cover-word { font-size: clamp(1.7rem, 2.6vw, 2.2rem); line-height: 1.1; }
-  .cover-text { font-size: 0.98rem; line-height: 1.45; color: #c9d6e0; max-width: 26ch; }
-
-  /* Card image */
-  .card-image {
-    position: relative;
-    min-height: 260px;
-    overflow: hidden;
-    background: linear-gradient(
-      135deg,
-      var(--color-surface-elevated) 0%,
-      color-mix(in srgb, var(--color-accent) 6%, var(--color-surface)) 100%
-    );
-  }
-
-  .card-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: top left;
-    display: block;
-    transition: transform 0.4s ease;
-  }
-
-  .analysis-card:hover .card-image img {
-    transform: scale(1.03);
-  }
-
-  /* Card content */
-  .card-content {
-    padding: var(--space-lg) var(--space-xl);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-
-  .card-meta {
-    display: flex;
-    align-items: center;
-    gap: var(--space-sm);
-    margin-bottom: var(--space-sm);
-  }
-
-  .card-tags {
-    display: flex;
-    gap: 0.4rem;
-    flex-wrap: wrap;
-  }
-
-  .card-tags span {
-    padding: 0.2rem 0.6rem;
-    border-radius: 6px;
-    background: color-mix(in srgb, var(--color-border) 60%, transparent);
-    font-size: 0.75rem;
-    color: var(--color-muted);
-  }
-
-  .card-badge {
-    display: inline-block;
-    padding: 0.2rem 0.7rem;
-    border-radius: 100px;
-    background: var(--gradient-accent);
-    color: white;
-    font-size: 0.75rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    white-space: nowrap;
-  }
-
-  .card-content h3 {
-    font-family: var(--font-serif);
-    font-size: 1.4rem;
-    font-weight: 500;
-    margin-bottom: var(--space-xs);
-    line-height: 1.3;
-  }
-
-  .card-desc {
-    font-family: var(--font-sans);
-    line-height: 1.6;
-    margin-bottom: var(--space-xs);
-  }
-
-  .card-why {
-    font-family: var(--font-sans);
-    font-style: italic;
-    color: var(--color-muted);
-    font-size: 0.9rem;
-    line-height: 1.5;
-    margin-bottom: var(--space-md);
-  }
-
-  .card-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.5rem 1.2rem;
-    border-radius: 8px;
-    background: var(--color-accent-bg);
-    color: white;
-    font-family: var(--font-sans);
-    font-size: 0.85rem;
-    font-weight: 600;
-    width: fit-content;
-    transition: gap 0.2s ease, background 0.2s ease;
-  }
-
-  .analysis-card:hover .card-cta {
-    gap: 0.8rem;
-  }
-
-  /* Footer link */
-  .analyses-footer {
-    text-align: center;
-    margin-top: var(--space-lg);
-  }
-  .analyses-all {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--color-accent);
-    text-decoration: none;
-    transition: color 0.2s, gap 0.2s;
-  }
-  .analyses-all:hover {
-    color: var(--color-accent-hover);
-    gap: 0.8rem;
-  }
-
-  /* Responsive */
-  @media (max-width: 900px) {
-    .analysis-card {
-      grid-template-columns: 1fr;
-    }
-
-    .card-image {
-      min-height: 200px;
-      max-height: 240px;
-    }
-
-    .card-content {
-      padding: var(--space-md);
-    }
-  }
-
+  @media (max-width: 980px) { .karty { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 640px) {
-    .card-image {
-      min-height: 160px;
-      max-height: 200px;
-    }
-
-    .card-content {
-      padding: var(--space-sm);
-    }
-
-    .card-content h3 {
-      font-size: 1.2rem;
-    }
-
-    .card-cta {
-      padding: 0.65rem 1.2rem;
-      min-height: 44px;
-      font-size: 0.9rem;
-    }
-  }
-
-  @media (max-width: 400px) {
-    .card-image {
-      min-height: 140px;
-      max-height: 180px;
-    }
+    .karty { grid-template-columns: minmax(0, 1fr); }
   }
 </style>

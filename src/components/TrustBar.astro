@@ -1,111 +1,32 @@
 ---
+// Výčet médií a podcastů, kde David vystupuje. Jeden výčet, bez log.
 import { useTranslations } from '../i18n/utils';
 
 const t = useTranslations(Astro.currentLocale);
 
 const media = [
-  'Bloomberg',
-  'Financial Times',
-  'Reuters',
-  'ČT24',
-  'CNN Prima News',
-  'Hospodářské noviny',
-  'Seznam Zprávy',
-  'Český rozhlas',
-  'CzechCrunch',
-  '11am',
-  'Euromoney',
+  'Bloomberg', 'Financial Times', 'Reuters', 'ČT24', 'CNN Prima News', 'Hospodářské noviny',
+  'Seznam Zprávy', 'Český rozhlas', 'CzechCrunch', '11am', 'Euromoney',
+  // podcasty
+  'Brocast', 'U kulatého stolu', 'Kecy a politika', 'Dobrovský & Šídlo', 'Bruselský diktát',
 ];
 ---
 
-<section class="trust-bar reveal">
-  <div class="container">
-    <p class="trust-label" set:html={t('trust.label')} />
-    <div class="trust-logos">
-      {media.map((name, i) => (
-        <>
-          {i > 0 && <span class="trust-sep" aria-hidden="true">·</span>}
-          <span class="trust-logo">{name}</span>
-        </>
-      ))}
-    </div>
+<section class="trust" aria-label={t('trust.label').replace(/ /g, ' ')}>
+  <div class="wrap">
+    <ul class="trust-list">
+      <li class="trust-label" aria-hidden="true">{t('trust.label')}</li>
+      {media.map((name) => <li>{name}</li>)}
+    </ul>
   </div>
 </section>
 
 <style>
-  /* Tmavý pruh: na úvodní stránce navazuje na tmavý úvod a film, žádný světlý předěl mezi nimi. */
-  .trust-bar {
-    padding: var(--space-lg) 0;
-    background: #07121d;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  .trust { background: var(--c-bg-2); border-top: 1px solid var(--c-line-soft); }
+  .trust-list {
+    list-style: none; margin: 0; padding: 24px 0;
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 26px;
+    font: 600 22px/1.4 var(--font-display); color: var(--c-muted);
   }
-  .trust-label {
-    text-align: center;
-    font-size: 0.75rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: #9fb3c4;
-    margin-bottom: var(--space-md);
-  }
-  .trust-logos {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 0;
-    row-gap: var(--space-xs);
-    column-gap: 1.6rem;
-  }
-  .trust-logo {
-    font-family: var(--font-serif);
-    font-size: 0.95rem;
-    font-weight: 600;
-    letter-spacing: 0.01em;
-    color: #e9eef2;
-    opacity: 0.9;
-    transition: opacity 0.3s ease;
-    padding: 0.25rem 0;
-    white-space: nowrap;
-    cursor: default;
-  }
-  .trust-logo:hover {
-    opacity: 1;
-  }
-  .trust-sep { display: none; }
-  .trust-sep-old {
-    color: var(--color-muted);
-    opacity: 0.5;
-    margin: 0 0.75rem;
-    font-size: 1.1rem;
-    line-height: 1;
-    user-select: none;
-  }
-
-  @media (max-width: 640px) {
-    .trust-logos {
-      gap: 0.25rem 1rem;
-    }
-    .trust-logo {
-      font-size: 0.8rem;
-    }
-    .trust-sep { display: none; }
-  .trust-sep-old {
-      margin: 0 0.5rem;
-    }
-  }
-
-  @media (max-width: 400px) {
-    .trust-logo {
-      font-size: 0.72rem;
-    }
-    .trust-sep { display: none; }
-  .trust-sep-old {
-      margin: 0 0.35rem;
-      font-size: 0.9rem;
-    }
-    .trust-label {
-      font-size: 0.75rem;
-    }
-  }
+  .trust-label { font: 500 16px/1.4 var(--font-body); color: var(--c-data); min-width: 108px; }
 </style>
