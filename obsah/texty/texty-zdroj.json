@@ -1,0 +1,3954 @@
+[
+ {
+  "id": "uvod:meta.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Titulek stránky ve vyhledávači a v záložce",
+  "text": "David Navrátil · megatrendy, nejistoty a interaktivní analýzy",
+  "zdroj": "src/i18n/translations.ts, klíč meta.title",
+  "surovy": "David Navrátil · megatrendy, nejistoty a interaktivní analýzy"
+ },
+ {
+  "id": "uvod:meta.description",
+  "stranka": "Úvodní stránka",
+  "misto": "Popis stránky ve vyhledávači",
+  "text": "Katalog Megatrendy a nejistoty, interaktivní analýzy a přednášky hlavního ekonoma České spořitelny Davida Navrátila: {sily} sil do roku 2031, každé číslo se zdrojem.",
+  "zdroj": "src/i18n/translations.ts, klíč meta.description",
+  "surovy": "Katalog Megatrendy a nejistoty, interaktivní analýzy a přednášky hlavního ekonoma České spořitelny Davida Navrátila: {sily} sil do roku 2031, každé číslo se zdrojem."
+ },
+ {
+  "id": "uvod:nav.analyses",
+  "stranka": "Úvodní stránka",
+  "misto": "Lišta nahoře",
+  "text": "Analýzy",
+  "zdroj": "src/i18n/translations.ts, klíč nav.analyses",
+  "surovy": "Analýzy"
+ },
+ {
+  "id": "uvod:nav.speaking",
+  "stranka": "Úvodní stránka",
+  "misto": "Lišta nahoře",
+  "text": "Přednášky",
+  "zdroj": "src/i18n/translations.ts, klíč nav.speaking",
+  "surovy": "Přednášky"
+ },
+ {
+  "id": "uvod:nav.newsletter",
+  "stranka": "Úvodní stránka",
+  "misto": "Lišta nahoře",
+  "text": "Newsletter",
+  "zdroj": "src/i18n/translations.ts, klíč nav.newsletter",
+  "surovy": "Newsletter"
+ },
+ {
+  "id": "uvod:nav.subscribe",
+  "stranka": "Úvodní stránka",
+  "misto": "Lišta nahoře",
+  "text": "Odebírat",
+  "zdroj": "src/i18n/translations.ts, klíč nav.subscribe",
+  "surovy": "Odebírat"
+ },
+ {
+  "id": "uvod:hero.eyebrow",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: popisek nad titulkem",
+  "text": "Katalog Megatrendy a nejistoty",
+  "zdroj": "src/i18n/translations.ts, klíč hero.eyebrow",
+  "surovy": "Katalog Megatrendy a nejistoty"
+ },
+ {
+  "id": "uvod:hero.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: titulek (za ním je nasprejované slovo „přehledný“)",
+  "text": "Mapa světa, který přestal být",
+  "zdroj": "src/i18n/translations.ts, klíč hero.title",
+  "surovy": "Mapa světa, který přestal být"
+ },
+ {
+  "id": "uvod:hero.sub",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: odstavec",
+  "text": "Stárnutí, umělá inteligence, drahá energie a válka se obvykle probírají každé zvlášť. Firmy a domácnosti je ale potkávají všechny najednou. Kreslím je proto do jedné mapy. V katalogu má každá síla čísla se zdrojem a u každé nejistoty je předem dané, podle čeho poznám, že se mýlím.",
+  "zdroj": "src/i18n/translations.ts, klíč hero.sub",
+  "surovy": "Stárnutí, umělá inteligence, drahá energie a válka se obvykle probírají každé zvlášť. Firmy a domácnosti je ale potkávají všechny najednou. Kreslím je proto do jedné mapy. V katalogu má každá síla čísla se zdrojem a u každé nejistoty je předem dané, podle čeho poznám, že se mýlím."
+ },
+ {
+  "id": "uvod:hero.identity",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: řádek s rolí",
+  "text": "Hlavní ekonom České spořitelny, autor newsletteru Peníze, procenta a prosperita",
+  "zdroj": "src/i18n/translations.ts, klíč hero.identity",
+  "surovy": "<strong>Hlavní ekonom České spořitelny</strong>, autor newsletteru Peníze, procenta a prosperita"
+ },
+ {
+  "id": "uvod:hero.cta.map",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: tlačítka",
+  "text": "Prohlédnout mapu",
+  "zdroj": "src/i18n/translations.ts, klíč hero.cta.map",
+  "surovy": "Prohlédnout mapu"
+ },
+ {
+  "id": "uvod:hero.cta.invite",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: tlačítka",
+  "text": "Pozvat na přednášku",
+  "zdroj": "src/i18n/translations.ts, klíč hero.cta.invite",
+  "surovy": "Pozvat na přednášku"
+ },
+ {
+  "id": "uvod:hero.count.forces",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: počty pod mapou",
+  "text": "sil",
+  "zdroj": "src/i18n/translations.ts, klíč hero.count.forces",
+  "surovy": "sil"
+ },
+ {
+  "id": "uvod:hero.count.links",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: počty pod mapou",
+  "text": "vazeb",
+  "zdroj": "src/i18n/translations.ts, klíč hero.count.links",
+  "surovy": "vazeb"
+ },
+ {
+  "id": "uvod:hero.count.horizon",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: počty pod mapou",
+  "text": "výhled do roku",
+  "zdroj": "src/i18n/translations.ts, klíč hero.count.horizon",
+  "surovy": "výhled do roku"
+ },
+ {
+  "id": "uvod:motion.stop",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: tlačítko pohybu",
+  "text": "Zastavit pohyb",
+  "zdroj": "src/i18n/translations.ts, klíč motion.stop",
+  "surovy": "Zastavit pohyb"
+ },
+ {
+  "id": "uvod:motion.start",
+  "stranka": "Úvodní stránka",
+  "misto": "Úvod: tlačítko pohybu",
+  "text": "Spustit pohyb",
+  "zdroj": "src/i18n/translations.ts, klíč motion.start",
+  "surovy": "Spustit pohyb"
+ },
+ {
+  "id": "uvod:doors.explore.kicker",
+  "stranka": "Úvodní stránka",
+  "misto": "Troje dveře: Prozkoumat",
+  "text": "Prozkoumat",
+  "zdroj": "src/i18n/translations.ts, klíč doors.explore.kicker",
+  "surovy": "Prozkoumat"
+ },
+ {
+  "id": "uvod:doors.explore.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Troje dveře: Prozkoumat",
+  "text": "Megatrendy a analýzy",
+  "zdroj": "src/i18n/translations.ts, klíč doors.explore.title",
+  "surovy": "Megatrendy a analýzy"
+ },
+ {
+  "id": "uvod:doors.explore.text",
+  "stranka": "Úvodní stránka",
+  "misto": "Troje dveře: Prozkoumat",
+  "text": "Mapa {sily} sil do roku 2031 a interaktivní analýzy, ve kterých si čísla můžete sami posunout.",
+  "zdroj": "src/i18n/translations.ts, klíč doors.explore.text",
+  "surovy": "Mapa {sily} sil do roku 2031 a interaktivní analýzy, ve kterých si čísla můžete sami posunout."
+ },
+ {
+  "id": "uvod:doors.invite.kicker",
+  "stranka": "Úvodní stránka",
+  "misto": "Troje dveře: Pozvat",
+  "text": "Pozvat",
+  "zdroj": "src/i18n/translations.ts, klíč doors.invite.kicker",
+  "surovy": "Pozvat"
+ },
+ {
+  "id": "uvod:doors.invite.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Troje dveře: Pozvat",
+  "text": "Přednášky a debaty",
+  "zdroj": "src/i18n/translations.ts, klíč doors.invite.title",
+  "surovy": "Přednášky a debaty"
+ },
+ {
+  "id": "uvod:doors.invite.text",
+  "stranka": "Úvodní stránka",
+  "misto": "Troje dveře: Pozvat",
+  "text": "Přednáška pro plný sál, nebo debata s vedením firmy u jednoho stolu. Bio, fotky a úvod pro moderátora jsou připravené.",
+  "zdroj": "src/i18n/translations.ts, klíč doors.invite.text",
+  "surovy": "Přednáška pro plný sál, nebo debata s vedením firmy u jednoho stolu. Bio, fotky a úvod pro moderátora jsou připravené."
+ },
+ {
+  "id": "uvod:doors.read.kicker",
+  "stranka": "Úvodní stránka",
+  "misto": "Troje dveře: Číst",
+  "text": "Číst",
+  "zdroj": "src/i18n/translations.ts, klíč doors.read.kicker",
+  "surovy": "Číst"
+ },
+ {
+  "id": "uvod:doors.read.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Troje dveře: Číst",
+  "text": "Newsletter",
+  "zdroj": "src/i18n/translations.ts, klíč doors.read.title",
+  "surovy": "Newsletter"
+ },
+ {
+  "id": "uvod:doors.read.text",
+  "stranka": "Úvodní stránka",
+  "misto": "Troje dveře: Číst",
+  "text": "Peníze, procenta a prosperita: zdarma do e-mailu.",
+  "zdroj": "src/i18n/translations.ts, klíč doors.read.text",
+  "surovy": "Peníze, procenta a prosperita: zdarma do e‑mailu."
+ },
+ {
+  "id": "uvod:trust.label",
+  "stranka": "Úvodní stránka",
+  "misto": "Výčet médií: popisek",
+  "text": "V médiích",
+  "zdroj": "src/i18n/translations.ts, klíč trust.label",
+  "surovy": "V médiích"
+ },
+ {
+  "id": "uvod:media",
+  "stranka": "Úvodní stránka",
+  "misto": "Výčet médií: popisek",
+  "text": "Bloomberg, Financial Times, Reuters, ČT24, CNN Prima News, Hospodářské noviny, Seznam Zprávy, Český rozhlas, CzechCrunch, 11am, Euromoney, Brocast, U kulatého stolu, Kecy a politika, Dobrovský & Šídlo, Bruselský diktát",
+  "zdroj": "src/components/TrustBar.astro, seznam media",
+  "surovy": "Bloomberg, Financial Times, Reuters, ČT24, CNN Prima News, Hospodářské noviny, Seznam Zprávy, Český rozhlas, CzechCrunch, 11am, Euromoney, Brocast, U kulatého stolu, Kecy a politika, Dobrovský & Šídlo, Bruselský diktát"
+ },
+ {
+  "id": "uvod:film.eyebrow",
+  "stranka": "Úvodní stránka",
+  "misto": "Film",
+  "text": "Film, 1 minuta",
+  "zdroj": "src/i18n/translations.ts, klíč film.eyebrow",
+  "surovy": "Film, 1 minuta"
+ },
+ {
+  "id": "uvod:film.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Film",
+  "text": "Svět se nemění po kapitolách. Mění se všechno naráz.",
+  "zdroj": "src/i18n/translations.ts, klíč film.title",
+  "surovy": "Svět se nemění po kapitolách. Mění se všechno naráz."
+ },
+ {
+  "id": "uvod:film.sources",
+  "stranka": "Úvodní stránka",
+  "misto": "Film",
+  "text": "Čísla z filmu a jejich zdroje",
+  "zdroj": "src/i18n/translations.ts, klíč film.sources",
+  "surovy": "Čísla z filmu a jejich zdroje"
+ },
+ {
+  "id": "uvod:wall.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Zeď čísel: titulek, věta a odkaz",
+  "text": "Polykrize není seznam. Je to síť.",
+  "zdroj": "src/i18n/translations.ts, klíč wall.title",
+  "surovy": "Polykrize není seznam. Je to síť."
+ },
+ {
+  "id": "uvod:wall.lead",
+  "stranka": "Úvodní stránka",
+  "misto": "Zeď čísel: titulek, věta a odkaz",
+  "text": "Devět čísel z devíti oblastí. Každé má zdroj a žádné nestojí samo.",
+  "zdroj": "src/i18n/translations.ts, klíč wall.lead",
+  "surovy": "Devět čísel z devíti oblastí. Každé má zdroj a žádné nestojí samo."
+ },
+ {
+  "id": "uvod:wall.cta",
+  "stranka": "Úvodní stránka",
+  "misto": "Zeď čísel: titulek, věta a odkaz",
+  "text": "Prohlédnout, jak spolu souvisejí",
+  "zdroj": "src/i18n/translations.ts, klíč wall.cta",
+  "surovy": "Prohlédnout, jak spolu souvisejí"
+ },
+ {
+  "id": "uvod:analyses.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Analýzy: titulek a věta",
+  "text": "Analýzy, ve kterých si čísla posunete sami",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.title",
+  "surovy": "Analýzy, ve kterých si čísla posunete sami"
+ },
+ {
+  "id": "uvod:analyses.subtitle",
+  "stranka": "Úvodní stránka",
+  "misto": "Analýzy: titulek a věta",
+  "text": "Každá začíná otázkou, kterou přineslo dění, a končí tím, co sledovat dál.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.subtitle",
+  "surovy": "Každá začíná otázkou, kterou přineslo dění, a končí tím, co sledovat dál."
+ },
+ {
+  "id": "uvod:analyses.open",
+  "stranka": "Úvodní stránka",
+  "misto": "Analýzy: titulek a věta",
+  "text": "Otevřít analýzu",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.open",
+  "surovy": "Otevřít analýzu"
+ },
+ {
+  "id": "uvod:archive.explore.all",
+  "stranka": "Úvodní stránka",
+  "misto": "Analýzy: titulek a věta",
+  "text": "Zobrazit všechny analýzy",
+  "zdroj": "src/i18n/translations.ts, klíč archive.explore.all",
+  "surovy": "Zobrazit všechny analýzy"
+ },
+ {
+  "id": "uvod:newsletter.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Newsletter (oranžový pruh)",
+  "text": "Peníze, procenta a prosperita",
+  "zdroj": "src/i18n/translations.ts, klíč newsletter.title",
+  "surovy": "Peníze, procenta a <span class=\"pasek\">prosperita</span>"
+ },
+ {
+  "id": "uvod:newsletter.desc",
+  "stranka": "Úvodní stránka",
+  "misto": "Newsletter (oranžový pruh)",
+  "text": "Newsletter o tom, co se děje s ekonomikou, technologiemi a státem a co to znamená pro vás.",
+  "zdroj": "src/i18n/translations.ts, klíč newsletter.desc",
+  "surovy": "Newsletter o tom, co se děje s ekonomikou, technologiemi a státem a co to znamená pro vás."
+ },
+ {
+  "id": "uvod:newsletter.value1",
+  "stranka": "Úvodní stránka",
+  "misto": "Newsletter (oranžový pruh)",
+  "text": "jedno téma, jeden text, žádný přehled zpráv",
+  "zdroj": "src/i18n/translations.ts, klíč newsletter.value1",
+  "surovy": "jedno téma, jeden text, žádný přehled zpráv"
+ },
+ {
+  "id": "uvod:newsletter.value2",
+  "stranka": "Úvodní stránka",
+  "misto": "Newsletter (oranžový pruh)",
+  "text": "širší kontext k aktuálním událostem",
+  "zdroj": "src/i18n/translations.ts, klíč newsletter.value2",
+  "surovy": "širší kontext k aktuálním událostem"
+ },
+ {
+  "id": "uvod:newsletter.value3",
+  "stranka": "Úvodní stránka",
+  "misto": "Newsletter (oranžový pruh)",
+  "text": "eseje, které se nevejdou do jedné věty na sociálních sítích",
+  "zdroj": "src/i18n/translations.ts, klíč newsletter.value3",
+  "surovy": "eseje, které se nevejdou do jedné věty na sociálních sítích"
+ },
+ {
+  "id": "uvod:newsletter.cta",
+  "stranka": "Úvodní stránka",
+  "misto": "Newsletter (oranžový pruh)",
+  "text": "Odebírat zdarma",
+  "zdroj": "src/i18n/translations.ts, klíč newsletter.cta",
+  "surovy": "Odebírat zdarma"
+ },
+ {
+  "id": "uvod:newsletter.note",
+  "stranka": "Úvodní stránka",
+  "misto": "Newsletter (oranžový pruh)",
+  "text": "Zdarma. Odhlásit se dá jedním kliknutím.",
+  "zdroj": "src/i18n/translations.ts, klíč newsletter.note",
+  "surovy": "Zdarma. Odhlásit se dá jedním kliknutím."
+ },
+ {
+  "id": "uvod:articles.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Z posledních vydání",
+  "text": "Z posledních vydání",
+  "zdroj": "src/i18n/translations.ts, klíč articles.title",
+  "surovy": "Z posledních vydání"
+ },
+ {
+  "id": "uvod:articles.subtitle",
+  "stranka": "Úvodní stránka",
+  "misto": "Z posledních vydání",
+  "text": "Co nedávno odešlo do e-mailu",
+  "zdroj": "src/i18n/translations.ts, klíč articles.subtitle",
+  "surovy": "Co nedávno odešlo do e-mailu"
+ },
+ {
+  "id": "uvod:articles.read",
+  "stranka": "Úvodní stránka",
+  "misto": "Z posledních vydání",
+  "text": "Číst na Substacku",
+  "zdroj": "src/i18n/translations.ts, klíč articles.read",
+  "surovy": "Číst na Substacku"
+ },
+ {
+  "id": "uvod:articles.cta",
+  "stranka": "Úvodní stránka",
+  "misto": "Z posledních vydání",
+  "text": "Všechny články na Substacku",
+  "zdroj": "src/i18n/translations.ts, klíč articles.cta",
+  "surovy": "Všechny články na Substacku"
+ },
+ {
+  "id": "uvod:about.title",
+  "stranka": "Úvodní stránka",
+  "misto": "O mně",
+  "text": "O mně",
+  "zdroj": "src/i18n/translations.ts, klíč about.title",
+  "surovy": "O mně"
+ },
+ {
+  "id": "uvod:about.lead",
+  "stranka": "Úvodní stránka",
+  "misto": "O mně",
+  "text": "Začínal jsem v ČNB, dnes vedu ekonomy České spořitelny",
+  "zdroj": "src/i18n/translations.ts, klíč about.lead",
+  "surovy": "Začínal jsem v ČNB, dnes vedu ekonomy České spořitelny"
+ },
+ {
+  "id": "uvod:about.text",
+  "stranka": "Úvodní stránka",
+  "misto": "O mně",
+  "text": "Od roku 2008 vedu v České spořitelně tým Ekonomické a strategické analýzy. Dlouhodobě se věnuji tomu, jak ekonomiku mění technologie, geopolitika, demografie a instituce.",
+  "zdroj": "src/i18n/translations.ts, klíč about.text",
+  "surovy": "Od roku 2008 vedu v České spořitelně tým Ekonomické a strategické analýzy. Dlouhodobě se věnuji tomu, jak ekonomiku mění technologie, geopolitika, demografie a instituce."
+ },
+ {
+  "id": "uvod:about.text2",
+  "stranka": "Úvodní stránka",
+  "misto": "O mně",
+  "text": "Nejvíc mě zajímá, kde se věci doopravdy zadrhávají: v dodavatelských řetězcích, v cenách energie, v tom, jak se lidé rozhodují o penězích, a v tom, jak státy a firmy reagují na nejistotu.",
+  "zdroj": "src/i18n/translations.ts, klíč about.text2",
+  "surovy": "Nejvíc mě zajímá, kde se věci doopravdy zadrhávají: v dodavatelských řetězcích, v cenách energie, v tom, jak se lidé rozhodují o penězích, a v tom, jak státy a firmy reagují na nejistotu."
+ },
+ {
+  "id": "uvod:about.text3",
+  "stranka": "Úvodní stránka",
+  "misto": "O mně",
+  "text": "Proto kromě textů stavím i interaktivní analýzy. Některé věci člověk pochopí, až když si s nimi sám pohne.",
+  "zdroj": "src/i18n/translations.ts, klíč about.text3",
+  "surovy": "Proto kromě textů stavím i interaktivní analýzy. Některé věci člověk pochopí, až když si s nimi sám pohne."
+ },
+ {
+  "id": "uvod:about.stat1",
+  "stranka": "Úvodní stránka",
+  "misto": "O mně",
+  "text": "přes 50 přednášek ročně",
+  "zdroj": "src/i18n/translations.ts, klíč about.stat1",
+  "surovy": "přes <b>50</b> přednášek ročně"
+ },
+ {
+  "id": "uvod:about.stat2",
+  "stranka": "Úvodní stránka",
+  "misto": "O mně",
+  "text": "víc než 15 let komentuji ekonomiku v médiích",
+  "zdroj": "src/i18n/translations.ts, klíč about.stat2",
+  "surovy": "víc než <b>15</b> let komentuji ekonomiku v médiích"
+ },
+ {
+  "id": "uvod:speaking.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Přednášky na úvodu",
+  "text": "Na pódiu i u jednoho stolu s vedením",
+  "zdroj": "src/i18n/translations.ts, klíč speaking.title",
+  "surovy": "Na pódiu i u jednoho stolu s vedením"
+ },
+ {
+  "id": "uvod:speaking.desc",
+  "stranka": "Úvodní stránka",
+  "misto": "Přednášky na úvodu",
+  "text": "Na konferenci mívám 40 až 60 minut, s vedením firmy 2 až 3 hodiny. V sále ukážu síly, které váš obor do roku 2031 změní. U stolu z nich navíc poskládáme scénáře a vybereme čísla, která řeknou, že je čas změnit plán.",
+  "zdroj": "src/i18n/translations.ts, klíč speaking.desc",
+  "surovy": "Na konferenci mívám 40 až 60 minut, s vedením firmy 2 až 3 hodiny. V sále ukážu síly, které váš obor do roku 2031 změní. U stolu z nich navíc poskládáme scénáře a vybereme čísla, která řeknou, že je čas změnit plán."
+ },
+ {
+  "id": "uvod:speaking.case1",
+  "stranka": "Úvodní stránka",
+  "misto": "Přednášky na úvodu",
+  "text": "Prognóza nestačí: jak být připraven na víc než jednu budoucnost",
+  "zdroj": "src/i18n/translations.ts, klíč speaking.case1",
+  "surovy": "Prognóza nestačí: jak být připraven na víc než jednu budoucnost"
+ },
+ {
+  "id": "uvod:speaking.case2",
+  "stranka": "Úvodní stránka",
+  "misto": "Přednášky na úvodu",
+  "text": "AI: zisk pro všechny, nebo pro hrstku?",
+  "zdroj": "src/i18n/translations.ts, klíč speaking.case2",
+  "surovy": "AI: zisk pro všechny, nebo pro hrstku?"
+ },
+ {
+  "id": "uvod:speaking.case3",
+  "stranka": "Úvodní stránka",
+  "misto": "Přednášky na úvodu",
+  "text": "Stárnutí: zákazníci, práce, úspory",
+  "zdroj": "src/i18n/translations.ts, klíč speaking.case3",
+  "surovy": "Stárnutí: zákazníci, práce, úspory"
+ },
+ {
+  "id": "uvod:speaking.tags",
+  "stranka": "Úvodní stránka",
+  "misto": "Přednášky na úvodu",
+  "text": "V roce 2026 například ReVize, Eastlog a konference CRR „Třicet!“",
+  "zdroj": "src/i18n/translations.ts, klíč speaking.tags",
+  "surovy": "V roce 2026 například ReVize, Eastlog a konference CRR „Třicet!“"
+ },
+ {
+  "id": "uvod:speaking.cta",
+  "stranka": "Úvodní stránka",
+  "misto": "Přednášky na úvodu",
+  "text": "Přednášky a debaty v detailu",
+  "zdroj": "src/i18n/translations.ts, klíč speaking.cta",
+  "surovy": "Přednášky a debaty v detailu"
+ },
+ {
+  "id": "uvod:speaking.organisers",
+  "stranka": "Úvodní stránka",
+  "misto": "Přednášky na úvodu",
+  "text": "Podklady pro pořadatele a novináře",
+  "zdroj": "src/i18n/translations.ts, klíč speaking.organisers",
+  "surovy": "Podklady pro pořadatele a novináře"
+ },
+ {
+  "id": "uvod:contact.title",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "Napište mi",
+  "zdroj": "src/i18n/translations.ts, klíč contact.title",
+  "surovy": "Napište mi"
+ },
+ {
+  "id": "uvod:contact.desc",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "Pozvánka na konferenci, debata s vedením firmy, dotaz z redakce: napište, o co jde a do kdy. Odpovím e-mailem.",
+  "zdroj": "src/i18n/translations.ts, klíč contact.desc",
+  "surovy": "Pozvánka na konferenci, debata s vedením firmy, dotaz z redakce: napište, o co jde a do kdy. Odpovím e-mailem."
+ },
+ {
+  "id": "uvod:form.name",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "Jméno",
+  "zdroj": "src/i18n/translations.ts, klíč form.name",
+  "surovy": "Jméno"
+ },
+ {
+  "id": "uvod:form.email",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "E-mail",
+  "zdroj": "src/i18n/translations.ts, klíč form.email",
+  "surovy": "E-mail"
+ },
+ {
+  "id": "uvod:form.company",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "Firma (nepovinné)",
+  "zdroj": "src/i18n/translations.ts, klíč form.company",
+  "surovy": "Firma (nepovinné)"
+ },
+ {
+  "id": "uvod:form.message",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "Zpráva",
+  "zdroj": "src/i18n/translations.ts, klíč form.message",
+  "surovy": "Zpráva"
+ },
+ {
+  "id": "uvod:form.submit",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "Odeslat zprávu",
+  "zdroj": "src/i18n/translations.ts, klíč form.submit",
+  "surovy": "Odeslat zprávu"
+ },
+ {
+  "id": "uvod:form.sending",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "Odesílám…",
+  "zdroj": "src/i18n/translations.ts, klíč form.sending",
+  "surovy": "Odesílám…"
+ },
+ {
+  "id": "uvod:form.success",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "Děkuji, zpráva dorazila. Ozvu se co nejdřív.",
+  "zdroj": "src/i18n/translations.ts, klíč form.success",
+  "surovy": "Děkuji, zpráva dorazila. Ozvu se co nejdřív."
+ },
+ {
+  "id": "uvod:form.error",
+  "stranka": "Úvodní stránka",
+  "misto": "Kontakt",
+  "text": "Odeslání se nepovedlo. Napište prosím přímo na davidxnavratil@gmail.com.",
+  "zdroj": "src/i18n/translations.ts, klíč form.error",
+  "surovy": "Odeslání se nepovedlo. Napište prosím přímo na davidxnavratil@gmail.com."
+ },
+ {
+  "id": "uvod:footer.disclaimer",
+  "stranka": "Úvodní stránka",
+  "misto": "Patička",
+  "text": "Osobní web. Názory jsou moje, nejsou stanoviskem České spořitelny.",
+  "zdroj": "src/i18n/translations.ts, klíč footer.disclaimer",
+  "surovy": "Osobní web. Názory jsou moje, nejsou stanoviskem České spořitelny."
+ },
+ {
+  "id": "zed:demografie:oblast",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Demografie, číslo „11 → 25 let“: oblast",
+  "text": "Demografie",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Demografie"
+ },
+ {
+  "id": "zed:demografie:doba",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Demografie, číslo „11 → 25 let“: doba",
+  "text": "1970 a 2024",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "1970 a 2024"
+ },
+ {
+  "id": "zed:demografie:veta",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Demografie, číslo „11 → 25 let“: věta pod číslem",
+  "text": "trval průměrný starobní důchod v Česku",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "trval průměrný starobní důchod v Česku"
+ },
+ {
+  "id": "zed:demografie:zdroj",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Demografie, číslo „11 → 25 let“: krátký zdroj",
+  "text": "ČSSZ",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "ČSSZ"
+ },
+ {
+  "id": "zed:demografie:zdroj_plny",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Demografie, číslo „11 → 25 let“: plný zdroj po rozbalení",
+  "text": "ČSSZ, Statistická ročenka důchodového pojištění. Údaje za roky 1970 a 2024.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "ČSSZ, Statistická ročenka důchodového pojištění. Údaje za roky 1970 a 2024."
+ },
+ {
+  "id": "zed:pokrok:oblast",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Pokrok, číslo „167 let, 17 mil.“: oblast",
+  "text": "Pokrok",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Pokrok"
+ },
+ {
+  "id": "zed:pokrok:doba",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Pokrok, číslo „167 let, 17 mil.“: doba",
+  "text": "listopad 2026",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "listopad 2026"
+ },
+ {
+  "id": "zed:pokrok:veta",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Pokrok, číslo „167 let, 17 mil.“: věta pod číslem",
+  "text": "Tak dlouho čekala Riemannova hypotéza na důkaz. Ten ohlášený má 17 milionů řádků, vznikl s AI a ověřil ho stroj.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Tak dlouho čekala Riemannova hypotéza na důkaz. Ten ohlášený má 17 milionů řádků, vznikl s AI a ověřil ho stroj."
+ },
+ {
+  "id": "zed:pokrok:zdroj",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Pokrok, číslo „167 let, 17 mil.“: krátký zdroj",
+  "text": "Lean FRO a Mathlib Initiative",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Lean FRO a Mathlib Initiative"
+ },
+ {
+  "id": "zed:pokrok:zdroj_plny",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Pokrok, číslo „167 let, 17 mil.“: plný zdroj po rozbalení",
+  "text": "Lean FRO a Mathlib Initiative, společné prohlášení. Hypotéza je z roku 1859, důkaz byl zveřejněn 20. 11. 2026 a strojově ověřen 21. 11. 2026. Původní verze má asi 17,4 milionu řádků; od 25. 11. 2026 existují kratší vydání téhož důkazu, kompaktní má kolem 113 tisíc řádků. Důkaz je ověřený strojově, lidé ho zatím nepochopili.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Lean FRO a Mathlib Initiative, společné prohlášení. Hypotéza je z roku 1859, důkaz byl zveřejněn 20. 11. 2026 a strojově ověřen 21. 11. 2026. Původní verze má asi 17,4 milionu řádků; od 25. 11. 2026 existují kratší vydání téhož důkazu, kompaktní má kolem 113 tisíc řádků. Důkaz je ověřený strojově, lidé ho zatím nepochopili."
+ },
+ {
+  "id": "zed:kyberbezpecnost:oblast",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Kyberbezpečnost, číslo „22,6 mil.“: oblast",
+  "text": "Kyberbezpečnost",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Kyberbezpečnost"
+ },
+ {
+  "id": "zed:kyberbezpecnost:doba",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Kyberbezpečnost, číslo „22,6 mil.“: doba",
+  "text": "říjen 2026",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "říjen 2026"
+ },
+ {
+  "id": "zed:kyberbezpecnost:veta",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Kyberbezpečnost, číslo „22,6 mil.“: věta pod číslem",
+  "text": "instalací PHP vystavených internetu mohlo být zranitelných. Chyby přečkaly v kódu přes deset let, našla je AI.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "instalací PHP vystavených internetu mohlo být zranitelných. Chyby přečkaly v kódu přes deset let, našla je AI."
+ },
+ {
+  "id": "zed:kyberbezpecnost:zdroj",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Kyberbezpečnost, číslo „22,6 mil.“: krátký zdroj",
+  "text": "Palo Alto Networks, BankInfoSecurity",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Palo Alto Networks, BankInfoSecurity"
+ },
+ {
+  "id": "zed:kyberbezpecnost:zdroj_plny",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Kyberbezpečnost, číslo „22,6 mil.“: plný zdroj po rozbalení",
+  "text": "Palo Alto Networks, 21. 10. 2026: přes 22,6 milionu instalací PHP vystavených internetu (zranitelnost PHP2Shell). Chyby sahají k verzi PHP 5.4.0. Censys později uvádí jinou metrikou 32,5 milionu služeb (27. 10.) a 28,8 milionu (5. 11.).",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Palo Alto Networks, 21. 10. 2026: přes 22,6 milionu instalací PHP vystavených internetu (zranitelnost PHP2Shell). Chyby sahají k verzi PHP 5.4.0. Censys později uvádí jinou metrikou 32,5 milionu služeb (27. 10.) a 28,8 milionu (5. 11.)."
+ },
+ {
+  "id": "zed:uzka-hrdla:oblast",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Úzká hrdla, číslo „37 hrdel, 1 loď“: oblast",
+  "text": "Úzká hrdla",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Úzká hrdla"
+ },
+ {
+  "id": "zed:uzka-hrdla:doba",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Úzká hrdla, číslo „37 hrdel, 1 loď“: doba",
+  "text": "Suez 2021",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Suez 2021"
+ },
+ {
+  "id": "zed:uzka-hrdla:veta",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Úzká hrdla, číslo „37 hrdel, 1 loď“: věta pod číslem",
+  "text": "Hormuz, Suez a dalších 35 míst. Suez v roce 2021 ucpala na šest dní jediná loď.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Hormuz, Suez a dalších 35 míst. Suez v roce 2021 ucpala na šest dní jediná loď."
+ },
+ {
+  "id": "zed:uzka-hrdla:zdroj",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Úzká hrdla, číslo „37 hrdel, 1 loď“: krátký zdroj",
+  "text": "atlas úzkých hrdel",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "atlas úzkých hrdel"
+ },
+ {
+  "id": "zed:uzka-hrdla:zdroj_plny",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Úzká hrdla, číslo „37 hrdel, 1 loď“: plný zdroj po rozbalení",
+  "text": "Vlastní atlas úzkých hrdel, zatím nezveřejněný, proto bez odkazu. Loď Ever Given ucpala Suezský průplav od 23. do 29. 3. 2021.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Vlastní atlas úzkých hrdel, zatím nezveřejněný, proto bez odkazu. Loď Ever Given ucpala Suezský průplav od 23. do 29. 3. 2021."
+ },
+ {
+  "id": "zed:klima:oblast",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Klima, číslo „20 ze 70,6 mld.“: oblast",
+  "text": "Klima",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Klima"
+ },
+ {
+  "id": "zed:klima:doba",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Klima, číslo „20 ze 70,6 mld.“: doba",
+  "text": "povodně 2024",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "povodně 2024"
+ },
+ {
+  "id": "zed:klima:veta",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Klima, číslo „20 ze 70,6 mld.“: věta pod číslem",
+  "text": "korun škod z povodní kryly pojišťovny",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "korun škod z povodní kryly pojišťovny"
+ },
+ {
+  "id": "zed:klima:zdroj",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Klima, číslo „20 ze 70,6 mld.“: krátký zdroj",
+  "text": "Ministerstvo financí, ČAP",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Ministerstvo financí, ČAP"
+ },
+ {
+  "id": "zed:klima:zdroj_plny",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Klima, číslo „20 ze 70,6 mld.“: plný zdroj po rozbalení",
+  "text": "Povodně 2024: škody 70,6 mld. Kč podle Ministerstva financí, pojištěno asi 20 mld. Kč podle České asociace pojišťoven.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Povodně 2024: škody 70,6 mld. Kč podle Ministerstva financí, pojištěno asi 20 mld. Kč podle České asociace pojišťoven."
+ },
+ {
+  "id": "zed:vzacne-zeminy:oblast",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Vzácné zeminy, číslo „85 % a 46 %“: oblast",
+  "text": "Vzácné zeminy",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Vzácné zeminy"
+ },
+ {
+  "id": "zed:vzacne-zeminy:doba",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Vzácné zeminy, číslo „85 % a 46 %“: doba",
+  "text": "2025 a 2024",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "2025 a 2024"
+ },
+ {
+  "id": "zed:vzacne-zeminy:veta",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Vzácné zeminy, číslo „85 % a 46 %“: věta pod číslem",
+  "text": "Čína drží 85 % rafinace. EU z ní dováží 46 % vzácných zemin.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Čína drží 85 % rafinace. EU z ní dováží 46 % vzácných zemin."
+ },
+ {
+  "id": "zed:vzacne-zeminy:zdroj",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Vzácné zeminy, číslo „85 % a 46 %“: krátký zdroj",
+  "text": "IEA, Eurostat",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "IEA, Eurostat"
+ },
+ {
+  "id": "zed:vzacne-zeminy:zdroj_plny",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Vzácné zeminy, číslo „85 % a 46 %“: plný zdroj po rozbalení",
+  "text": "IEA, Global Critical Minerals Outlook 2026: největší dodavatel drží 85 % rafinace vzácných zemin (2025). Eurostat: EU dovezla z Číny 46 % vzácných zemin (2024).",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "IEA, Global Critical Minerals Outlook 2026: největší dodavatel drží 85 % rafinace vzácných zemin (2025). Eurostat: EU dovezla z Číny 46 % vzácných zemin (2024)."
+ },
+ {
+  "id": "zed:obrana:oblast",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Obrana, číslo „35 tis. proti 4 mil.“: oblast",
+  "text": "Obrana",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Obrana"
+ },
+ {
+  "id": "zed:obrana:doba",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Obrana, číslo „35 tis. proti 4 mil.“: doba",
+  "text": "odhady",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "odhady"
+ },
+ {
+  "id": "zed:obrana:veta",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Obrana, číslo „35 tis. proti 4 mil.“: věta pod číslem",
+  "text": "dolarů: útočný dron Shahed a střela Patriot, která ho má sestřelit",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "dolarů: útočný dron Shahed a střela Patriot, která ho má sestřelit"
+ },
+ {
+  "id": "zed:obrana:zdroj",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Obrana, číslo „35 tis. proti 4 mil.“: krátký zdroj",
+  "text": "CSIS, rozpočtový úřad Kongresu USA",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "CSIS, rozpočtový úřad Kongresu USA"
+ },
+ {
+  "id": "zed:obrana:zdroj_plny",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Obrana, číslo „35 tis. proti 4 mil.“: plný zdroj po rozbalení",
+  "text": "CSIS: dron Shahed stojí asi 35 tisíc dolarů (odhad, rozpětí 20 až 50 tisíc). Rozpočtový úřad Kongresu USA (CBO): střela Patriot asi 4 miliony dolarů. Obojí jsou odhady.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "CSIS: dron Shahed stojí asi 35 tisíc dolarů (odhad, rozpětí 20 až 50 tisíc). Rozpočtový úřad Kongresu USA (CBO): střela Patriot asi 4 miliony dolarů. Obojí jsou odhady."
+ },
+ {
+  "id": "zed:strategicka-autonomie:oblast",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Strategická autonomie, číslo „14 proti 1“: oblast",
+  "text": "Strategická autonomie",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Strategická autonomie"
+ },
+ {
+  "id": "zed:strategicka-autonomie:veta",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Strategická autonomie, číslo „14 proti 1“: věta pod číslem",
+  "text": "typů hlavních bojových tanků: Evropa a USA",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "typů hlavních bojových tanků: Evropa a USA"
+ },
+ {
+  "id": "zed:strategicka-autonomie:zdroj",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Strategická autonomie, číslo „14 proti 1“: krátký zdroj",
+  "text": "Rhine Group podle McKinsey",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Rhine Group podle McKinsey"
+ },
+ {
+  "id": "zed:strategicka-autonomie:zdroj_plny",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Strategická autonomie, číslo „14 proti 1“: plný zdroj po rozbalení",
+  "text": "M. Schularick, The Future of European Defence, Rhine Group, 4. 12. 2026, s odkazem na McKinsey. Počet závisí na definici typu, jiné zdroje uvádějí 12 až 19.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "M. Schularick, The Future of European Defence, Rhine Group, 4. 12. 2026, s odkazem na McKinsey. Počet závisí na definici typu, jiné zdroje uvádějí 12 až 19."
+ },
+ {
+  "id": "zed:duvera:oblast",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Důvěra, číslo „19 % proti 39 %“: oblast",
+  "text": "Důvěra",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "Důvěra"
+ },
+ {
+  "id": "zed:duvera:veta",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Důvěra, číslo „19 % proti 39 %“: věta pod číslem",
+  "text": "lidí věří vládě: Česko a průměr OECD",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "lidí věří vládě: Česko a průměr OECD"
+ },
+ {
+  "id": "zed:duvera:zdroj",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Důvěra, číslo „19 % proti 39 %“: krátký zdroj",
+  "text": "OECD",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "OECD"
+ },
+ {
+  "id": "zed:duvera:zdroj_plny",
+  "stranka": "Zeď čísel (úvod i Megatrendy)",
+  "misto": "Pole Důvěra, číslo „19 % proti 39 %“: plný zdroj po rozbalení",
+  "text": "OECD, Drivers of Trust in Public Institutions 2024. Šetření proběhlo v roce 2023.",
+  "zdroj": "src/data/zed-cisel.json",
+  "surovy": "OECD, Drivers of Trust in Public Institutions 2024. Šetření proběhlo v roce 2023."
+ },
+ {
+  "id": "uvod:archive.title",
+  "stranka": "Seznam analýz",
+  "misto": "Stránka se seznamem",
+  "text": "Interaktivní analýzy",
+  "zdroj": "src/i18n/translations.ts, klíč archive.title",
+  "surovy": "Interaktivní analýzy"
+ },
+ {
+  "id": "uvod:archive.subtitle",
+  "stranka": "Seznam analýz",
+  "misto": "Stránka se seznamem",
+  "text": "Každá analýza je samostatný interaktivní nástroj. Tvrdá data, žádné zjednodušování.",
+  "zdroj": "src/i18n/translations.ts, klíč archive.subtitle",
+  "surovy": "Každá analýza je samostatný interaktivní nástroj. Tvrdá data, žádné zjednodušování."
+ },
+ {
+  "id": "uvod:archive.newsletter.title",
+  "stranka": "Seznam analýz",
+  "misto": "Stránka se seznamem",
+  "text": "Nechcete zmeškat další analýzu?",
+  "zdroj": "src/i18n/translations.ts, klíč archive.newsletter.title",
+  "surovy": "Nechcete zmeškat další analýzu?"
+ },
+ {
+  "id": "uvod:archive.newsletter.cta",
+  "stranka": "Seznam analýz",
+  "misto": "Stránka se seznamem",
+  "text": "Odebírat newsletter",
+  "zdroj": "src/i18n/translations.ts, klíč archive.newsletter.cta",
+  "surovy": "Odebírat newsletter"
+ },
+ {
+  "id": "uvod:archive.status.coming",
+  "stranka": "Seznam analýz",
+  "misto": "Stránka se seznamem",
+  "text": "Připravujeme",
+  "zdroj": "src/i18n/translations.ts, klíč archive.status.coming",
+  "surovy": "Připravujeme"
+ },
+ {
+  "id": "obalka:potravinovy-sok:n",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Potravinový šok 2026 až 2027: od drahých vstupů ke sklizni“: číslo na obálce",
+  "text": "6 bran",
+  "zdroj": "src/data/obalky.ts",
+  "surovy": "6 bran"
+ },
+ {
+  "id": "obalka:potravinovy-sok:t",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Potravinový šok 2026 až 2027: od drahých vstupů ke sklizni“: věta na obálce",
+  "text": "mezi cenou močoviny a nákupním košíkem",
+  "zdroj": "src/data/obalky.ts",
+  "surovy": "mezi cenou močoviny a nákupním košíkem"
+ },
+ {
+  "id": "uvod:analyses.potravinovy-sok.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Potravinový šok 2026 až 2027: od drahých vstupů ke sklizni“: název",
+  "text": "Potravinový šok 2026 až 2027: od drahých vstupů ke sklizni",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.potravinovy-sok.title",
+  "surovy": "Potravinový šok 2026 až 2027: od drahých vstupů ke sklizni"
+ },
+ {
+  "id": "uvod:analyses.potravinovy-sok.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Potravinový šok 2026 až 2027: od drahých vstupů ke sklizni“: popis",
+  "text": "Scénářová analýza toho, kdy se omezení hnojiv, El Niño a slabší evropská sklizeň mohou přeměnit v tlak na ceny potravin, inflaci a sazby.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.potravinovy-sok.desc",
+  "surovy": "Scénářová analýza toho, kdy se omezení hnojiv, El Niño a slabší evropská sklizeň mohou přeměnit v tlak na ceny potravin, inflaci a sazby."
+ },
+ {
+  "id": "uvod:analyses.potravinovy-sok.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Potravinový šok 2026 až 2027: od drahých vstupů ke sklizni“: pointa",
+  "text": "Cena močoviny se vrátila k normálu, toky hnojiv ne. O cenách potravin v roce 2027 se tak může rozhodnout dřív, než to poznáme v obchodě.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.potravinovy-sok.why",
+  "surovy": "Cena močoviny se vrátila k normálu, toky hnojiv ne. O cenách potravin v roce 2027 se tak může rozhodnout dřív, než to poznáme v obchodě."
+ },
+ {
+  "id": "obalka:rhine-kaub:n",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Osm centimetrů, které nic neznamenají“: číslo na obálce",
+  "text": "8 cm",
+  "zdroj": "src/data/obalky.ts",
+  "surovy": "8 cm"
+ },
+ {
+  "id": "obalka:rhine-kaub:t",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Osm centimetrů, které nic neznamenají“: věta na obálce",
+  "text": "nejcitovanější číslo léta 2026 na Rýně",
+  "zdroj": "src/data/obalky.ts",
+  "surovy": "nejcitovanější číslo léta 2026 na Rýně"
+ },
+ {
+  "id": "uvod:analyses.rhine-kaub.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Osm centimetrů, které nic neznamenají“: název",
+  "text": "Osm centimetrů, které nic neznamenají",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.rhine-kaub.title",
+  "surovy": "Osm centimetrů, které nic neznamenají"
+ },
+ {
+  "id": "uvod:analyses.rhine-kaub.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Osm centimetrů, které nic neznamenají“: popis",
+  "text": "Rýn u Kaubu v létě 2026: proč nejcitovanější číslo toho léta nic neříká, kudy řeka doopravdy veze náklad a proč projekt, jehož přínosy převyšují náklady 30,7krát, čeká třináct let.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.rhine-kaub.desc",
+  "surovy": "Rýn u Kaubu v létě 2026: proč nejcitovanější číslo toho léta nic neříká, kudy řeka doopravdy veze náklad a proč projekt, jehož přínosy převyšují náklady 30,7krát, čeká třináct let."
+ },
+ {
+  "id": "uvod:analyses.rhine-kaub.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Osm centimetrů, které nic neznamenají“: pointa",
+  "text": "Vody má řeka pořád zhruba stejně. Ubývá ale dní, kdy se po ní dá plout naplno.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.rhine-kaub.why",
+  "surovy": "Vody má řeka pořád zhruba stejně. Ubývá ale dní, kdy se po ní dá plout naplno."
+ },
+ {
+  "id": "obalka:opportunity-threat:n",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Výzva, nebo ohrožení: jak mozek přepíná pod tlakem“: číslo na obálce",
+  "text": "Výzva, nebo ohrožení?",
+  "zdroj": "src/data/obalky.ts",
+  "surovy": "Výzva, nebo ohrožení?"
+ },
+ {
+  "id": "obalka:opportunity-threat:t",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Výzva, nebo ohrožení: jak mozek přepíná pod tlakem“: věta na obálce",
+  "text": "jak mozek přepíná pod tlakem",
+  "zdroj": "src/data/obalky.ts",
+  "surovy": "jak mozek přepíná pod tlakem"
+ },
+ {
+  "id": "uvod:analyses.opportunity-threat.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Výzva, nebo ohrožení: jak mozek přepíná pod tlakem“: název",
+  "text": "Výzva, nebo ohrožení: jak mozek přepíná pod tlakem",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.opportunity-threat.title",
+  "surovy": "Výzva, nebo ohrožení: jak mozek přepíná pod tlakem"
+ },
+ {
+  "id": "uvod:analyses.opportunity-threat.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Výzva, nebo ohrožení: jak mozek přepíná pod tlakem“: popis",
+  "text": "Stejná situace může člověka nabudit k výkonu, nebo ho sevřít v obraně. Interaktivní analýza toho, co se přitom děje v mozku a v těle, opřená o data z metaanalýz.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.opportunity-threat.desc",
+  "surovy": "Stejná situace může člověka nabudit k výkonu, nebo ho sevřít v obraně. Interaktivní analýza toho, co se přitom děje v mozku a v těle, opřená o data z metaanalýz."
+ },
+ {
+  "id": "uvod:analyses.opportunity-threat.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Výzva, nebo ohrožení: jak mozek přepíná pod tlakem“: pointa",
+  "text": "O tom, jestli situaci vezmeme jako výzvu, nebo jako ohrožení, rozhoduje hlava.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.opportunity-threat.why",
+  "surovy": "O tom, jestli situaci vezmeme jako výzvu, nebo jako ohrožení, rozhoduje hlava."
+ },
+ {
+  "id": "obalka:index-regionu:n",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Index silnějších regionů“: číslo na obálce",
+  "text": "206 obvodů",
+  "zdroj": "src/data/obalky.ts",
+  "surovy": "206 obvodů"
+ },
+ {
+  "id": "obalka:index-regionu:t",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Index silnějších regionů“: věta na obálce",
+  "text": "49 ukazatelů kvality života v českých městech",
+  "zdroj": "src/data/obalky.ts",
+  "surovy": "49 ukazatelů kvality života v českých městech"
+ },
+ {
+  "id": "uvod:analyses.index-regionu.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Index silnějších regionů“: název",
+  "text": "Index silnějších regionů",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.index-regionu.title",
+  "surovy": "Index silnějších regionů"
+ },
+ {
+  "id": "uvod:analyses.index-regionu.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Index silnějších regionů“: popis",
+  "text": "49 ukazatelů pro 206 obvodů obcí s rozšířenou působností. Interaktivní analýza: co rozhoduje o kvalitě života v českých městech a jak se to promítá do voleb.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.index-regionu.desc",
+  "surovy": "49 ukazatelů pro 206 obvodů obcí s rozšířenou působností. Interaktivní analýza: co rozhoduje o kvalitě života v českých městech a jak se to promítá do voleb."
+ },
+ {
+  "id": "uvod:analyses.index-regionu.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Index silnějších regionů“: pointa",
+  "text": "V Orlové má exekuci každý osmý člověk. V Jablunkově, 37 km odtud, čtyřikrát méně.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.index-regionu.why",
+  "surovy": "V Orlové má exekuci každý osmý člověk. V Jablunkově, 37 km odtud, čtyřikrát méně."
+ },
+ {
+  "id": "uvod:analyses.cesta-nafty.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Cesta nafty: od vrtu k pumpě“: název",
+  "text": "Cesta nafty: od vrtu k pumpě",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.cesta-nafty.title",
+  "surovy": "Cesta nafty: od vrtu k pumpě"
+ },
+ {
+  "id": "uvod:analyses.cesta-nafty.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Cesta nafty: od vrtu k pumpě“: popis",
+  "text": "Interaktivní anatomie české ceny nafty v době hormuzské krize. Od těžby přes rafinaci a marže až po vládní opatření: kolik z každé koruny jde kam a proč.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.cesta-nafty.desc",
+  "surovy": "Interaktivní anatomie české ceny nafty v době hormuzské krize. Od těžby přes rafinaci a marže až po vládní opatření: kolik z každé koruny jde kam a proč."
+ },
+ {
+  "id": "uvod:analyses.cesta-nafty.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Cesta nafty: od vrtu k pumpě“: pointa",
+  "text": "Za cenou na pumpě stojí ropa, rafinerie a politická rozhodnutí.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.cesta-nafty.why",
+  "surovy": "Za cenou na pumpě stojí ropa, rafinerie a politická rozhodnutí."
+ },
+ {
+  "id": "uvod:analyses.fertilizer-crisis.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Od ptačího trusu k Hormuzu: jak svět přišel o hnojiva“: název",
+  "text": "Od ptačího trusu k Hormuzu: jak svět přišel o hnojiva",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.fertilizer-crisis.title",
+  "surovy": "Od ptačího trusu k Hormuzu: jak svět přišel o hnojiva"
+ },
+ {
+  "id": "uvod:analyses.fertilizer-crisis.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Od ptačího trusu k Hormuzu: jak svět přišel o hnojiva“: popis",
+  "text": "Encyklopedie hnojiv, mapa závislostí a simulátor krizí: od Haber-Bosche přes Hormuz až po budoucnost výživy čtyř miliard lidí.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.fertilizer-crisis.desc",
+  "surovy": "Encyklopedie hnojiv, mapa závislostí a simulátor krizí: od Haber-Bosche přes Hormuz až po budoucnost výživy čtyř miliard lidí."
+ },
+ {
+  "id": "uvod:analyses.fertilizer-crisis.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Od ptačího trusu k Hormuzu: jak svět přišel o hnojiva“: pointa",
+  "text": "Systém, na kterém závisí polovina lidstva, nemá plán B.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.fertilizer-crisis.why",
+  "surovy": "Systém, na kterém závisí polovina lidstva, nemá plán B."
+ },
+ {
+  "id": "uvod:analyses.hormuz-simulator.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Odhad destrukce poptávky po zavření Hormuzu“: název",
+  "text": "Odhad destrukce poptávky po zavření Hormuzu",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.hormuz-simulator.title",
+  "surovy": "Odhad destrukce poptávky po zavření Hormuzu"
+ },
+ {
+  "id": "uvod:analyses.hormuz-simulator.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Odhad destrukce poptávky po zavření Hormuzu“: popis",
+  "text": "Interaktivní simulátor, který krok za krokem ukazuje, kolik energie by svět ztratil při blokádě Hormuzského průlivu a kolik zachrání záchranné brzdy.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.hormuz-simulator.desc",
+  "surovy": "Interaktivní simulátor, který krok za krokem ukazuje, kolik energie by svět ztratil při blokádě Hormuzského průlivu a kolik zachrání záchranné brzdy."
+ },
+ {
+  "id": "uvod:analyses.hormuz-simulator.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Odhad destrukce poptávky po zavření Hormuzu“: pointa",
+  "text": "I po aktivaci všech zmírnění je dopad větší než ropné šoky sedmdesátých let.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.hormuz-simulator.why",
+  "surovy": "I po aktivaci všech zmírnění je dopad větší než ropné šoky sedmdesátých let."
+ },
+ {
+  "id": "uvod:analyses.qatar.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Proč oprava Kataru potrvá roky“: název",
+  "text": "Proč oprava Kataru potrvá roky",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.qatar.title",
+  "surovy": "Proč oprava Kataru potrvá roky"
+ },
+ {
+  "id": "uvod:analyses.qatar.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Proč oprava Kataru potrvá roky“: popis",
+  "text": "Íránské rakety nezasáhly jen budovy. Zničily kryogenní stroje, které vyrábí pět firem na světě. Analýza tří úzkých míst, kaskádových dopadů na helium a polovodiče a scénářů obnovy.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.qatar.desc",
+  "surovy": "Íránské rakety nezasáhly jen budovy. Zničily kryogenní stroje, které vyrábí pět firem na světě. Analýza tří úzkých míst, kaskádových dopadů na helium a polovodiče a scénářů obnovy."
+ },
+ {
+  "id": "uvod:analyses.qatar.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Proč oprava Kataru potrvá roky“: pointa",
+  "text": "Trhy ocenily energetický šok. Neoceňují šok strojírenský.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.qatar.why",
+  "surovy": "Trhy ocenily energetický šok. Neoceňují šok strojírenský."
+ },
+ {
+  "id": "uvod:analyses.trust.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Důvěra ve společnosti“: název",
+  "text": "Důvěra ve společnosti",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.trust.title",
+  "surovy": "Důvěra ve společnosti"
+ },
+ {
+  "id": "uvod:analyses.trust.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Důvěra ve společnosti“: popis",
+  "text": "Data o tom, jak Češi věří institucím i sobě navzájem a jak se tato důvěra proměňuje v čase a napříč generacemi.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.trust.desc",
+  "surovy": "Data o tom, jak Češi věří institucím i sobě navzájem a jak se tato důvěra proměňuje v čase a napříč generacemi."
+ },
+ {
+  "id": "uvod:analyses.trust.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Důvěra ve společnosti“: pointa",
+  "text": "Důvěra funguje jako infrastruktura: bez ní se nedá stavět.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.trust.why",
+  "surovy": "Důvěra funguje jako infrastruktura: bez ní se nedá stavět."
+ },
+ {
+  "id": "uvod:analyses.hormuz.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Když se zavře brána“: název",
+  "text": "Když se zavře brána",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.hormuz.title",
+  "surovy": "Když se zavře brána"
+ },
+ {
+  "id": "uvod:analyses.hormuz.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Když se zavře brána“: popis",
+  "text": "Simulátor, který ukazuje, co udělá blokáda Hormuzského průlivu s ropou, plynem, inflací a českou ekonomikou.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.hormuz.desc",
+  "surovy": "Simulátor, který ukazuje, co udělá blokáda Hormuzského průlivu s ropou, plynem, inflací a českou ekonomikou."
+ },
+ {
+  "id": "uvod:analyses.hormuz.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Když se zavře brána“: pointa",
+  "text": "Za cenou ropy následuje řetězec druhotných dopadů.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.hormuz.why",
+  "surovy": "Za cenou ropy následuje řetězec druhotných dopadů."
+ },
+ {
+  "id": "uvod:analyses.hormuz-chart.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Hormuz živě: denní transity“: název",
+  "text": "Hormuz živě: denní transity",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.hormuz-chart.title",
+  "surovy": "Hormuz živě: denní transity"
+ },
+ {
+  "id": "uvod:analyses.hormuz-chart.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Hormuz živě: denní transity“: popis",
+  "text": "Kolik tankerů a kolik barelů prochází Hormuzem každý den od roku 2019. Plus paralelní pohled na Bab el-Mandéb, Suez a King Fahd Causeway.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.hormuz-chart.desc",
+  "surovy": "Kolik tankerů a kolik barelů prochází Hormuzem každý den od roku 2019. Plus paralelní pohled na Bab el-Mandéb, Suez a King Fahd Causeway."
+ },
+ {
+  "id": "uvod:analyses.hormuz-chart.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Hormuz živě: denní transity“: pointa",
+  "text": "Když „Zavření brány\" simuluje dopad přerušení, tady je vidět, co branami reálně proudilo a kdy se to zachvělo.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.hormuz-chart.why",
+  "surovy": "Když „Zavření brány\" simuluje dopad přerušení, tady je vidět, co branami reálně proudilo a kdy se to zachvělo."
+ },
+ {
+  "id": "uvod:analyses.ree.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Vzácné zeminy“: název",
+  "text": "Vzácné zeminy",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.ree.title",
+  "surovy": "Vzácné zeminy"
+ },
+ {
+  "id": "uvod:analyses.ree.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Vzácné zeminy“: popis",
+  "text": "Interaktivní mapa trhu, závislostí a scénářů, které rozhodují o budoucnosti elektromobility, obrany i technologické výroby.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.ree.desc",
+  "surovy": "Interaktivní mapa trhu, závislostí a scénářů, které rozhodují o budoucnosti elektromobility, obrany i technologické výroby."
+ },
+ {
+  "id": "uvod:analyses.ree.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Vzácné zeminy“: pointa",
+  "text": "U vzácných zemin rozhoduje dostupnost víc než cena.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.ree.why",
+  "surovy": "U vzácných zemin rozhoduje dostupnost víc než cena."
+ },
+ {
+  "id": "uvod:analyses.chokepoints.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Úzká hrdla světa“: název",
+  "text": "Úzká hrdla světa",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.chokepoints.title",
+  "surovy": "Úzká hrdla světa"
+ },
+ {
+  "id": "uvod:analyses.chokepoints.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Úzká hrdla světa“: popis",
+  "text": "Atlas míst, na kterých stojí globální obchod a která mohou během dnů změnit ceny, výrobu i politiku.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.chokepoints.desc",
+  "surovy": "Atlas míst, na kterých stojí globální obchod a která mohou během dnů změnit ceny, výrobu i politiku."
+ },
+ {
+  "id": "uvod:analyses.chokepoints.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Úzká hrdla světa“: pointa",
+  "text": "Efektivita systému je často jen jiný název pro jeho křehkost.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.chokepoints.why",
+  "surovy": "Efektivita systému je často jen jiný název pro jeho křehkost."
+ },
+ {
+  "id": "uvod:analyses.chloristan-amonny.title",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Chloristan amonný: řetězec, který Evropě právě hoří pod rukama“: název",
+  "text": "Chloristan amonný: řetězec, který Evropě právě hoří pod rukama",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.chloristan-amonny.title",
+  "surovy": "Chloristan amonný: řetězec, který Evropě právě hoří pod rukama"
+ },
+ {
+  "id": "uvod:analyses.chloristan-amonny.desc",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Chloristan amonný: řetězec, který Evropě právě hoří pod rukama“: popis",
+  "text": "Mapa dodavatelského řetězce raketového oxidovadla a tří cest, kterými na něm strukturálně závisí Česká republika. Plus aktuální upstream krize: francouzský precursorový závod padl pod čínský bankrot.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.chloristan-amonny.desc",
+  "surovy": "Mapa dodavatelského řetězce raketového oxidovadla a tří cest, kterými na něm strukturálně závisí Česká republika. Plus aktuální upstream krize: francouzský precursorový závod padl pod čínský bankrot."
+ },
+ {
+  "id": "uvod:analyses.chloristan-amonny.why",
+  "stranka": "Seznam analýz",
+  "misto": "Karta „Chloristan amonný: řetězec, který Evropě právě hoří pod rukama“: pointa",
+  "text": "Ne každé „palivo\" v muničním boomu je chloristan amonný. A ne každá AP-závislost běží přes Ameriku.",
+  "zdroj": "src/i18n/translations.ts, klíč analyses.chloristan-amonny.why",
+  "surovy": "Ne každé „palivo\" v muničním boomu je chloristan amonný. A ne každá AP-závislost běží přes Ameriku."
+ },
+ {
+  "id": "megatrendy-uvod:000",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "Katalog · horizont 2031 · stav [[stav]]",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Katalog · horizont 2031 · stav [[stav]]"
+ },
+ {
+  "id": "megatrendy-uvod:001",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "Megatrendy a [sprej: nejistoty]",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Megatrendy a&nbsp;<span class=\"sprej\" data-text=\"nejistoty\" style=\"font-size:1.12em;--sirka:5.07em;--pod:0.535em;--pomer:1014 / 293\"><span class=\"sr-only\">nejistoty</span><img src=\"/images/sprej/nejistoty.webp\" alt=\"\" aria-hidden=\"true\" width=\"1014\" height=\"293\" decoding=\"async\"></span>"
+ },
+ {
+  "id": "megatrendy-uvod:002",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "Katalog sleduje, co se do roku 2031 stane s penězi, prací, technologiemi a státem, a předem říká, podle čeho poznáme, že se mýlí. Každé číslo má zdroj, každá teze podmínku, za které neplatí.",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Katalog sleduje, co se do roku 2031 stane s&nbsp;penězi, prací, technologiemi a&nbsp;státem, a&nbsp;předem říká, podle čeho poznáme, že se mýlí. Každé číslo má zdroj, každá teze podmínku, za které neplatí."
+ },
+ {
+  "id": "megatrendy-uvod:003",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "O stárnutí, AI, klimatu i geopolitice se píšou samostatné knihy a pořádají samostatné konference. Katalog je dává na jednu mapu, protože firma je potkává všechny najednou.",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "O&nbsp;stárnutí, AI, klimatu i&nbsp;geopolitice se píšou samostatné knihy a&nbsp;pořádají samostatné konference. Katalog je dává na jednu mapu, protože firma je potkává všechny najednou."
+ },
+ {
+  "id": "megatrendy-uvod:004",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "Prohlédnout mapu",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Prohlédnout mapu"
+ },
+ {
+  "id": "megatrendy-uvod:005",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "Přednášky a debaty nad katalogem",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Přednášky a&nbsp;debaty nad katalogem"
+ },
+ {
+  "id": "megatrendy-uvod:006",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "David Navrátil",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil"
+ },
+ {
+  "id": "megatrendy-uvod:007",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "Hlavní ekonom České spořitelny · katalog sestavuje a pravidelně aktualizuje",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Hlavní ekonom České spořitelny · katalog sestavuje a&nbsp;pravidelně aktualizuje"
+ },
+ {
+  "id": "megatrendy-uvod:008",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "[[sily]]",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "[[sily]]"
+ },
+ {
+  "id": "megatrendy-uvod:009",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "sil s výhledem do roku 2031",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "sil s&nbsp;výhledem do roku 2031"
+ },
+ {
+  "id": "megatrendy-uvod:010",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "[[trendy]]",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "[[trendy]]"
+ },
+ {
+  "id": "megatrendy-uvod:011",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "trendů: směr známe",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "trendů: směr známe"
+ },
+ {
+  "id": "megatrendy-uvod:012",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "[[nejistoty]]",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "[[nejistoty]]"
+ },
+ {
+  "id": "megatrendy-uvod:013",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "nejistot: rozhodnou data",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "nejistot: rozhodnou data"
+ },
+ {
+  "id": "megatrendy-uvod:014",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "[[tvrzeni]]",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "[[tvrzeni]]"
+ },
+ {
+  "id": "megatrendy-uvod:015",
+  "stranka": "Megatrendy",
+  "misto": "Úvod stránky",
+  "text": "tvrzení se zdrojem a stupněm spolehlivosti",
+  "zdroj": "src/data/megatrendy-uvod.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "tvrzení se zdrojem a&nbsp;stupněm spolehlivosti"
+ },
+ {
+  "id": "megatrendy:000",
+  "stranka": "Megatrendy",
+  "misto": "Mapa sil",
+  "text": "Celá mapa · [[sily]] sil · [[vazby]] vazeb",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Celá mapa · [[sily]]&nbsp;sil · [[vazby]]&nbsp;vazeb"
+ },
+ {
+  "id": "megatrendy:001",
+  "stranka": "Megatrendy",
+  "misto": "Mapa sil",
+  "text": "Nic nestojí samo.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Nic nestojí <em>samo.</em>"
+ },
+ {
+  "id": "megatrendy:002",
+  "stranka": "Megatrendy",
+  "misto": "Mapa sil",
+  "text": "Barva ukazuje tematický svazek, tvar druh síly: plné kolečko je trend, kosočtverec nejistota. Čáry jsou vazby z karet katalogu. Plná čára znamená, že jedna síla druhou posiluje nebo podmiňuje, přerušovaná, že ji oslabuje. Jak silný ten vliv je, čáry neříkají.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Barva ukazuje tematický svazek, tvar druh síly: plné kolečko je trend, kosočtverec nejistota. Čáry jsou vazby z&nbsp;karet katalogu. Plná čára znamená, že jedna síla druhou posiluje nebo podmiňuje, přerušovaná, že ji oslabuje. Jak silný ten vliv je, čáry neříkají."
+ },
+ {
+  "id": "megatrendy:003",
+  "stranka": "Megatrendy",
+  "misto": "Mapa sil",
+  "text": "trendnejistotaposiluje, podmiňujeoslabuje",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span><i class=\"kt\"></i>trend</span><span><i class=\"kn\"></i>nejistota</span><span><i class=\"ks\"></i>posiluje, podmiňuje</span><span><i class=\"ko\"></i>oslabuje</span>"
+ },
+ {
+  "id": "megatrendy:004",
+  "stranka": "Megatrendy",
+  "misto": "Mapa sil",
+  "text": "Najeďte myší na bod nebo na svazek a uvidíte, s čím souvisí. Kliknutím na bod otevřete jeho detail. Na telefonu klepněte na svazek a pak na sílu v seznamu. Katalog vznikal s důrazem na peníze a rozhodování firem, proto je financím věnována velká část mapy.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Najeďte myší na bod nebo na svazek a&nbsp;uvidíte, s&nbsp;čím souvisí. Kliknutím na bod otevřete jeho detail. Na telefonu klepněte na svazek a&nbsp;pak na sílu v&nbsp;seznamu. Katalog vznikal s&nbsp;důrazem na peníze a&nbsp;rozhodování firem, proto je financím věnována velká část mapy."
+ },
+ {
+  "id": "megatrendy:005",
+  "stranka": "Megatrendy",
+  "misto": "Mapa sil",
+  "text": "Vazby mezi silami podle karet katalogu Megatrendy a nejistoty, stav [[stav]]. Síla, která patří do víc svazků, je v mapě u prvního z nich. Velikost bodu odpovídá počtu vazeb.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Vazby mezi silami podle karet katalogu Megatrendy a&nbsp;nejistoty, stav [[stav]]. Síla, která patří do víc svazků, je v&nbsp;mapě u&nbsp;prvního z&nbsp;nich. Velikost bodu odpovídá počtu vazeb."
+ },
+ {
+  "id": "megatrendy:006",
+  "stranka": "Megatrendy",
+  "misto": "Všechny síly podle svazků",
+  "text": "Všech [[sily]] sil podle svazků",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Všech [[sily]]&nbsp;sil podle svazků"
+ },
+ {
+  "id": "megatrendy:007",
+  "stranka": "Megatrendy",
+  "misto": "Všechny síly podle svazků",
+  "text": "Každý svazek má jednu zastřešující otázku. Kolečko značí trend, kosočtverec nejistotu.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Každý svazek má jednu zastřešující otázku. Kolečko značí trend, kosočtverec nejistotu."
+ },
+ {
+  "id": "megatrendy:008",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Ochutnávka z dat",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Ochutnávka z&nbsp;dat"
+ },
+ {
+  "id": "megatrendy:009",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Čísla, která byste nejspíš tipovali jinak",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Čísla, která byste <em>nejspíš tipovali jinak</em>"
+ },
+ {
+  "id": "megatrendy:010",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Pár čísel z toho, s čím chodím na pódium. Pod každým číslem najdete zdroj i výhradu, tedy přesně to, co se do titulků obvykle nevejde.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Pár čísel z&nbsp;toho, s&nbsp;čím chodím na pódium. Pod každým číslem najdete zdroj i&nbsp;výhradu, tedy přesně to, co se do titulků obvykle nevejde."
+ },
+ {
+  "id": "megatrendy:011",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Regiony · HDP na obyvatele",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Regiony · HDP na obyvatele"
+ },
+ {
+  "id": "megatrendy:012",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Severozápad Čech je po 24 letech vůči průměru EU tam, kde začínal, polské Lublinsko si mezitím polepšilo o 20 bodů.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Severozápad Čech je po 24&nbsp;letech vůči průměru EU tam, kde začínal, <em>polské Lublinsko si mezitím polepšilo o&nbsp;20&nbsp;bodů.</em>"
+ },
+ {
+  "id": "megatrendy:013",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "HDP na obyvatele v paritě kupní síly, průměr EU = 100",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "HDP na obyvatele v&nbsp;paritě kupní síly, průměr EU = 100"
+ },
+ {
+  "id": "megatrendy:014",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Mezitím býval Severozápad i na 63 až 65 (naposledy v roce 2020), v roce 2021 ale spadl zpátky na 61. Co rozhoduje o tom, kdo dohání a kdo přešlapuje?",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Mezitím býval Severozápad i&nbsp;na 63&nbsp;až 65 (naposledy v&nbsp;roce 2020), v&nbsp;roce 2021&nbsp;ale spadl zpátky na 61. <strong>Co rozhoduje o&nbsp;tom, kdo dohání a&nbsp;kdo přešlapuje?</strong>"
+ },
+ {
+  "id": "megatrendy:015",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Eurostat, HDP v paritě kupní síly; Severozápad = Karlovarský a Ústecký kraj; vybrané roky, ne roční řada; Lublinsko 2024 předběžně, polská řada má zlomy, rozdíl 20 bodů je orientační odvození",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Eurostat, HDP v&nbsp;paritě kupní síly; Severozápad = Karlovarský a&nbsp;Ústecký kraj; vybrané roky, ne roční řada; Lublinsko 2024&nbsp;předběžně, polská řada má zlomy, rozdíl 20&nbsp;bodů je orientační odvození"
+ },
+ {
+  "id": "megatrendy:016",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Interaktivní analýza: Index silnějších regionů",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Interaktivní analýza: Index silnějších regionů <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "id": "megatrendy:017",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "AI ve firmách",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "AI ve firmách"
+ },
+ {
+  "id": "megatrendy:018",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "firem v eurozóně používá AI významně, dalších 64 % ji zkouší nebo používá mírně. Připomíná to posilovnu: permanentku má většina, naplno cvičí málokdo. Sledujte, jestli přibude těch, kdo cvičí naplno, a co se u nich změní v provozu.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "firem v&nbsp;eurozóně používá AI významně, dalších 64&nbsp;% ji zkouší nebo používá mírně. Připomíná to posilovnu: permanentku má většina, naplno cvičí málokdo. Sledujte, jestli přibude těch, kdo cvičí naplno, a&nbsp;co se u&nbsp;nich změní v&nbsp;provozu."
+ },
+ {
+  "id": "megatrendy:019",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "ECB, průzkum firem SAFE (4. čtvrtletí 2025); podle průzkumu ECB mezi lidmi (CES) používá AI v práci 52 % zaměstnaných, v roce 2024 to bylo 26 %; oba průzkumy pokrývají jen eurozónu, tedy bez Česka",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "ECB, průzkum firem SAFE (4.&nbsp;čtvrtletí 2025); podle průzkumu ECB mezi lidmi (CES) používá AI v&nbsp;práci 52&nbsp;% zaměstnaných, v&nbsp;roce 2024&nbsp;to bylo 26&nbsp;%; oba průzkumy pokrývají jen eurozónu, tedy bez Česka"
+ },
+ {
+  "id": "megatrendy:020",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Regiony · obyvatelé",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Regiony · obyvatelé"
+ },
+ {
+  "id": "megatrendy:021",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "3 ze 14",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "3&nbsp;ze 14"
+ },
+ {
+  "id": "megatrendy:022",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Jen tři kraje budou mít podle projekce ČSÚ v roce 2081 víc obyvatel než v roce 2024: Praha, Středočeský a Plzeňský. Karlovarský kraj by přišel o 44 % obyvatel. Projekce stojí na předpokladech o plodnosti a stěhování. Když se předpoklady změní, zestárne projekce rychleji než obyvatelstvo.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jen tři kraje budou mít podle projekce ČSÚ v&nbsp;roce 2081&nbsp;víc obyvatel než v&nbsp;roce 2024: Praha, Středočeský a&nbsp;Plzeňský. Karlovarský kraj by přišel o&nbsp;44&nbsp;% obyvatel. Projekce stojí na předpokladech o&nbsp;plodnosti a&nbsp;stěhování. Když se předpoklady změní, zestárne projekce rychleji než obyvatelstvo."
+ },
+ {
+  "id": "megatrendy:023",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "ČSÚ, projekce obyvatelstva v krajích, stav k 1. 1. 2024 a k 1. 1. 2081",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "ČSÚ, projekce obyvatelstva v&nbsp;krajích, stav k&nbsp;1.&nbsp;1.&nbsp;2024&nbsp;a&nbsp;k&nbsp;1.&nbsp;1.&nbsp;2081"
+ },
+ {
+  "id": "megatrendy:024",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Komu připadne AI dividenda?",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Komu připadne AI dividenda?"
+ },
+ {
+  "id": "megatrendy:025",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "5,2 % HDP",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "5,2&nbsp;% HDP"
+ },
+ {
+  "id": "megatrendy:026",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "V roce 2025 vynesly firmy v Česku svým zahraničním vlastníkům o 5,2 % HDP víc, než přinesly české přímé investice v cizině. Jestli AI zvedne zisky firem se zahraničním vlastníkem, může se to ukázat právě v tomto čísle.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "V&nbsp;roce 2025&nbsp;vynesly firmy v&nbsp;Česku svým zahraničním vlastníkům o&nbsp;5,2&nbsp;% HDP víc, než přinesly české přímé investice v&nbsp;cizině. Jestli AI zvedne zisky firem se zahraničním vlastníkem, může se to ukázat právě v&nbsp;tomto čísle."
+ },
+ {
+  "id": "megatrendy:027",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "ČNB, platební bilance 2025; včetně zisků ponechaných ve firmách; vyšší odliv dividend ČNB spojuje s mimořádně ziskovým rokem 2024",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "ČNB, platební bilance 2025; včetně zisků ponechaných ve firmách; vyšší odliv dividend ČNB spojuje s&nbsp;mimořádně ziskovým rokem 2024"
+ },
+ {
+  "id": "megatrendy:028",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Vzdělávání dospělých",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Vzdělávání dospělých"
+ },
+ {
+  "id": "megatrendy:029",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "2,8×",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "2,8×"
+ },
+ {
+  "id": "megatrendy:030",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "větší podíl dospělých se vzdělává v Dánsku než v Česku: 31 % proti 11 %. Česko zatím zůstává pod průměrem EU (14 %), mezera se ale zmenšuje.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "větší podíl dospělých se vzdělává v&nbsp;Dánsku než v&nbsp;Česku: 31&nbsp;% proti 11&nbsp;%. Česko zatím zůstává pod průměrem EU (14&nbsp;%), mezera se ale zmenšuje."
+ },
+ {
+  "id": "megatrendy:031",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Eurostat 2025, 25 až 64 let, poslední 4 týdny; poměr je odvození, Dánsko má zlom řady",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Eurostat 2025, 25&nbsp;až 64&nbsp;let, poslední 4&nbsp;týdny; poměr je odvození, Dánsko má zlom řady"
+ },
+ {
+  "id": "megatrendy:032",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Demografie",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Demografie"
+ },
+ {
+  "id": "megatrendy:033",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "V roce 2025 zemřelo zhruba o 36 tisíc lidí víc, než se narodilo. Větší přirozený úbytek Česko od roku 1919 nezaznamenalo. Že obyvatel přesto přibylo, je zásluha jediné věci: stěhování ze zahraničí.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "V&nbsp;roce 2025&nbsp;zemřelo zhruba o&nbsp;36&nbsp;tisíc lidí víc, než se narodilo. Větší přirozený úbytek Česko od roku 1919&nbsp;nezaznamenalo. Že obyvatel přesto přibylo, je zásluha jediné věci: stěhování ze zahraničí."
+ },
+ {
+  "id": "megatrendy:034",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "ČSÚ, pohyb obyvatelstva 2025, předběžné údaje",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "ČSÚ, pohyb obyvatelstva 2025, předběžné údaje"
+ },
+ {
+  "id": "megatrendy:035",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Interaktivní analýza: Od přání k dítěti",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Interaktivní analýza: Od přání k&nbsp;dítěti <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "id": "megatrendy:036",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Vedro, sucho a ceny",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Vedro, sucho a&nbsp;ceny"
+ },
+ {
+  "id": "megatrendy:037",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "41,9 °C",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "41,9&nbsp;°C"
+ },
+ {
+  "id": "megatrendy:038",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Nový teplotní rekord Česka, 28. 6. 2026 v Doksanech. Základních obilovin se podle odhadu sklidilo o 16 % méně, a potraviny a nealkoholické nápoje byly přesto v říjnu meziročně o 4 % levnější, máslo o 32 %. Zčásti za to může vysoká loňská základna. Čekám, že se to obrátí: sucho, slabší úroda, drahá hnojiva a energie se do cen teprve propíšou.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Nový teplotní rekord Česka, 28.&nbsp;6.&nbsp;2026&nbsp;v&nbsp;Doksanech. Základních obilovin se podle odhadu sklidilo o&nbsp;16&nbsp;% méně, a&nbsp;potraviny a&nbsp;nealkoholické nápoje byly přesto v&nbsp;říjnu meziročně o&nbsp;4&nbsp;% levnější, máslo o&nbsp;32&nbsp;%. Zčásti za to může vysoká loňská základna. Čekám, že se to obrátí: sucho, slabší úroda, drahá hnojiva a&nbsp;energie se do cen teprve propíšou."
+ },
+ {
+  "id": "megatrendy:039",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "MZe podle ČHMÚ (červen 2026); ČSÚ, odhad sklizně k 30. 9. 2026 (příčiny: jarní mrazy, sucho, vedro) a ceny za říjen 2026",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "MZe podle ČHMÚ (červen 2026); ČSÚ, odhad sklizně k&nbsp;30.&nbsp;9.&nbsp;2026 (příčiny: jarní mrazy, sucho, vedro) a&nbsp;ceny za říjen 2026"
+ },
+ {
+  "id": "megatrendy:040",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Interaktivní analýza: Potravinový šok 2026 až 2027",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Interaktivní analýza: Potravinový šok 2026&nbsp;až 2027 <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "id": "megatrendy:041",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Úzká hrdla",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Úzká hrdla"
+ },
+ {
+  "id": "megatrendy:042",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "2,6 z 20",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "2,6&nbsp;z&nbsp;20"
+ },
+ {
+  "id": "megatrendy:043",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Hormuzským průlivem teklo v roce 2024 denně 20 milionů barelů ropy, pětina toho, co svět spotřebuje kapalných paliv. Obchvatové ropovody by z toho kolem průlivu převedly jen asi 2,6 milionu; zbytek je na průlivu závislý.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Hormuzským průlivem teklo v&nbsp;roce 2024&nbsp;denně 20&nbsp;milionů barelů ropy, pětina toho, co svět spotřebuje kapalných paliv. Obchvatové ropovody by z&nbsp;toho kolem průlivu převedly jen asi 2,6&nbsp;milionu; zbytek je na průlivu závislý."
+ },
+ {
+  "id": "megatrendy:044",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "U.S. Energy Information Administration; stav před krizí roku 2026",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "U.S.&nbsp;Energy Information Administration; stav před krizí roku 2026"
+ },
+ {
+  "id": "megatrendy:045",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Interaktivní analýza: Kolik poptávky po ropě zmizí po zavření Hormuzu",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Interaktivní analýza: Kolik poptávky po ropě zmizí po zavření Hormuzu <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "id": "megatrendy:046",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Jednotný trh",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jednotný trh"
+ },
+ {
+  "id": "megatrendy:047",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "až 110 %",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "až 110&nbsp;%"
+ },
+ {
+  "id": "megatrendy:048",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "Až tak vysokému clu by podle modelu MMF odpovídaly překážky, na které narážejí služby při obchodu uvnitř EU. U výrobků vychází podle dat a předpokladů 20 až 44 %. Celnice zmizely, překážky zůstaly.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Až tak vysokému clu by podle modelu MMF odpovídaly překážky, na které narážejí služby při obchodu uvnitř EU. U&nbsp;výrobků vychází podle dat a&nbsp;předpokladů 20&nbsp;až 44&nbsp;%. Celnice zmizely, překážky zůstaly."
+ },
+ {
+  "id": "megatrendy:049",
+  "stranka": "Megatrendy",
+  "misto": "Karty čísel",
+  "text": "MMF, Finance and Development 6/2025 a pracovní studie MMF WP 2025/040: 44 a 110 % jsou horní meze modelu, alternativa MMF pro výrobky 30 %. Dolní mez 20 % je odhad autora (Substack, 21. 11. 2025). Nezávislé odhady jdou i níž (Head a Mayer). Modelový odhad, ne naměřené clo.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "MMF, Finance and Development 6/2025&nbsp;a&nbsp;pracovní studie MMF WP 2025/040: 44&nbsp;a&nbsp;110&nbsp;% jsou horní meze modelu, alternativa MMF pro výrobky 30&nbsp;%. Dolní mez 20&nbsp;% je odhad autora (Substack, 21.&nbsp;11.&nbsp;2025). Nezávislé odhady jdou i&nbsp;níž (Head a&nbsp;Mayer). Modelový odhad, ne naměřené clo."
+ },
+ {
+  "id": "megatrendy:050",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Jak katalog funguje",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jak katalog funguje"
+ },
+ {
+  "id": "megatrendy:051",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Podle čeho poznáme, která budoucnost přichází",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Podle čeho poznáme, <em>která budoucnost přichází</em>"
+ },
+ {
+  "id": "megatrendy:052",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Každá [[z_sily]] sil má v katalogu vlastní kartu s ověřenými čísly, hypotézami a ukazateli. Karty vznikají podle tří pravidel.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Každá [[z_sily]]&nbsp;sil má v&nbsp;katalogu vlastní kartu s&nbsp;ověřenými čísly, hypotézami a&nbsp;ukazateli. Karty vznikají podle tří pravidel."
+ },
+ {
+  "id": "megatrendy:053",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Katalog Megatrendy a nejistoty · stav [[stav]]",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Katalog Megatrendy a&nbsp;nejistoty · stav [[stav]]"
+ },
+ {
+  "id": "megatrendy:054",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Přehrát znovu",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span aria-hidden=\"true\">↻</span><span>Přehrát znovu</span>"
+ },
+ {
+  "id": "megatrendy:055",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "[[sily]] sil, které katalog sleduje do roku 2031.U [[trendy]] trendů je směr jasný, u [[nejistoty]] nejistot ho teprve ukážou data.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span class=\"cB\">[[sily]]&nbsp;sil, které katalog sleduje do roku 2031.</span><span class=\"cC\">U&nbsp;[[trendy]]&nbsp;trendů je směr jasný, <em>u&nbsp;[[nejistoty]]&nbsp;nejistot ho teprve ukážou data.</em></span>"
+ },
+ {
+  "id": "megatrendy:056",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "[[trendy]] trendů: směr známe[[nejistoty]] nejistot: u každé aspoň dvě možné budoucnosti",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span><i class=\"mk\"></i>[[trendy]]&nbsp;trendů: směr známe</span><span><i class=\"mk ring\"></i>[[nejistoty]]&nbsp;nejistot: u&nbsp;každé aspoň dvě možné budoucnosti</span>"
+ },
+ {
+  "id": "megatrendy:057",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Každá tečka je jedna karta katalogu s ověřenými čísly, hypotézami a ukazateli, podle nichž se pozná, která budoucnost nastává. Dvě větve jsou zjednodušení; u každé nejistoty zůstávají možné všechny její budoucnosti.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Každá tečka je jedna karta katalogu s&nbsp;ověřenými čísly, hypotézami a&nbsp;ukazateli, podle nichž se pozná, která budoucnost nastává. Dvě větve jsou zjednodušení; u&nbsp;každé nejistoty zůstávají možné všechny její budoucnosti."
+ },
+ {
+  "id": "megatrendy:058",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Co je změřené, se nemíchá s odhadem.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Co je změřené, se nemíchá s&nbsp;odhadem."
+ },
+ {
+  "id": "megatrendy:059",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "U každého tvrzení je vidět, jestli je změřené, odhadnuté, nebo jde o hypotézu, odkud pochází a nakolik se na něj dá spolehnout.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "U&nbsp;každého tvrzení je vidět, jestli je změřené, odhadnuté, nebo jde o&nbsp;hypotézu, odkud pochází a&nbsp;nakolik se na něj dá spolehnout."
+ },
+ {
+  "id": "megatrendy:060",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Každá teze projde oponenturou.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Každá teze projde oponenturou."
+ },
+ {
+  "id": "megatrendy:061",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Funguje jako STK: nezajímá ji, co na autě funguje, ale kde by mohlo selhat. Hledá proto důkazy proti, ne potvrzení.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Funguje jako STK: nezajímá ji, co na autě funguje, ale kde by mohlo selhat. Hledá proto důkazy proti, ne potvrzení."
+ },
+ {
+  "id": "megatrendy:062",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "Co rozhodne, je dané předem.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Co rozhodne, je dané předem."
+ },
+ {
+  "id": "megatrendy:063",
+  "stranka": "Megatrendy",
+  "misto": "Jak katalog funguje",
+  "text": "U každé nejistoty jsou ukazatele a prahy stanovené dřív, než přijdou data, takže terč nejde dodatečně posunout tam, kam zrovna dopadl šíp. Která budoucnost přichází, pak ukážou data, ne dojem.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "U&nbsp;každé nejistoty jsou ukazatele a&nbsp;prahy stanovené dřív, než přijdou data, takže terč nejde dodatečně posunout tam, kam zrovna dopadl šíp. Která budoucnost přichází, pak ukážou data, ne dojem."
+ },
+ {
+  "id": "megatrendy:064",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí",
+  "text": "Příklad rozcestí · důvěra",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Příklad rozcestí · důvěra"
+ },
+ {
+  "id": "megatrendy:065",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí",
+  "text": "Vydrží mladým vyšší důvěra?",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Vydrží mladým vyšší důvěra?"
+ },
+ {
+  "id": "megatrendy:066",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí",
+  "text": "Mladí v Česku (16 až 29 let) věří ostatním lidem víc než ti od 65 let: 5,8 proti 5,0 na škále 0 až 10. Otázka zní, jestli tu důvěru s věkem ztratí, nebo si ji odnesou s sebou. Katalog proto sleduje skupinu 25 až 34 let: v roce 2025 měla 5,5, celá populace od 16 let 5,3. V roce 2031 do ní budou patřit lidé, kterým bylo v roce 2025 od 19 do 28 let.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Mladí v&nbsp;Česku (16&nbsp;až 29&nbsp;let) věří ostatním lidem víc než ti od 65&nbsp;let: 5,8&nbsp;proti 5,0&nbsp;na škále 0&nbsp;až 10. Otázka zní, jestli tu důvěru s&nbsp;věkem ztratí, nebo si ji odnesou s&nbsp;sebou. Katalog proto sleduje skupinu 25&nbsp;až 34&nbsp;let: v&nbsp;roce 2025&nbsp;měla 5,5, celá populace od 16&nbsp;let 5,3. V&nbsp;roce 2031&nbsp;do ní budou patřit lidé, kterým bylo v&nbsp;roce 2025&nbsp;od 19&nbsp;do 28&nbsp;let."
+ },
+ {
+  "id": "megatrendy:067",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí",
+  "text": "Budoucnost A",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Budoucnost A"
+ },
+ {
+  "id": "megatrendy:068",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí",
+  "text": "průměr let 2029 až 2031 aspoň 5,7 a zároveň aspoň o 0,3 bodu nad celkem: signál ve prospěch důvěřivější generace",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "průměr let 2029&nbsp;až 2031&nbsp;aspoň 5,7&nbsp;a&nbsp;zároveň aspoň o&nbsp;0,3&nbsp;bodu nad celkem: signál ve prospěch důvěřivější generace"
+ },
+ {
+  "id": "megatrendy:069",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí",
+  "text": "Budoucnost B",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Budoucnost B"
+ },
+ {
+  "id": "megatrendy:070",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí",
+  "text": "průměr let 2029 až 2031 nejvýš 5,5, nebo odstup od celku nejvýš 0,2 bodu: signál, že vyšší důvěra mladých nemusí přetrvat",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "průměr let 2029&nbsp;až 2031&nbsp;nejvýš 5,5, nebo odstup od celku nejvýš 0,2&nbsp;bodu: signál, že vyšší důvěra mladých nemusí přetrvat"
+ },
+ {
+  "id": "megatrendy:071",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí",
+  "text": "Padne-li výsledek mezi obě budoucnosti, platí poctivé „nerozhodnuto“. Samotné prahy přitom neoddělí vliv věku, generace a doby, ukážou jen směr. Dnešní zveřejněné hodnoty (5,5 a odstup 0,2 bodu) by znamenaly budoucnost B. O výsledku testu ale rozhodne až průměr let 2029 až 2031.",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Padne-li výsledek mezi obě budoucnosti, platí poctivé „nerozhodnuto“. Samotné prahy přitom neoddělí vliv věku, generace a&nbsp;doby, ukážou jen směr. Dnešní zveřejněné hodnoty (5,5&nbsp;a&nbsp;odstup 0,2&nbsp;bodu) by znamenaly budoucnost B.&nbsp;O&nbsp;výsledku testu ale rozhodne až průměr let 2029&nbsp;až 2031."
+ },
+ {
+  "id": "megatrendy:072",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí",
+  "text": "Eurostat, EU-SILC 2025; prahy jsou hypotézy katalogu stanovené předem a vyhodnotí se ze zveřejněných zaokrouhlených hodnot po vydání dat za rok 2031; věk lidí v roce 2031 je odvození; srovnání s rokem 2013 (nízká spolehlivost) naznačuje vliv věku, průzkum ESS naopak vliv doby (odvození)",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Eurostat, EU-SILC 2025; prahy jsou hypotézy katalogu stanovené předem a&nbsp;vyhodnotí se ze zveřejněných zaokrouhlených hodnot po vydání dat za rok 2031; věk lidí v&nbsp;roce 2031&nbsp;je odvození; srovnání s&nbsp;rokem 2013 (nízká spolehlivost) naznačuje vliv věku, průzkum ESS naopak vliv doby (odvození)"
+ },
+ {
+  "id": "megatrendy:073",
+  "stranka": "Megatrendy",
+  "misto": "Příklad rozcestí · popisy obrázků a tlačítek pro čtečky",
+  "text": "Příklad rozcestí",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Příklad rozcestí"
+ },
+ {
+  "id": "megatrendy:074",
+  "stranka": "Megatrendy",
+  "misto": "Oranžový pruh na konci",
+  "text": "Ve vašem oboru budou rozhodovat jiná čísla. Chcete vědět, která?",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Ve vašem oboru budou rozhodovat jiná čísla. Chcete vědět, která?"
+ },
+ {
+  "id": "megatrendy:075",
+  "stranka": "Megatrendy",
+  "misto": "Oranžový pruh na konci",
+  "text": "Domluvit vystoupení",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Domluvit vystoupení"
+ },
+ {
+  "id": "megatrendy:076",
+  "stranka": "Megatrendy",
+  "misto": "Oranžový pruh na konci · popisy obrázků a tlačítek pro čtečky",
+  "text": "Pozvánka",
+  "zdroj": "src/data/megatrendy.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Pozvánka"
+ },
+ {
+  "id": "prednasky:000",
+  "stranka": "Přednášky",
+  "misto": "Úvod stránky",
+  "text": "Megatrendy · scénáře · odolnost · horizont 2031",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Megatrendy · scénáře · odolnost · horizont 2031"
+ },
+ {
+  "id": "prednasky:001",
+  "stranka": "Přednášky",
+  "misto": "Úvod stránky",
+  "text": "Nevíme, co přijde. Víme, podle čeho to poznáme.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Nevíme, co přijde. <em>Víme, podle čeho to poznáme.</em>"
+ },
+ {
+  "id": "prednasky:002",
+  "stranka": "Přednášky",
+  "misto": "Úvod stránky",
+  "text": "S předpověďmi je potíž: z mnoha vyjde nanejvýš jedna a předem nikdo neví, která. David Navrátil proto na konferencích i ve strategických debatách s vedením firem nesází na jedinou. Ukáže několik možných budoucností do roku 2031, čísla, která včas napoví, ke které se schyluje, a kroky, které se vyplatí skoro v každé z nich.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "S&nbsp;předpověďmi je potíž: z&nbsp;mnoha vyjde nanejvýš jedna a&nbsp;předem nikdo neví, která. David Navrátil proto na konferencích i&nbsp;ve strategických debatách s&nbsp;vedením firem nesází na jedinou. Ukáže několik možných budoucností do roku 2031, čísla, která včas napoví, ke které se schyluje, a&nbsp;kroky, které se vyplatí skoro v&nbsp;každé z&nbsp;nich."
+ },
+ {
+  "id": "prednasky:004",
+  "stranka": "Přednášky",
+  "misto": "Úvod stránky",
+  "text": "Nejdřív ukázka čísel",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Nejdřív ukázka čísel <span aria-hidden=\"true\">↓</span>"
+ },
+ {
+  "id": "prednasky:005",
+  "stranka": "Přednášky",
+  "misto": "Úvod stránky",
+  "text": "Podklady pro pořadatele a novináře",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Podklady pro pořadatele a&nbsp;novináře <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "id": "prednasky:007",
+  "stranka": "Přednášky",
+  "misto": "Úvod stránky",
+  "text": "Hlavní ekonom České spořitelny · pravidelně v ČT a Hospodářských novinách",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Hlavní ekonom České spořitelny · pravidelně v&nbsp;ČT a&nbsp;Hospodářských novinách"
+ },
+ {
+  "id": "prednasky:008",
+  "stranka": "Přednášky",
+  "misto": "Úvod stránky · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil při výkladu na pódiu",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil při výkladu na pódiu"
+ },
+ {
+  "id": "prednasky:009",
+  "stranka": "Přednášky",
+  "misto": "Kde vystoupil (pruh pod úvodem)",
+  "text": "V roce 2026 vystoupil například na",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "V&nbsp;roce 2026&nbsp;vystoupil například na"
+ },
+ {
+  "id": "prednasky:010",
+  "stranka": "Přednášky",
+  "misto": "Kde vystoupil (pruh pod úvodem)",
+  "text": "ReVize",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "ReVize"
+ },
+ {
+  "id": "prednasky:011",
+  "stranka": "Přednášky",
+  "misto": "Kde vystoupil (pruh pod úvodem)",
+  "text": "Inspire & Impact Network",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Inspire &amp; Impact Network"
+ },
+ {
+  "id": "prednasky:012",
+  "stranka": "Přednášky",
+  "misto": "Kde vystoupil (pruh pod úvodem)",
+  "text": "Eastlog",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Eastlog"
+ },
+ {
+  "id": "prednasky:013",
+  "stranka": "Přednášky",
+  "misto": "Kde vystoupil (pruh pod úvodem)",
+  "text": "JuiceUp Engagement Summit",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "JuiceUp Engagement Summit"
+ },
+ {
+  "id": "prednasky:014",
+  "stranka": "Přednášky",
+  "misto": "Kde vystoupil (pruh pod úvodem)",
+  "text": "Konference CRR „Třicet!“",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Konference CRR „Třicet!“"
+ },
+ {
+  "id": "prednasky:015",
+  "stranka": "Přednášky",
+  "misto": "Kde vystoupil (pruh pod úvodem) · popisy obrázků a tlačítek pro čtečky",
+  "text": "Kde vystupoval",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Kde vystupoval"
+ },
+ {
+  "id": "prednasky:018",
+  "stranka": "Přednášky",
+  "misto": "Karty čísel",
+  "text": "Pár čísel z toho, s čím David chodí na pódium. Pod každým číslem najdete zdroj i výhradu, tedy přesně to, co se do titulků obvykle nevejde.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Pár čísel z&nbsp;toho, s&nbsp;čím David chodí na pódium. Pod každým číslem najdete zdroj i&nbsp;výhradu, tedy přesně to, co se do titulků obvykle nevejde."
+ },
+ {
+  "id": "prednasky:032",
+  "stranka": "Přednášky",
+  "misto": "Karty čísel",
+  "text": "Dalších šest čísel a celá mapa Ve vašem oboru budou rozhodovat jiná čísla. Chcete vědět, která? Domluvit vystoupení",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<a class=\"wow-more\" href=\"/megatrendy/#cisla\">Dalších šest čísel a&nbsp;celá mapa&nbsp;<span aria-hidden=\"true\">→</span></a><span>Ve vašem oboru budou rozhodovat jiná čísla. Chcete vědět, která?</span> <a class=\"button\" href=\"#poptavka\">Domluvit vystoupení <span aria-hidden=\"true\">→</span></a>"
+ },
+ {
+  "id": "prednasky:033",
+  "stranka": "Přednášky",
+  "misto": "Jak katalog funguje",
+  "text": "Co stojí za každým vystoupením",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Co stojí za každým vystoupením"
+ },
+ {
+  "id": "prednasky:034",
+  "stranka": "Přednášky",
+  "misto": "Jak katalog funguje",
+  "text": "Mapa [[sily]] sil s výhledem do roku 2031",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Mapa [[sily]]&nbsp;sil <em>s&nbsp;výhledem do roku 2031</em>"
+ },
+ {
+  "id": "prednasky:035",
+  "stranka": "Přednášky",
+  "misto": "Jak katalog funguje",
+  "text": "O stárnutí, AI, klimatu i geopolitice se píšou samostatné knihy a pořádají samostatné konference. Katalog Megatrendy a nejistoty je dává na jednu mapu, protože firma je potkává všechny najednou.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "O&nbsp;stárnutí, AI, klimatu i&nbsp;geopolitice se píšou samostatné knihy a&nbsp;pořádají samostatné konference. Katalog Megatrendy a&nbsp;nejistoty je dává na jednu mapu, protože firma je potkává všechny najednou."
+ },
+ {
+  "id": "prednasky:042",
+  "stranka": "Přednášky",
+  "misto": "Jak katalog funguje",
+  "text": "Celá mapa [[sily]] sil a příklad jednoho rozcestí",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<a href=\"/megatrendy/\">Celá mapa [[sily]]&nbsp;sil a&nbsp;příklad jednoho rozcestí <span aria-hidden=\"true\">→</span></a>"
+ },
+ {
+  "id": "prednasky:043",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Kdo bude mluvit",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Kdo bude mluvit"
+ },
+ {
+  "id": "prednasky:044",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Velké změny vysvětlené bez španělských vesnic, pro laika stejně jako pro představenstvo.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Velké změny vysvětlené bez španělských vesnic, <em>pro laika stejně jako pro představenstvo.</em>"
+ },
+ {
+  "id": "prednasky:045",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Co udělá stárnutí s vašimi zákazníky? Komu připadne výnos z AI? A kdy je čas změnit plán?",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Co udělá stárnutí s&nbsp;vašimi zákazníky? Komu připadne výnos z&nbsp;AI? A&nbsp;kdy je čas změnit plán?"
+ },
+ {
+  "id": "prednasky:046",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Na konferencích má obvykle každé téma svého řečníka: jeden mluví o ekonomice, druhý o technologiích, třetí o společnosti, a jak to spolu souvisí, si publikum skládá samo o přestávce u kávy. David to poskládá za něj: z dat vybere, co se týká právě vašeho publika, a ukáže, kde se změny potkávají.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Na konferencích má obvykle každé téma svého řečníka: jeden mluví o&nbsp;ekonomice, druhý o&nbsp;technologiích, třetí o&nbsp;společnosti, a&nbsp;jak to spolu souvisí, si publikum skládá samo o&nbsp;přestávce u&nbsp;kávy. David to poskládá za něj: z&nbsp;dat vybere, co se týká právě vašeho publika, a&nbsp;ukáže, kde se změny potkávají."
+ },
+ {
+  "id": "prednasky:047",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Hlavní ekonom České spořitelny (Erste Group)",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Hlavní ekonom České spořitelny (Erste Group)"
+ },
+ {
+  "id": "prednasky:048",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Začínal v České národní bance, od roku 2008 vede tým Ekonomické a strategické analýzy.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Začínal v&nbsp;České národní bance, od roku 2008&nbsp;vede tým Ekonomické a&nbsp;strategické analýzy."
+ },
+ {
+  "id": "prednasky:049",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Přes 50 přednášek ročně a víc než 15 let v médiích.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Přes 50&nbsp;přednášek ročně a&nbsp;víc než 15&nbsp;let v&nbsp;médiích."
+ },
+ {
+  "id": "prednasky:050",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Autor newsletteru Peníze, procenta a prosperita a interaktivních analýz na davidnavratil.com.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Autor newsletteru Peníze, procenta a&nbsp;prosperita a&nbsp;interaktivních analýz na davidnavratil.com."
+ },
+ {
+  "id": "prednasky:051",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Tři pojmy bez žargonu",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Tři pojmy bez žargonu"
+ },
+ {
+  "id": "prednasky:052",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Parita kupní síly",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Parita kupní síly"
+ },
+ {
+  "id": "prednasky:053",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "srovnává, kolik si kdo za své peníze koupí, ne kolik by to dělalo po přepočtu kurzem.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "srovnává, kolik si kdo za své peníze koupí, ne kolik by to dělalo po přepočtu kurzem."
+ },
+ {
+  "id": "prednasky:054",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Úzké hrdlo",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Úzké hrdlo"
+ },
+ {
+  "id": "prednasky:055",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "místo, kde stačí jedna zácpa, aby vázl celý provoz.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "místo, kde stačí jedna zácpa, aby vázl celý provoz."
+ },
+ {
+  "id": "prednasky:056",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "Práh ukazatele",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Práh ukazatele"
+ },
+ {
+  "id": "prednasky:057",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit",
+  "text": "číslo, u kterého se předem domluvíte, že přestanete debatovat a začnete jednat.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "číslo, u&nbsp;kterého se předem domluvíte, že přestanete debatovat a&nbsp;začnete jednat."
+ },
+ {
+  "id": "prednasky:058",
+  "stranka": "Přednášky",
+  "misto": "Kdo bude mluvit · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil, portrét na střeše s výhledem na Prahu",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil, portrét na střeše s výhledem na Prahu"
+ },
+ {
+  "id": "prednasky:059",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu",
+  "text": "Jak to vypadá na pódiu",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jak to vypadá na pódiu"
+ },
+ {
+  "id": "prednasky:060",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu",
+  "text": "Snímky se dají přečíst jedním pohledem, aby zbytek času patřil výkladu.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Snímky se dají přečíst jedním pohledem, aby zbytek času patřil výkladu."
+ },
+ {
+  "id": "prednasky:061",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu",
+  "text": "Zdroj: ČSSZ, Statistická ročenka důchodového pojištění 2024, tab. 6.7; průměrná doba pobírání řádného starobního důchodu u důchodů zaniklých v daném roce, od roku 2018 jen zaniklých úmrtím (zlom řady)",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zdroj: ČSSZ, Statistická ročenka důchodového pojištění 2024, tab. 6.7; průměrná doba pobírání řádného starobního důchodu u&nbsp;důchodů zaniklých v&nbsp;daném roce, od roku 2018&nbsp;jen zaniklých úmrtím (zlom řady)"
+ },
+ {
+  "id": "prednasky:062",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu",
+  "text": "Ukázka snímku",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Ukázka snímku"
+ },
+ {
+  "id": "prednasky:063",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu",
+  "text": "Velký graf, velké číslo a co nejméně textu, protože sál, který čte, neposlouchá. U každého grafu pak zazní, co ukazuje, kde má meze a proč by vás měl zajímat. Tenhle ukazuje, že řádné starobní důchody ukončené v roce 1970 se pobíraly 11 let a v roce 2024 skoro čtvrt století. K mezím patří, že jde o důchody, které už skončily, ne o odhad pro dnešní nové důchodce.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Velký graf, velké číslo a&nbsp;co nejméně textu, protože sál, který čte, neposlouchá. U&nbsp;každého grafu pak zazní, co ukazuje, kde má meze a&nbsp;proč by vás měl zajímat. Tenhle ukazuje, že řádné starobní důchody ukončené v&nbsp;roce 1970&nbsp;se pobíraly 11&nbsp;let a&nbsp;v&nbsp;roce 2024&nbsp;skoro čtvrt století. K&nbsp;mezím patří, že jde o&nbsp;důchody, které už skončily, ne o&nbsp;odhad pro dnešní nové důchodce."
+ },
+ {
+  "id": "prednasky:064",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu",
+  "text": "Czech Retail Days 2025 · záznam na YouTube",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Czech Retail Days 2025 · záznam na YouTube"
+ },
+ {
+  "id": "prednasky:065",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu",
+  "text": "Rizika i příležitosti: ekonomický výhled pro retail 2026+",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Rizika i&nbsp;příležitosti: ekonomický výhled pro retail 2026+"
+ },
+ {
+  "id": "prednasky:066",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu · popisy obrázků a tlačítek pro čtečky",
+  "text": "Jak to vypadá na pódiu",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jak to vypadá na pódiu"
+ },
+ {
+  "id": "prednasky:067",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil při přednášce, za ním velká čísla na plátně",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil při přednášce, za ním velká čísla na plátně"
+ },
+ {
+  "id": "prednasky:068",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu · popisy obrázků a tlačítek pro čtečky",
+  "text": "Publikum sleduje přednášku, na plátně tři velká čísla",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Publikum sleduje přednášku, na plátně tři velká čísla"
+ },
+ {
+  "id": "prednasky:069",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu · popisy obrázků a tlačítek pro čtečky",
+  "text": "Velké konferenční pódium se slidem s číslem 10×",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Velké konferenční pódium se slidem s číslem 10×"
+ },
+ {
+  "id": "prednasky:070",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil vysvětluje snímek o reformaci a třicetileté válce",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil vysvětluje snímek o reformaci a třicetileté válce"
+ },
+ {
+  "id": "prednasky:071",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu · popisy obrázků a tlačítek pro čtečky",
+  "text": "Zvětšit snímek o délce starobního důchodu",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zvětšit snímek o délce starobního důchodu"
+ },
+ {
+  "id": "prednasky:072",
+  "stranka": "Přednášky",
+  "misto": "Jak to vypadá na pódiu · popisy obrázků a tlačítek pro čtečky",
+  "text": "Snímek: Řádné starobní důchody ukončené v roce 1970 se pobíraly 11 let, v roce 2024 skoro čtvrt století",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Snímek: Řádné starobní důchody ukončené v roce 1970 se pobíraly 11 let, v roce 2024 skoro čtvrt století"
+ },
+ {
+  "id": "prednasky:073",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "O čem mluví",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "O&nbsp;čem mluví"
+ },
+ {
+  "id": "prednasky:074",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Svět se bohužel nemění po kapitolách, mění se všechno naráz.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Svět se bohužel nemění po kapitolách, <em>mění se všechno naráz.</em>"
+ },
+ {
+  "id": "prednasky:075",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Každé téma David šije na míru publiku a vždycky dojde až k otázce, kterou si v sále stejně každý položí: co to znamená pro naši firmu, naše zákazníky a naše lidi?",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Každé téma David šije na míru publiku a&nbsp;vždycky dojde až k&nbsp;otázce, kterou si v&nbsp;sále stejně každý položí: co to znamená pro naši firmu, naše zákazníky a&nbsp;naše lidi?"
+ },
+ {
+  "id": "prednasky:076",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Prognóza nestačí: jak být připraven na víc než jednu budoucnost",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Prognóza nestačí: jak být připraven na víc než jednu budoucnost"
+ },
+ {
+  "id": "prednasky:077",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Balit se na dovolenou podle předpovědi počasí na příští srpen by nikdo nechtěl, a přesto tak vzniká nejeden firemní plán. Jak místo toho sestavit několik možných budoucností, které kroky se vyplatí ve většině z nich a co firmě pomůže včas zatočit, když se svět vydá jinudy.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Balit se na dovolenou podle předpovědi počasí na příští srpen by nikdo nechtěl, a&nbsp;přesto tak vzniká nejeden firemní plán. Jak místo toho sestavit několik možných budoucností, které kroky se vyplatí ve většině z&nbsp;nich a&nbsp;co firmě pomůže včas zatočit, když se svět vydá jinudy."
+ },
+ {
+  "id": "prednasky:078",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Tohle chci slyšet →",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Tohle chci slyšet →"
+ },
+ {
+  "id": "prednasky:079",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Krize, které se potkávají",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Krize, které se potkávají"
+ },
+ {
+  "id": "prednasky:080",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Geopolitické, energetické a ekonomické otřesy už nechodí jeden po druhém, ale ve skupinkách. Kde má vaše firma svůj malý Hormuz a jak ho najít dřív, než ho najde krize.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Geopolitické, energetické a&nbsp;ekonomické otřesy už nechodí jeden po druhém, ale ve skupinkách. Kde má vaše firma svůj malý Hormuz a&nbsp;jak ho najít dřív, než ho najde krize."
+ },
+ {
+  "id": "prednasky:081",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Tohle chci slyšet →",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Tohle chci slyšet →"
+ },
+ {
+  "id": "prednasky:082",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "AI: zisk pro všechny, nebo pro hrstku?",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "AI: zisk pro všechny, nebo pro hrstku?"
+ },
+ {
+  "id": "prednasky:083",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Většina firem v eurozóně AI zatím zkouší nebo používá mírně, významně ji používá jen malá část. Kdo na ní nakonec vydělá, jestli firmy, jejich zaměstnanci, nebo zahraniční vlastníci, a kde to bude vidět dřív než v účetnictví.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Většina firem v&nbsp;eurozóně AI zatím zkouší nebo používá mírně, významně ji používá jen malá část. Kdo na ní nakonec vydělá, jestli firmy, jejich zaměstnanci, nebo zahraniční vlastníci, a&nbsp;kde to bude vidět dřív než v&nbsp;účetnictví."
+ },
+ {
+  "id": "prednasky:084",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Tohle chci slyšet →",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Tohle chci slyšet →"
+ },
+ {
+  "id": "prednasky:085",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Stárnutí: zákazníci, práce, úspory",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Stárnutí: zákazníci, práce, úspory"
+ },
+ {
+  "id": "prednasky:086",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Česko stárne a s ním vaši zákazníci, zaměstnanci i jejich úspory. Co to udělá s trhem práce, s regiony a se životními plány lidí, kterým firma něco prodává.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Česko stárne a&nbsp;s&nbsp;ním vaši zákazníci, zaměstnanci i&nbsp;jejich úspory. Co to udělá s&nbsp;trhem práce, s&nbsp;regiony a&nbsp;se životními plány lidí, kterým firma něco prodává."
+ },
+ {
+  "id": "prednasky:087",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Tohle chci slyšet →",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Tohle chci slyšet →"
+ },
+ {
+  "id": "prednasky:088",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Důvěra: co drží společnost pohromadě",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Důvěra: co drží společnost pohromadě"
+ },
+ {
+  "id": "prednasky:089",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Důvěra se v účetnictví nevykazuje, a přesto se v něm projeví: kde chybí, bývají obchody pomalejší a dražší. Proč se týká i firem a jak se dá sledovat, jestli roste, nebo slábne.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Důvěra se v&nbsp;účetnictví nevykazuje, a&nbsp;přesto se v&nbsp;něm projeví: kde chybí, bývají obchody pomalejší a&nbsp;dražší. Proč se týká i&nbsp;firem a&nbsp;jak se dá sledovat, jestli roste, nebo slábne."
+ },
+ {
+  "id": "prednasky:090",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Tohle chci slyšet →",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Tohle chci slyšet →"
+ },
+ {
+  "id": "prednasky:091",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Peníze domácností: kam se stěhují úspory",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Peníze domácností: kam se stěhují úspory"
+ },
+ {
+  "id": "prednasky:092",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Proč se úspory domácností dávají do pohybu právě teď, kam míří a co z toho plyne pro firmy, které by je rády přivítaly.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Proč se úspory domácností dávají do pohybu právě teď, kam míří a&nbsp;co z&nbsp;toho plyne pro firmy, které by je rády přivítaly."
+ },
+ {
+  "id": "prednasky:093",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Tohle chci slyšet →",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Tohle chci slyšet →"
+ },
+ {
+  "id": "prednasky:094",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Regiony: kdo dohání a kdo přešlapuje",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Regiony: kdo dohání a&nbsp;kdo přešlapuje"
+ },
+ {
+  "id": "prednasky:095",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Proč se polské Lublinsko k průměru EU blíží, zatímco Severozápad Čech stojí na místě, a co o tom rozhoduje.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Proč se polské Lublinsko k&nbsp;průměru EU blíží, zatímco Severozápad Čech stojí na místě, a&nbsp;co o&nbsp;tom rozhoduje."
+ },
+ {
+  "id": "prednasky:096",
+  "stranka": "Přednášky",
+  "misto": "Témata",
+  "text": "Tohle chci slyšet →",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Tohle chci slyšet →"
+ },
+ {
+  "id": "prednasky:097",
+  "stranka": "Přednášky",
+  "misto": "Témata · popisy obrázků a tlačítek pro čtečky",
+  "text": "Prognóza nestačí",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Prognóza nestačí"
+ },
+ {
+  "id": "prednasky:098",
+  "stranka": "Přednášky",
+  "misto": "Témata · popisy obrázků a tlačítek pro čtečky",
+  "text": "Krize, které se potkávají",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Krize, které se potkávají"
+ },
+ {
+  "id": "prednasky:099",
+  "stranka": "Přednášky",
+  "misto": "Témata · popisy obrázků a tlačítek pro čtečky",
+  "text": "AI: zisk pro všechny, nebo pro hrstku?",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "AI: zisk pro všechny, nebo pro hrstku?"
+ },
+ {
+  "id": "prednasky:100",
+  "stranka": "Přednášky",
+  "misto": "Témata · popisy obrázků a tlačítek pro čtečky",
+  "text": "Stárnutí: zákazníci, práce, úspory",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Stárnutí: zákazníci, práce, úspory"
+ },
+ {
+  "id": "prednasky:101",
+  "stranka": "Přednášky",
+  "misto": "Témata · popisy obrázků a tlačítek pro čtečky",
+  "text": "Důvěra: co drží společnost pohromadě",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Důvěra: co drží společnost pohromadě"
+ },
+ {
+  "id": "prednasky:102",
+  "stranka": "Přednášky",
+  "misto": "Témata · popisy obrázků a tlačítek pro čtečky",
+  "text": "Peníze domácností: kam se stěhují úspory",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Peníze domácností: kam se stěhují úspory"
+ },
+ {
+  "id": "prednasky:103",
+  "stranka": "Přednášky",
+  "misto": "Témata · popisy obrázků a tlačítek pro čtečky",
+  "text": "Regiony: kdo dohání a kdo přešlapuje",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Regiony: kdo dohání a kdo přešlapuje"
+ },
+ {
+  "id": "prednasky:104",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Dva formáty",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Dva formáty"
+ },
+ {
+  "id": "prednasky:105",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Přednáška, nebo debata s vedením",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Přednáška, <em>nebo debata s&nbsp;vedením</em>"
+ },
+ {
+  "id": "prednasky:106",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Záleží na tom, jestli chcete téma otevřít celému sálu, nebo ho s vedením dotáhnout až k rozhodnutí, co dál. Obojí česky nebo anglicky.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Záleží na tom, jestli chcete téma otevřít celému sálu, nebo ho s&nbsp;vedením dotáhnout až k&nbsp;rozhodnutí, co dál. Obojí česky nebo anglicky."
+ },
+ {
+  "id": "prednasky:107",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Konference a firemní akce",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Konference a&nbsp;firemní akce"
+ },
+ {
+  "id": "prednasky:108",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "40 až 60 minut",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "40&nbsp;až 60&nbsp;minut"
+ },
+ {
+  "id": "prednasky:109",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Přednáška",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Přednáška"
+ },
+ {
+  "id": "prednasky:110",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Velké změny přeložené do řeči vašeho publika a čísla vybraná tak, aby je lidé mohli druhý den vyprávět kolegům.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Velké změny přeložené do řeči vašeho publika a&nbsp;čísla vybraná tak, aby je lidé mohli druhý den vyprávět kolegům."
+ },
+ {
+  "id": "prednasky:111",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "dvě až tři možné budoucnosti a čísla, která je od sebe odliší",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "dvě až tři možné budoucnosti a&nbsp;čísla, která je od sebe odliší"
+ },
+ {
+  "id": "prednasky:112",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "příklady z oboru, ve kterém publikum pracuje",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "příklady z&nbsp;oboru, ve kterém publikum pracuje"
+ },
+ {
+  "id": "prednasky:113",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "prostor pro otázky, i ty nepříjemné",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "prostor pro otázky, i&nbsp;ty nepříjemné"
+ },
+ {
+  "id": "prednasky:114",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Domluvit přednášku",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Domluvit přednášku <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "id": "prednasky:115",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Vedení firmy",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Vedení firmy"
+ },
+ {
+  "id": "prednasky:116",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "2 až 3 hodiny",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "2&nbsp;až 3&nbsp;hodiny"
+ },
+ {
+  "id": "prednasky:117",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Strategická debata",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Strategická debata"
+ },
+ {
+  "id": "prednasky:118",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Scénářové plánování u jednoho stolu s vedením. David projde síly, které mění váš obor, a poskládá z nich dvě až tři možné budoucnosti. U každé si řeknete, co by pro firmu znamenala, a nakonec vyberete kroky, které obstojí ve většině z nich. Odnesete si scénáře a krátký seznam čísel s prahy, které můžete hlídat dál.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Scénářové plánování u&nbsp;jednoho stolu s&nbsp;vedením. David projde síly, které mění váš obor, a&nbsp;poskládá z&nbsp;nich dvě až tři možné budoucnosti. U&nbsp;každé si řeknete, co by pro firmu znamenala, a&nbsp;nakonec vyberete kroky, které obstojí ve většině z&nbsp;nich. Odnesete si scénáře a&nbsp;krátký seznam čísel s&nbsp;prahy, které můžete hlídat dál."
+ },
+ {
+  "id": "prednasky:119",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "pět sil předem vybraných pro váš obor",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "pět sil předem vybraných pro váš obor"
+ },
+ {
+  "id": "prednasky:120",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "dva až tři scénáře a co by znamenaly pro vás",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "dva až tři scénáře a&nbsp;co by znamenaly pro vás"
+ },
+ {
+  "id": "prednasky:121",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "kroky, které obstojí ve většině scénářů",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "kroky, které obstojí ve většině scénářů"
+ },
+ {
+  "id": "prednasky:122",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Domluvit strategickou debatu",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Domluvit strategickou debatu <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "id": "prednasky:123",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Napíšete, pro koho to bude",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Napíšete, pro koho to bude"
+ },
+ {
+  "id": "prednasky:124",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Jaká akce, kdo bude v sále a s čím mají lidé odejít. Stačí pár vět, román to být nemusí.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jaká akce, kdo bude v&nbsp;sále a&nbsp;s&nbsp;čím mají lidé odejít. Stačí pár vět, román to být nemusí."
+ },
+ {
+  "id": "prednasky:125",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Domluvíte téma",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Domluvíte téma"
+ },
+ {
+  "id": "prednasky:126",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Krátce si zavoláte s Davidem a on pak vybere síly a čísla, které se týkají právě vašich lidí.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Krátce si zavoláte s&nbsp;Davidem a&nbsp;on pak vybere síly a&nbsp;čísla, které se týkají právě vašich lidí."
+ },
+ {
+  "id": "prednasky:127",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Dostanete vystoupení na míru",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Dostanete vystoupení na míru"
+ },
+ {
+  "id": "prednasky:128",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Čísla se před akcí znovu kontrolují proti zdrojům, aby nikdo z pódia necitoval loňskou statistiku jako novinku. Po debatě vám zůstanou scénáře a seznam ukazatelů, které můžete hlídat dál.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Čísla se před akcí znovu kontrolují proti zdrojům, aby nikdo z&nbsp;pódia necitoval loňskou statistiku jako novinku. Po debatě vám zůstanou scénáře a&nbsp;seznam ukazatelů, které můžete hlídat dál."
+ },
+ {
+  "id": "prednasky:129",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Termín ještě není jistý?",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Termín ještě není jistý?"
+ },
+ {
+  "id": "prednasky:130",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Napište i tak. Termín se dá s Davidem doladit později a na tématu se mezitím může začít pracovat.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Napište i&nbsp;tak. Termín se dá s&nbsp;Davidem doladit později a&nbsp;na tématu se mezitím může začít pracovat."
+ },
+ {
+  "id": "prednasky:131",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Jak velké publikum?",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jak velké publikum?"
+ },
+ {
+  "id": "prednasky:132",
+  "stranka": "Přednášky",
+  "misto": "Dva formáty",
+  "text": "Od jednoho stolu v zasedačce po zaplněný sál; formát se přizpůsobí počtu židlí.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Od jednoho stolu v&nbsp;zasedačce po zaplněný sál; formát se přizpůsobí počtu židlí."
+ },
+ {
+  "id": "prednasky:134",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Poptávka",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Poptávka"
+ },
+ {
+  "id": "prednasky:135",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Pozvěte Davida na svou akci",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Pozvěte Davida na svou akci"
+ },
+ {
+  "id": "prednasky:136",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Napište, pro koho akci chystáte a s čím mají lidé odcházet. Téma a formát pak doladíte s Davidem.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Napište, pro koho akci chystáte a&nbsp;s&nbsp;čím mají lidé odcházet. Téma a&nbsp;formát pak doladíte s&nbsp;Davidem."
+ },
+ {
+  "id": "prednasky:137",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Nebo rovnou e-mailem: davidxnavratil@gmail.com",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Nebo rovnou e-mailem: <a href=\"mailto:davidxnavratil@gmail.com\">davidxnavratil@gmail.com</a>"
+ },
+ {
+  "id": "prednasky:138",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Podklady pro pořadatele (bio, fotky, úvod pro moderátora): na jedné stránce",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Podklady pro pořadatele (bio, fotky, úvod pro moderátora): <a href=\"/pro-poradatele/\">na jedné stránce</a>"
+ },
+ {
+  "id": "prednasky:139",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Zatím nic nechystáte? Davidův newsletter Peníze, procenta a prosperita průběžně ukazuje, co se ve světě mění a proč.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zatím nic nechystáte? Davidův newsletter <a href=\"/#newsletter\">Peníze, procenta a&nbsp;prosperita</a> průběžně ukazuje, co se ve světě mění a&nbsp;proč."
+ },
+ {
+  "id": "prednasky:140",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Jméno",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jméno"
+ },
+ {
+  "id": "prednasky:141",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "E-mail",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "E-mail"
+ },
+ {
+  "id": "prednasky:142",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Firma nebo akce",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Firma nebo akce"
+ },
+ {
+  "id": "prednasky:143",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Termín (nepovinné)",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Termín <span class=\"opt\">(nepovinné)</span>"
+ },
+ {
+  "id": "prednasky:144",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Formát",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Formát"
+ },
+ {
+  "id": "prednasky:145",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Zatím nevím",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zatím nevím"
+ },
+ {
+  "id": "prednasky:146",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Přednáška",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Přednáška"
+ },
+ {
+  "id": "prednasky:147",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Strategická debata s vedením",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Strategická debata s&nbsp;vedením"
+ },
+ {
+  "id": "prednasky:148",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Kdo bude poslouchat a co si má odnést (nepovinné)",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Kdo bude poslouchat a&nbsp;co si má odnést <span class=\"opt\">(nepovinné)</span>"
+ },
+ {
+  "id": "prednasky:149",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Nevyplňujte",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Nevyplňujte"
+ },
+ {
+  "id": "prednasky:150",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Odeslat poptávku",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Odeslat poptávku <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "id": "prednasky:151",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Odpověď přijde na e-mail, který uvedete.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Odpověď přijde na e-mail, který uvedete."
+ },
+ {
+  "id": "prednasky:152",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Údaje používá David Navrátil (správce) k vyřízení poptávky. Poptáváte-li vlastním jménem, právním základem jsou kroky před uzavřením smlouvy na vaši žádost; jednáte-li za firmu, oprávněný zájem na komunikaci o její poptávce. Bez jména, e-mailu a firmy nebo akce formulář poptávku nepřijme. Poptávky se ukládají na serveru webu u společnosti Hetzner Online (datové centrum ve Finsku) a doručují se přes službu Gmail (Google), která může data předávat do USA na základě rámce EU a USA pro ochranu osobních údajů. Uchovávají se po dobu potřebnou k vyřízení poptávky a případné navazující spolupráce, poté se mažou. Máte právo na přístup, opravu, výmaz, omezení zpracování a za podmínek GDPR na přenositelnost (napište na davidxnavratil@gmail.com) a právo podat stížnost u Úřadu pro ochranu osobních údajů.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Údaje používá David Navrátil (správce) k&nbsp;vyřízení poptávky. Poptáváte-li vlastním jménem, právním základem jsou kroky před uzavřením smlouvy na vaši žádost; jednáte-li za firmu, oprávněný zájem na komunikaci o&nbsp;její poptávce. Bez jména, e-mailu a&nbsp;firmy nebo akce formulář poptávku nepřijme. Poptávky se ukládají na serveru webu u&nbsp;společnosti Hetzner Online (datové centrum ve Finsku) a&nbsp;doručují se přes službu Gmail (Google), která může data předávat do USA na základě rámce EU a&nbsp;USA pro ochranu osobních údajů. Uchovávají se po dobu potřebnou k&nbsp;vyřízení poptávky a&nbsp;případné navazující spolupráce, poté se mažou. Máte právo na přístup, opravu, výmaz, omezení zpracování a&nbsp;za podmínek GDPR na přenositelnost (napište na davidxnavratil@gmail.com) a&nbsp;právo podat stížnost u&nbsp;Úřadu pro ochranu osobních údajů."
+ },
+ {
+  "id": "prednasky:153",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář",
+  "text": "Právo vznést námitku: pokud jednáte za firmu, zpracovávají se vaše údaje na základě oprávněného zájmu. Z důvodů souvisejících s vaší situací můžete kdykoli vznést námitku na davidxnavratil@gmail.com.",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<strong>Právo vznést námitku:</strong> pokud jednáte za firmu, zpracovávají se vaše údaje na základě oprávněného zájmu. Z&nbsp;důvodů souvisejících s&nbsp;vaší situací můžete kdykoli vznést námitku na davidxnavratil@gmail.com."
+ },
+ {
+  "id": "prednasky:154",
+  "stranka": "Přednášky",
+  "misto": "Poptávkový formulář · popisy obrázků a tlačítek pro čtečky",
+  "text": "Datum nebo období",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Datum nebo období"
+ },
+ {
+  "id": "prednasky:155",
+  "stranka": "Přednášky",
+  "misto": "Zvětšený snímek",
+  "text": "Snímek z přednášky: délka starobního důchodu",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Snímek z&nbsp;přednášky: délka starobního důchodu"
+ },
+ {
+  "id": "prednasky:157",
+  "stranka": "Přednášky",
+  "misto": "Zvětšený snímek · popisy obrázků a tlačítek pro čtečky",
+  "text": "Zavřít",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zavřít"
+ },
+ {
+  "id": "prednasky:158",
+  "stranka": "Přednášky",
+  "misto": "Zvětšený snímek · popisy obrázků a tlačítek pro čtečky",
+  "text": "Snímek: Řádné starobní důchody ukončené v roce 1970 se pobíraly 11 let, v roce 2024 skoro čtvrt století",
+  "zdroj": "src/data/prednasky.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Snímek: Řádné starobní důchody ukončené v roce 1970 se pobíraly 11 let, v roce 2024 skoro čtvrt století"
+ },
+ {
+  "id": "pro-poradatele:000",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Pro pořadatele a novináře",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Pro pořadatele a&nbsp;novináře"
+ },
+ {
+  "id": "pro-poradatele:001",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Všechno k přípravě vystoupení",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Všechno k&nbsp;přípravě <em>vystoupení</em>"
+ },
+ {
+  "id": "pro-poradatele:002",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Bio, úvod pro moderátora, fotky, video a témata na jednom místě. Techniku doladíme e-mailem. Kdyby něco chybělo, stačí napsat na davidxnavratil@gmail.com.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Bio, úvod pro moderátora, fotky, video a&nbsp;témata na jednom místě. Techniku doladíme e-mailem. Kdyby něco chybělo, stačí napsat na <a href=\"mailto:davidxnavratil@gmail.com\">davidxnavratil@gmail.com</a>."
+ },
+ {
+  "id": "pro-poradatele:003",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Bio",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Bio"
+ },
+ {
+  "id": "pro-poradatele:004",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Úvod pro moderátora",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Úvod pro moderátora"
+ },
+ {
+  "id": "pro-poradatele:005",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Fotky",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Fotky"
+ },
+ {
+  "id": "pro-poradatele:006",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Video",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Video"
+ },
+ {
+  "id": "pro-poradatele:007",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Témata a formáty",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Témata a&nbsp;formáty"
+ },
+ {
+  "id": "pro-poradatele:008",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Technika",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Technika"
+ },
+ {
+  "id": "pro-poradatele:009",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Pro novináře",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Pro novináře"
+ },
+ {
+  "id": "pro-poradatele:010",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky",
+  "text": "Kontakt",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Kontakt"
+ },
+ {
+  "id": "pro-poradatele:011",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod stránky · popisy obrázků a tlačítek pro čtečky",
+  "text": "Obsah stránky",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Obsah stránky"
+ },
+ {
+  "id": "pro-poradatele:012",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Bio",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Bio"
+ },
+ {
+  "id": "pro-poradatele:013",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Česky i anglicky, stačí zkopírovat",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Česky i&nbsp;anglicky, <em>stačí zkopírovat</em>"
+ },
+ {
+  "id": "pro-poradatele:014",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Krátké",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Krátké"
+ },
+ {
+  "id": "pro-poradatele:015",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "do programu, na pozvánku · 41 slov",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "do programu, na pozvánku · 41 slov"
+ },
+ {
+  "id": "pro-poradatele:016",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "David Navrátil je hlavní ekonom České spořitelny a spoluautor Indexu prosperity a finančního zdraví i projektu Silnější regiony. K prognózám přidává scénáře: ukazuje několik možných budoucností, podle jakých čísel poznáme, která se blíží, a jak se připravit na kteroukoli z nich.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil je hlavní ekonom České spořitelny a spoluautor Indexu prosperity a finančního zdraví i projektu Silnější regiony. K prognózám přidává scénáře: ukazuje několik možných budoucností, podle jakých čísel poznáme, která se blíží, a jak se připravit na kteroukoli z nich."
+ },
+ {
+  "id": "pro-poradatele:017",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Zkopírovat",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zkopírovat"
+ },
+ {
+  "id": "pro-poradatele:018",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Střední",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Střední"
+ },
+ {
+  "id": "pro-poradatele:019",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "na web akce, do tiskové zprávy · 127 slov",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "na web akce, do tiskové zprávy · 127 slov"
+ },
+ {
+  "id": "pro-poradatele:020",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "David Navrátil je hlavní ekonom České spořitelny, kde od roku 2008 vede tým ekonomických a strategických analýz. Rodák z Ostravska začínal v České národní bance. Složitá témata vysvětluje ostravskou kadencí, napřímo a bez mlhy. Je spoluautorem Indexu prosperity a finančního zdraví a projektu Silnější regiony, které ukazují, v čem Česko a jeho regiony zaostávají a kde mají náskok. Zajímá ho, jak udržet prosperitu v době polykrize, kdy se stárnutí, umělá inteligence, drahá energie a válka potkávají najednou. K prognóze přidává scénáře různých budoucností a cestu přes odolnost a schopnost reinvence: umět včas změnit to, co přestalo fungovat. Mluví lidsky, s čísly, která si lidé pamatují ještě cestou domů, a s humorem, který neubírá na přesnosti. CzechCrunch ho označil za jednoho ze dvou mediálně nejvýraznějších makroekonomů v Česku.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil je hlavní ekonom České spořitelny, kde od roku 2008 vede tým ekonomických a strategických analýz. Rodák z Ostravska začínal v České národní bance. Složitá témata vysvětluje ostravskou kadencí, napřímo a bez mlhy. Je spoluautorem Indexu prosperity a finančního zdraví a projektu Silnější regiony, které ukazují, v čem Česko a jeho regiony zaostávají a kde mají náskok. Zajímá ho, jak udržet prosperitu v době polykrize, kdy se stárnutí, umělá inteligence, drahá energie a válka potkávají najednou. K prognóze přidává scénáře různých budoucností a cestu přes odolnost a schopnost reinvence: umět včas změnit to, co přestalo fungovat. Mluví lidsky, s čísly, která si lidé pamatují ještě cestou domů, a s humorem, který neubírá na přesnosti. CzechCrunch ho označil za jednoho ze dvou mediálně nejvýraznějších makroekonomů v Česku."
+ },
+ {
+  "id": "pro-poradatele:021",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Zkopírovat",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zkopírovat"
+ },
+ {
+  "id": "pro-poradatele:022",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Dlouhé",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Dlouhé"
+ },
+ {
+  "id": "pro-poradatele:023",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "do sborníku, pro moderátora · 172 slov",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "do sborníku, pro moderátora · 172 slov"
+ },
+ {
+  "id": "pro-poradatele:024",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "David Navrátil je hlavní ekonom České spořitelny. Rodák z Ostravska vystudoval VŠB-TU Ostrava, začínal jako analytik v České národní bance, do České spořitelny přešel v roce 2004 a od roku 2008 je jejím hlavním ekonomem a vede tým ekonomických a strategických analýz. Z Ostravy si přivezl kadenci a zvyk říkat věci napřímo, a tak i složitá témata vysvětluje bez mlhy a bez strašení. Je spoluautorem Indexu prosperity a finančního zdraví, který porovnává Česko s Evropou, a projektu Silnější regiony, který hledá, proč se některým regionům daří lépe, než by napovídala jejich výchozí pozice. Zajímá ho, jak podpořit prosperitu v době polykrize. Sestavuje proto katalog Megatrendy a nejistoty a u každé nejistoty předem určuje, podle čeho se pozná, kam se věci hýbou. Na konferencích a ve strategických debatách s vedením firem ukazuje scénáře různých budoucností a cestu přes odolnost a schopnost reinvence. Ročně má přes 50 přednášek a přes 15 let komentuje ekonomiku v médiích; CzechCrunch ho označil za jednoho ze dvou mediálně nejvýraznějších makroekonomů v Česku. Píše newsletter Peníze, procenta a prosperita.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil je hlavní ekonom České spořitelny. Rodák z Ostravska vystudoval VŠB-TU Ostrava, začínal jako analytik v České národní bance, do České spořitelny přešel v roce 2004 a od roku 2008 je jejím hlavním ekonomem a vede tým ekonomických a strategických analýz. Z Ostravy si přivezl kadenci a zvyk říkat věci napřímo, a tak i složitá témata vysvětluje bez mlhy a bez strašení. Je spoluautorem Indexu prosperity a finančního zdraví, který porovnává Česko s Evropou, a projektu Silnější regiony, který hledá, proč se některým regionům daří lépe, než by napovídala jejich výchozí pozice. Zajímá ho, jak podpořit prosperitu v době polykrize. Sestavuje proto katalog Megatrendy a nejistoty a u každé nejistoty předem určuje, podle čeho se pozná, kam se věci hýbou. Na konferencích a ve strategických debatách s vedením firem ukazuje scénáře různých budoucností a cestu přes odolnost a schopnost reinvence. Ročně má přes 50 přednášek a přes 15 let komentuje ekonomiku v médiích; CzechCrunch ho označil za jednoho ze dvou mediálně nejvýraznějších makroekonomů v Česku. Píše newsletter Peníze, procenta a prosperita."
+ },
+ {
+  "id": "pro-poradatele:025",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Zkopírovat",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zkopírovat"
+ },
+ {
+  "id": "pro-poradatele:026",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "English, short",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "English, short"
+ },
+ {
+  "id": "pro-poradatele:027",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "for programmes and invitations · 54 words",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "for programmes and invitations · 54 words"
+ },
+ {
+  "id": "pro-poradatele:028",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "David Navrátil is Chief Economist of Česká spořitelna (Erste Group) and co-author of the Prosperity and Financial Health Index and the Stronger Regions project. Alongside his forecasts he works with scenarios: he shows several possible futures, the numbers that tell us which one is coming, and how to be ready for any of them.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil is Chief Economist of Česká spořitelna (Erste Group) and co-author of the Prosperity and Financial Health Index and the Stronger Regions project. Alongside his forecasts he works with scenarios: he shows several possible futures, the numbers that tell us which one is coming, and how to be ready for any of them."
+ },
+ {
+  "id": "pro-poradatele:029",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Zkopírovat",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zkopírovat"
+ },
+ {
+  "id": "pro-poradatele:030",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "English, medium",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "English, medium"
+ },
+ {
+  "id": "pro-poradatele:031",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "for event websites and press releases · 165 words",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "for event websites and press releases · 165 words"
+ },
+ {
+  "id": "pro-poradatele:032",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "David Navrátil is Chief Economist of Česká spořitelna (Erste Group), where he has led the Economic and Strategic Research team since 2008. Born in the Ostrava region, he started his career at the Czech National Bank. He explains complicated topics the Ostrava way: straight to the point and without fog. He co-authors the Prosperity and Financial Health Index and the Stronger Regions project, which show where Czechia and its regions lag behind and where they lead. His focus is prosperity in an age of polycrisis, when ageing, artificial intelligence, expensive energy and war hit at once. To the forecast he adds scenarios of different futures and a way through them: resilience and the ability to reinvent, that is, to change in time what has stopped working. He speaks plainly, with numbers people still remember on their way home, and with humour that never costs precision. The Czech tech and business outlet CzechCrunch named him one of the two most visible macroeconomists in the Czech media.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil is Chief Economist of Česká spořitelna (Erste Group), where he has led the Economic and Strategic Research team since 2008. Born in the Ostrava region, he started his career at the Czech National Bank. He explains complicated topics the Ostrava way: straight to the point and without fog. He co-authors the Prosperity and Financial Health Index and the Stronger Regions project, which show where Czechia and its regions lag behind and where they lead. His focus is prosperity in an age of polycrisis, when ageing, artificial intelligence, expensive energy and war hit at once. To the forecast he adds scenarios of different futures and a way through them: resilience and the ability to reinvent, that is, to change in time what has stopped working. He speaks plainly, with numbers people still remember on their way home, and with humour that never costs precision. The Czech tech and business outlet CzechCrunch named him one of the two most visible macroeconomists in the Czech media."
+ },
+ {
+  "id": "pro-poradatele:033",
+  "stranka": "Pro pořadatele",
+  "misto": "Bio",
+  "text": "Zkopírovat",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zkopírovat"
+ },
+ {
+  "id": "pro-poradatele:034",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod pro moderátora",
+  "text": "Úvod pro moderátora",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Úvod pro moderátora"
+ },
+ {
+  "id": "pro-poradatele:035",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod pro moderátora",
+  "text": "Půl minuty před prvním slovem",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Půl minuty <em>před prvním slovem</em>"
+ },
+ {
+  "id": "pro-poradatele:036",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod pro moderátora",
+  "text": "Ekonom je člověk, který vám dnes sofistikovaně vysvětlí, jak bude za rok vypadat svět, ekonomika i úrokové sazby. A za rok vám ještě sofistikovaněji a naprosto přesně vysvětlí, v čem se mýlil a proč. Náš další host prognózy dělá taky. Jen k nim přidává pojistku: několik scénářů, čísla, podle kterých poznáme, kam se to láme, a odolnost pro kterýkoli z nich. Hlavní ekonom České spořitelny a spoluautor Indexu prosperity. Přivítejte Davida Navrátila.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Ekonom je člověk, který vám dnes sofistikovaně vysvětlí, jak bude za rok vypadat svět, ekonomika i úrokové sazby. A za rok vám ještě sofistikovaněji a naprosto přesně vysvětlí, v čem se mýlil a proč. Náš další host prognózy dělá taky. Jen k nim přidává pojistku: několik scénářů, čísla, podle kterých poznáme, kam se to láme, a odolnost pro kterýkoli z nich. Hlavní ekonom České spořitelny a spoluautor Indexu prosperity. Přivítejte Davida Navrátila."
+ },
+ {
+  "id": "pro-poradatele:037",
+  "stranka": "Pro pořadatele",
+  "misto": "Úvod pro moderátora",
+  "text": "Zkopírovat",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zkopírovat"
+ },
+ {
+  "id": "pro-poradatele:038",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky",
+  "text": "Fotky",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Fotky"
+ },
+ {
+  "id": "pro-poradatele:039",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky",
+  "text": "Ke stažení k akci i k článku",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Ke stažení <em>k akci i k článku</em>"
+ },
+ {
+  "id": "pro-poradatele:040",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky",
+  "text": "Fotky můžete použít k propagaci akce, na které David vystoupí, a k článku, ve kterém je citován. Pro tisk ve větším formátu napište o originál.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Fotky můžete použít k&nbsp;propagaci akce, na které David vystoupí, a&nbsp;k&nbsp;článku, ve kterém je citován. Pro tisk ve větším formátu napište o&nbsp;originál."
+ },
+ {
+  "id": "pro-poradatele:041",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky",
+  "text": "Portrét · 960×540 pxStáhnout",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span>Portrét · 960×540&nbsp;px</span><a href=\"/images/pro-poradatele/david-navratil-portret.jpg\" download>Stáhnout</a>"
+ },
+ {
+  "id": "pro-poradatele:042",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky",
+  "text": "Portrét s Prahou · 1600×1120 pxStáhnout",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span>Portrét s Prahou · 1600×1120&nbsp;px</span><a href=\"/images/pro-poradatele/david-navratil-praha.jpg\" download>Stáhnout</a>"
+ },
+ {
+  "id": "pro-poradatele:043",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky",
+  "text": "Na pódiu: regiony · 1086×724 pxStáhnout",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span>Na pódiu: regiony · 1086×724&nbsp;px</span><a href=\"/images/pro-poradatele/david-navratil-podium-regiony.jpg\" download>Stáhnout</a>"
+ },
+ {
+  "id": "pro-poradatele:044",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky",
+  "text": "Na pódiu: výklad · 1086×724 pxStáhnout",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span>Na pódiu: výklad · 1086×724&nbsp;px</span><a href=\"/images/pro-poradatele/david-navratil-podium-gesto.jpg\" download>Stáhnout</a>"
+ },
+ {
+  "id": "pro-poradatele:045",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky",
+  "text": "Zaplněný sál · 1086×724 pxStáhnout",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span>Zaplněný sál · 1086×724&nbsp;px</span><a href=\"/images/pro-poradatele/david-navratil-podium-sal.jpg\" download>Stáhnout</a>"
+ },
+ {
+  "id": "pro-poradatele:046",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky",
+  "text": "Velká scéna · 1000×667 pxStáhnout",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<span>Velká scéna · 1000×667&nbsp;px</span><a href=\"/images/pro-poradatele/david-navratil-podium-scena.jpg\" download>Stáhnout</a>"
+ },
+ {
+  "id": "pro-poradatele:047",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil: portrét",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil: portrét"
+ },
+ {
+  "id": "pro-poradatele:048",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil: portrét s prahou",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil: portrét s prahou"
+ },
+ {
+  "id": "pro-poradatele:049",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil: na pódiu: regiony",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil: na pódiu: regiony"
+ },
+ {
+  "id": "pro-poradatele:050",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil: na pódiu: výklad",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil: na pódiu: výklad"
+ },
+ {
+  "id": "pro-poradatele:051",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil: zaplněný sál",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil: zaplněný sál"
+ },
+ {
+  "id": "pro-poradatele:052",
+  "stranka": "Pro pořadatele",
+  "misto": "Fotky · popisy obrázků a tlačítek pro čtečky",
+  "text": "David Navrátil: velká scéna",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "David Navrátil: velká scéna"
+ },
+ {
+  "id": "pro-poradatele:053",
+  "stranka": "Pro pořadatele",
+  "misto": "Video",
+  "text": "Video",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Video"
+ },
+ {
+  "id": "pro-poradatele:054",
+  "stranka": "Pro pořadatele",
+  "misto": "Video",
+  "text": "Jak to vypadá naživo",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jak to vypadá <em>naživo</em>"
+ },
+ {
+  "id": "pro-poradatele:055",
+  "stranka": "Pro pořadatele",
+  "misto": "Video",
+  "text": "Czech Retail Days 2025 · záznam na YouTube",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Czech Retail Days 2025 · záznam na YouTube"
+ },
+ {
+  "id": "pro-poradatele:056",
+  "stranka": "Pro pořadatele",
+  "misto": "Video",
+  "text": "Rizika i příležitosti: ekonomický výhled pro retail 2026+",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Rizika i&nbsp;příležitosti: ekonomický výhled pro retail 2026+"
+ },
+ {
+  "id": "pro-poradatele:057",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Témata a formáty",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Témata a&nbsp;formáty"
+ },
+ {
+  "id": "pro-poradatele:058",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "O čem a jak dlouho",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "O&nbsp;čem a&nbsp;<em>jak dlouho</em>"
+ },
+ {
+  "id": "pro-poradatele:059",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Prognóza nestačí: jak být připraven na víc než jednu budoucnost",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Prognóza nestačí: jak být připraven na víc než jednu budoucnost"
+ },
+ {
+  "id": "pro-poradatele:060",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Krize, které se potkávají",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Krize, které se potkávají"
+ },
+ {
+  "id": "pro-poradatele:061",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "AI: zisk pro všechny, nebo pro hrstku?",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "AI: zisk pro všechny, nebo pro hrstku?"
+ },
+ {
+  "id": "pro-poradatele:062",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Stárnutí: zákazníci, práce, úspory",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Stárnutí: zákazníci, práce, úspory"
+ },
+ {
+  "id": "pro-poradatele:063",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Důvěra: co drží společnost pohromadě",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Důvěra: co drží společnost pohromadě"
+ },
+ {
+  "id": "pro-poradatele:064",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Peníze domácností: kam se stěhují úspory",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Peníze domácností: kam se stěhují úspory"
+ },
+ {
+  "id": "pro-poradatele:065",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Regiony: kdo dohání a kdo přešlapuje",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Regiony: kdo dohání a&nbsp;kdo přešlapuje"
+ },
+ {
+  "id": "pro-poradatele:066",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Přednáška",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Přednáška"
+ },
+ {
+  "id": "pro-poradatele:067",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Konference a firemní akce, 40 až 60 minut včetně prostoru pro otázky.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Konference a&nbsp;firemní akce, 40&nbsp;až 60&nbsp;minut včetně prostoru pro otázky."
+ },
+ {
+  "id": "pro-poradatele:068",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Strategická debata",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Strategická debata"
+ },
+ {
+  "id": "pro-poradatele:069",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "S vedením firmy u jednoho stolu, 2 až 3 hodiny.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "S&nbsp;vedením firmy u&nbsp;jednoho stolu, 2&nbsp;až 3&nbsp;hodiny."
+ },
+ {
+  "id": "pro-poradatele:070",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Publikum",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Publikum"
+ },
+ {
+  "id": "pro-poradatele:071",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Od jednoho stolu v zasedačce po zaplněný sál; formát se přizpůsobí počtu židlí.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Od jednoho stolu v&nbsp;zasedačce po zaplněný sál; formát se přizpůsobí počtu židlí."
+ },
+ {
+  "id": "pro-poradatele:072",
+  "stranka": "Pro pořadatele",
+  "misto": "Témata",
+  "text": "Témata podrobně",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "<a class=\"text-link\" href=\"/prednasky/#temata\">Témata podrobně <span aria-hidden=\"true\">→</span></a>"
+ },
+ {
+  "id": "pro-poradatele:073",
+  "stranka": "Pro pořadatele",
+  "misto": "Technika",
+  "text": "Technika",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Technika"
+ },
+ {
+  "id": "pro-poradatele:074",
+  "stranka": "Pro pořadatele",
+  "misto": "Technika",
+  "text": "Co je potřeba na místě",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Co je potřeba <em>na místě</em>"
+ },
+ {
+  "id": "pro-poradatele:075",
+  "stranka": "Pro pořadatele",
+  "misto": "Technika",
+  "text": "Obraz",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Obraz"
+ },
+ {
+  "id": "pro-poradatele:076",
+  "stranka": "Pro pořadatele",
+  "misto": "Technika",
+  "text": "Plátno nebo obrazovka ve formátu 16:9. Snímky stojí na velkých grafech a číslech, aby byly čitelné i ze zadních řad.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Plátno nebo obrazovka ve formátu 16:9. Snímky stojí na velkých grafech a&nbsp;číslech, aby byly čitelné i&nbsp;ze zadních řad."
+ },
+ {
+  "id": "pro-poradatele:077",
+  "stranka": "Pro pořadatele",
+  "misto": "Technika",
+  "text": "Jazyk",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Jazyk"
+ },
+ {
+  "id": "pro-poradatele:078",
+  "stranka": "Pro pořadatele",
+  "misto": "Technika",
+  "text": "Česky nebo anglicky, přednáška i debata s vedením.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Česky nebo anglicky, přednáška i&nbsp;debata s&nbsp;vedením."
+ },
+ {
+  "id": "pro-poradatele:079",
+  "stranka": "Pro pořadatele",
+  "misto": "Technika",
+  "text": "Zvuk a ovládání",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Zvuk a&nbsp;ovládání"
+ },
+ {
+  "id": "pro-poradatele:080",
+  "stranka": "Pro pořadatele",
+  "misto": "Technika",
+  "text": "Mikrofon, ovladač a připojení domluvíme s vaším technikem pár dní předem.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Mikrofon, ovladač a&nbsp;připojení domluvíme s&nbsp;vaším technikem pár dní předem."
+ },
+ {
+  "id": "pro-poradatele:081",
+  "stranka": "Pro pořadatele",
+  "misto": "Pro novináře",
+  "text": "Pro novináře",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Pro novináře"
+ },
+ {
+  "id": "pro-poradatele:082",
+  "stranka": "Pro pořadatele",
+  "misto": "Pro novináře",
+  "text": "Dotaz z redakce? Napište téma a uzávěrku",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Dotaz z&nbsp;redakce? <em>Napište téma a&nbsp;uzávěrku</em>"
+ },
+ {
+  "id": "pro-poradatele:083",
+  "stranka": "Pro pořadatele",
+  "misto": "Pro novináře",
+  "text": "K tématům katalogu Megatrendy a nejistoty a k analýzám na tomto webu pište přímo na davidxnavratil@gmail.com. David komentuje českou a evropskou ekonomiku, stárnutí, regiony, dopady AI na práci a firmy a úzká hrdla světového obchodu.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "K&nbsp;tématům katalogu Megatrendy a&nbsp;nejistoty a&nbsp;k&nbsp;analýzám na tomto webu pište přímo na <a href=\"mailto:davidxnavratil@gmail.com\">davidxnavratil@gmail.com</a>. David komentuje českou a&nbsp;evropskou ekonomiku, stárnutí, regiony, dopady AI na práci a&nbsp;firmy a&nbsp;úzká hrdla světového obchodu."
+ },
+ {
+  "id": "pro-poradatele:084",
+  "stranka": "Pro pořadatele",
+  "misto": "Kontakt",
+  "text": "Kontakt",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Kontakt"
+ },
+ {
+  "id": "pro-poradatele:085",
+  "stranka": "Pro pořadatele",
+  "misto": "Kontakt",
+  "text": "Termín, téma, podrobnosti",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Termín, téma, <em>podrobnosti</em>"
+ },
+ {
+  "id": "pro-poradatele:086",
+  "stranka": "Pro pořadatele",
+  "misto": "Kontakt",
+  "text": "Nejrychlejší je krátká poptávka: pro koho akce bude a s čím mají lidé odejít. Odpověď přijde e-mailem.",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Nejrychlejší je krátká poptávka: pro koho akce bude a&nbsp;s&nbsp;čím mají lidé odejít. Odpověď přijde e-mailem."
+ },
+ {
+  "id": "pro-poradatele:087",
+  "stranka": "Pro pořadatele",
+  "misto": "Kontakt",
+  "text": "Poslat poptávku",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "Poslat poptávku <span aria-hidden=\"true\">→</span>"
+ },
+ {
+  "id": "pro-poradatele:088",
+  "stranka": "Pro pořadatele",
+  "misto": "Kontakt",
+  "text": "nebo e-mail davidxnavratil@gmail.com",
+  "zdroj": "src/data/pro-poradatele.html (vyrábí obsah/vyrob.sh)",
+  "surovy": "nebo e-mail <a href=\"mailto:davidxnavratil@gmail.com\">davidxnavratil@gmail.com</a>"
+ },
+ {
+  "id": "404:0",
+  "stranka": "Stránka 404",
+  "misto": "Stránka nenalezena",
+  "text": "Stránka nenalezena",
+  "zdroj": "src/pages/404.astro",
+  "surovy": "Stránka nenalezena"
+ },
+ {
+  "id": "404:1",
+  "stranka": "Stránka 404",
+  "misto": "Stránka nenalezena",
+  "text": "Tato stránka neexistuje nebo byla přesunuta.",
+  "zdroj": "src/pages/404.astro",
+  "surovy": "Tato stránka neexistuje nebo byla přesunuta."
+ },
+ {
+  "id": "404:2",
+  "stranka": "Stránka 404",
+  "misto": "Stránka nenalezena",
+  "text": "Zpět na úvod",
+  "zdroj": "src/pages/404.astro",
+  "surovy": "Zpět na úvod"
+ },
+ {
+  "id": "404:3",
+  "stranka": "Stránka 404",
+  "misto": "Stránka nenalezena",
+  "text": "Megatrendy",
+  "zdroj": "src/pages/404.astro",
+  "surovy": "Megatrendy"
+ },
+ {
+  "id": "404:4",
+  "stranka": "Stránka 404",
+  "misto": "Stránka nenalezena",
+  "text": "Analýzy",
+  "zdroj": "src/pages/404.astro",
+  "surovy": "Analýzy"
+ }
+]
