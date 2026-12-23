@@ -34,6 +34,15 @@ export interface Analysis {
 
 export const analyses: Analysis[] = [
   {
+    key: 'atlas-2026',
+    href: '/atlas-2026/',
+    image: '/images/og/uvod.jpg',
+    tags: ['tag.maps','tag.czech','tag.psychology'],
+    live: true,
+    status: 'published',
+    date: '2026-12',
+  },
+  {
     key: 'potravinovy-sok',
     // Jazykový přepínač je uvnitř aplikace (localStorage), URL parametr nečte,
     // proto jeden href pro oba jazyky.

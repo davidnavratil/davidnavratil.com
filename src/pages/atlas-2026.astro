@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import obsah from '../data/atlas-2026.html?raw';
+---
+<Base title="Atlas myšlenek 2026 | David Navrátil" description="Interaktivní mapa 146 českých esejů. Dvanáct témat, pět výběrů s doporučeným pořadím četby a deset myšlenek roku.">
+  <Fragment set:html={obsah} />
+</Base>
