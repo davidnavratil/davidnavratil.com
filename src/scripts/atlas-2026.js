@@ -1,10 +1,10 @@
 
 import {createAtlasSearch} from './atlas-search.js';
+import {vytvorMapu} from './atlas-mapa.js';
 import connections from '../data/atlas-2026-pairs.json';
 const app=document.getElementById('atlas'), $=id=>app.querySelector('#'+id);
 const articles=JSON.parse($('data-atlas').textContent);
 const names={"Rozhodování": "Myšlení a rozhodování", "Společnost": "Společnost", "Ekonomika": "Ekonomika", "Firmy": "Firmy a práce", "AI": "AI", "Obchod": "Světový obchod", "Škola": "Vzdělávání", "Energie": "Energie a suroviny", "Konflikty": "Geopolitika a konflikty", "Zdraví": "Zdraví", "Rodina": "Rodina a demografie", "Bydlení": "Bydlení"};
-const topics=[...new Set(articles.flatMap(a=>a.t))];
 const byId=new Map(articles.map(a=>[a.n,a]));
 const f=['query','first','second','month','access','sort'];
 const ids=f.map($);
@@ -54,10 +54,7 @@ function render(){
  const first=$('first').value,second=$('second').value, row=getRows(), n=row.length;
  const pick=[first,second].filter(Boolean);
  toggleFilters($('filters').classList.contains('expanded'));
- $('find-top').value=$('query').value;
- $('find-count').textContent='';
  $('share-list').disabled=view==='saved'&&!selected.length;
- if(first && $('mobile-topic').value!==first) mobileConnections(first);
  $('at-title').textContent=course(view)?course(view).label:view==='ideas'?'Původní desítka':view==='saved'?'Uložené články':view==='shared'?'Sdílený výběr':pick.length?pick.map(t=>names[t]).join(' × '):$('query').value?'Výsledky hledání':'Všechny eseje';
  const broad=view==='all' && first==='Rozhodování' && !second;
  const key=view==='all'&&first&&!second?linked[first]:null, route=course(view);
@@ -75,8 +72,6 @@ function render(){
  $('sort').options[0].textContent=course(view)?'Doporučené pořadí':view==='ideas'?'Pořadí výběru':'Výchozí';
  $('primary').disabled=!first;if(!first)$('primary').checked=false;
  app.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.mode===view)));
- app.querySelectorAll('.at-net button').forEach(x=>{let v=x.dataset.pair;x.setAttribute('aria-pressed',String(pick.includes(v)));x.classList.toggle('at-off',!!pick.length&&!pick.includes(v)&&!articles.some(r=>r.t.includes(v)&&r.t.includes(pick[0])))});
- app.querySelectorAll('.at-edge').forEach(l=>{let pair=l.dataset.link.split('|');l.classList.toggle('hot',pick.length?pick.every(a=>pair.includes(a)):l.dataset.main==='1')});
  $('count').textContent='Nalezeno '+n+' z '+(route?route.steps.length:view==='ideas'?10:view==='saved'?selected.length:view==='shared'?shared.length:articles.length);
  $('hint').textContent=route?'Čísla u článků označují doporučené pořadí četby.':view==='saved'?(canStore?'Výběr se ukládá jen v tomto prohlížeči.':'Výběr zůstane jen do zavření stránky. Stáhněte si ho jako soubor.'):view==='ideas'?'Z těchto deseti myšlenek vznikla kratší bilance roku. Titulek otevře původní esej.':broad?'Jak hodnotíme důkazy, co nám připadá fér a čemu věnujeme pozornost.':'Přístup v archivu k 22. prosinci. Celé texty se otevírají na Substacku.';
  $('items').innerHTML=row.slice(0,limit).map(item).join('');
@@ -175,19 +170,6 @@ app.querySelectorAll('.at-courses details').forEach(box=>{
   button.addEventListener('click',()=>copyLink('#'+box.id));
   box.querySelector('.at-actions').append(button);
 });
-$('find-top').addEventListener('input',()=>{
-  const text=$('find-top').value.trim();
-  const count=articles.filter(searchAtlas(text)).length;
-  $('find-count').textContent=!text?'':count?'Nalezeno '+count+' ze 146':'Zkuste jiný výraz nebo vyberte téma na mapě.';
-});
-$('find-form').addEventListener('submit',e=>{
-  e.preventDefault();
-  clear();
-  view='all';
-  $('query').value=$('find-top').value.trim();
-  displayList();
-  show();
-});
 function onFilters(){
   sanitizeTopics();
   limit=12;
@@ -196,87 +178,23 @@ function onFilters(){
 $('primary').addEventListener('change',onFilters);
 ids.forEach(el=>el.addEventListener(el.id==='query'?'input':'change',onFilters));
 
-// Přepínání mezi sítí témat a sousedy jednoho zvoleného tématu na telefonu.
-const figure=app.querySelector('.at-fig');
-function mobileMode(links){
-  figure.toggleAttribute('data-show-links',links);
-  $('mobile-edges').hidden=!links;
-  $('mobile-legend').textContent=links?'Číslo u spojnice udává počet společných esejů. Klepnutím na řádek si je otevřete. ':'Každý článek má dvě témata. Čísla udávají počet esejů k tématu. ';
-  $('tab-links').setAttribute('aria-pressed',String(links));
-  $('tab-topics').setAttribute('aria-pressed',String(!links));
-}
-function mobileConnections(first){
-  const list=articles.filter(a=>a.t.includes(first));
-  const neighbors=topics.filter(t=>t!==first).map(t=>[t,list.filter(a=>a.t.includes(t)).length])
-    .filter(([,n])=>n).sort((a,b)=>b[1]-a[1]||names[a[0]].localeCompare(names[b[0]],'cs'));
-  $('mobile-topic').value=first;
-  $('branches').replaceChildren(...neighbors.map(([t,n])=>{
-    const button=document.createElement('button');
-    button.type='button';
-    button.dataset.pair=first;
-    button.dataset.other=t;
-    button.setAttribute('aria-label',names[first]+' a '+names[t]+', společných článků '+n);
-    button.style.setProperty('--bar',100*n/neighbors[0][1]+'%');
-    button.style.setProperty('--line',Math.min(7,1+n*.5)+'px');
-    button.innerHTML='<span>'+esc(names[t])+'</span><b>'+n+'</b>';
-    return button;
-  }));
-  $('all-related').dataset.pair=first;
-  $('all-related').textContent='Všechny články k tématu ('+list.length+') →';
-}
-for(const [id,title] of Object.entries(names)) $('mobile-topic').add(new Option(title,id));
-$('mobile-topic').addEventListener('change',e=>mobileConnections(e.target.value));
-$('tab-links').addEventListener('click',()=>mobileMode(true));
-$('tab-topics').addEventListener('click',()=>mobileMode(false));
-mobileMode(true);
-mobileConnections('Rozhodování');
-
-// Dvojice jsou redakční výběr. Losování projde všech dvanáct bez opakování.
-let currentPair, returnTo, available=connections.slice();
-function showPair(entry,replace=false) {
-  currentPair=entry;
-  available=available.filter(x=>x!==entry);
-  $('pair-title').textContent=entry.title;
-  $('pair-why').textContent=entry.text;
-  $('pair-number').textContent=String(connections.indexOf(entry)+1).padStart(2,'0')+' / '+connections.length;
-  $('two-essays').innerHTML=entry.pair.map((id,i)=>{
-    const a=byId.get(id);
-    return '<li><b>0'+(i+1)+'</b><a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">'+esc(a.title)+' ↗</a><small>'+Number(a.date.slice(-2))+'. '+dv[a.m-1]+' · '+(a.free?'Volně':'Předplatné')+'</small></li>';
-  }).join('');
-  $('objev').hidden=false;
-  setHash('#dvojice-'+entry.id,replace);
-  $('pair-title').focus({preventScroll:true});
-  $('objev').scrollIntoView({block:'start'});
-}
-function newPair(replace=false){
-  if(!available.length){
-    available=connections.slice();
-    const others=available.filter(x=>x!==currentPair);
-    return showPair(others[Math.floor(Math.random()*others.length)],replace);
-  }
-  showPair(available[Math.floor(Math.random()*available.length)],replace);
-}
-$('surprise').addEventListener('click',()=>{returnTo=$('surprise');newPair()});
-app.querySelectorAll('[data-example]').forEach(button=>button.addEventListener('click',()=>{
-  returnTo=button;
-  showPair(connections.find(entry=>entry.id===button.dataset.example));
-}));
-$('next-pair').addEventListener('click',()=>newPair());
-$('share-pair').addEventListener('click',()=>copyLink('#dvojice-'+currentPair.id));
-$('close-pair').addEventListener('click',()=>{
-  $('objev').hidden=true;
-  history.replaceState(null,'',location.pathname+location.search);
-  (returnTo||$('surprise')).focus({preventScroll:true});
-  app.querySelector('.at-top').scrollIntoView({block:'start'});
+// Úvodní mapa. Dvojice esejů jsou redakční výběr, losování projde všech dvanáct bez opakování.
+const mapa=vytvorMapu({
+  koren:$('mapa-niti'),eseje:articles,nazvy:names,dvojice:connections,
+  priZmene:()=>{if(location.hash.startsWith('#dvojice-'))history.replaceState(null,'',location.pathname+location.search)},
+  kopirujDvojici:d=>copyLink('#dvojice-'+d.id),
 });
+$('surprise').addEventListener('click',()=>setHash('#dvojice-'+mapa.dalsi().id,location.hash.startsWith('#dvojice-')));
+$('k-hledani').addEventListener('click',()=>{go('all');$('query').focus({preventScroll:true})});
 function restore(){
   const hash=location.hash;
-  if(hash==='#prekvapte-me')return newPair(true);
+  if(hash==='#prekvapte-me')return setHash('#dvojice-'+mapa.dalsi().id,true);
   const entry=connections.find(x=>'#dvojice-'+x.id===hash);
-  if(entry)return showPair(entry,true);
-  $('objev').hidden=true;
+  if(entry){mapa.dvojice(entry);$('mapa-niti').scrollIntoView({block:'start'});return}
+  if(!hash||!mapa.ukazuje())mapa.dvojice(connections[0],false);
   if(['#desitka','#ulozene','#prehled'].includes(hash)||hash.startsWith('#vyber?')) return readList(hash);
   if(course(hash.slice(1)))return openCourse(hash.slice(1));
+  if(hash==='#vybery')return $('vybery').scrollIntoView({block:'start'});  // panel u mapy se právě naplnil a posunul stránku
   if(!hash){clear();view='all';render()}
 }
 window.addEventListener('hashchange',restore);
@@ -291,4 +209,4 @@ if(initialHash){
   const align=()=>{if(location.hash===initialHash)restore()};
   if(document.fonts) document.fonts.ready.then(align);
   else align();
-}
+} else mapa.prehraj(connections[0]);

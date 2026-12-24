@@ -4,6 +4,8 @@
 // Vzhled: směr 5, Modrý antracit. Písma bere z node_modules/@fontsource, mapu ze src/data/mapa-hero.svg,
 // nasprejovaná slova z public/images/sprej/, počty sil z src/data/katalog-pocty.json (ručně se nepíšou).
 // Texty obrázků jsou v poli OBRAZKY níže. Když se změní katalog nebo sprej, stačí skript pustit znovu.
+// Jen některé obrázky: node obsah/og/vyrob.mjs atlas-2026 (jména z pole OBRAZKY).
+// Mapu Atlasu myšlenek kreslí z dat stránky (src/data/atlas-2026.html), stejným výpočtem jako web.
 // Potřebuje: prohlížeč Chrome v počítači a balíčky playwright a sharp (npm install).
 import { chromium } from 'playwright';
 import sharp from 'sharp';
@@ -11,6 +13,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { PLATNA, nite, spojka, polomer } from '../../src/scripts/atlas-geometrie.js';
 
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const url = (p) => pathToFileURL(path.join(R, p)).href;
@@ -49,6 +52,16 @@ const sprej = (slovo, em) => { const r = sprejData[slovo]; return `<span class="
 const sMapou = (o) => `<div class="mapa">${mapa}</div><div class="text"><div class="eyebrow">${o.nad}</div><h1 style="font-size:${o.vel}px">${o.titulek}</h1><p style="margin-top:${o.mezera ?? 30}px">${o.veta}</p></div><div class="url">${o.adresa}</div>${o.titulek.includes('class="sprej"') ? '' : '<div class="pruh"></div>'}`;   // oranžový pruh jen tam, kde není sprej (oranžová je na obrázku jednou)
 const sFotkou = (o) => `<div class="vpravo"><div class="foto" style="background-image:url('${url(o.foto)}');background-position:${o.poloha}"></div><div class="prechod"></div><div class="text"><div class="eyebrow">${o.nad}</div><h1 style="font-size:${o.vel}px">${o.titulek}</h1><p>${o.veta}</p></div><div class="url">${o.adresa}</div><div class="pruh"></div></div>`;
 const N = '&nbsp;';
+// Atlas myšlenek: nitě esejů a oranžově první dvojice z atlas-2026-pairs.json, stejně jako na úvodu stránky.
+const mapaAtlasu = () => {
+  const eseje = JSON.parse(fs.readFileSync(path.join(R, 'src/data/atlas-2026.html'), 'utf8').match(/id="data-atlas">([\s\S]*?)<\/script>/)[1]);
+  const [prvni] = JSON.parse(fs.readFileSync(path.join(R, 'src/data/atlas-2026-pairs.json'), 'utf8'));
+  const P = PLATNA.siroke, linky = nite(eseje, P), [a, b] = prvni.pair.map((n) => linky.get(n));
+  const pointa = new Set(prvni.pair.flatMap((n) => eseje.find((e) => e.n === n).t));
+  const kruhy = Object.entries(P.mista).map(([t, [x, y]]) => { const n = eseje.filter((e) => e.t.includes(t)).length, o = pointa.has(t); return `<circle cx="${x}" cy="${y}" r="${polomer(P, n)}" fill="#0A1D2C" stroke="${o ? '#FF8A1F' : '#67E8F9'}" stroke-width="${o ? 5 : 2.5}"/><text x="${x}" y="${y + 10}" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="30" fill="#67E8F9">${n}</text>`; }).join('');
+  return { pocet: eseje.length, svg: `<svg viewBox="-10 0 900 640" style="position:absolute;right:26px;top:62px;width:690px;height:491px" fill="none">${[...linky.values()].map((l) => `<path d="${l.d}" stroke="#67E8F9" stroke-width="1.6" opacity=".42"/>`).join('')}<path d="${spojka(a, b, P)}" stroke="#FF8A1F" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>${[a, b].map((l) => `<path d="${l.d}" stroke="#FF8A1F" stroke-width="6"/>`).join('')}${kruhy}</svg>` };
+};
+const atlas = mapaAtlasu();
 
 const OBRAZKY = {
   'uvod': sMapou({ nad: 'Megatrendy · přednášky · analýzy', vel: 68, mezera: 58, titulek: `Mapa světa, který přestal být ${sprej('prehledny', 1.12)}`, veta: `<b>${pocty.sily}</b>${N}sil do roku ${pocty.vyhled}. U${N}každého čísla zdroj, u${N}každé nejistoty test, podle kterého poznám, že se mýlím.`, adresa: 'David Navrátil <span>· davidnavratil.com</span>' }),
@@ -56,6 +69,7 @@ const OBRAZKY = {
   'analyzy': sMapou({ nad: 'Interaktivní analýzy', vel: 80, titulek: 'Analýzy, ve kterých si čísla posunete sami', veta: `Každá začíná otázkou, kterou přineslo dění, a${N}končí tím, co sledovat dál.`, adresa: 'davidnavratil.com/analyses' }),
   'prednasky': sFotkou({ foto: 'public/images/pro-poradatele/david-navratil-podium-gesto.jpg', poloha: '38% 30%', nad: 'Přednášky a debaty s vedením firem', vel: 66, titulek: 'Nevíme, co přijde. <span class="pasek">Víme, podle čeho to poznáme.</span>', veta: `K${N}prognóze i${N}několik scénářů budoucnosti a${N}kroky, které se vyplatí skoro v${N}každém z${N}nich.`, adresa: 'davidnavratil.com/prednasky' }),
   'pro-poradatele': sFotkou({ foto: 'public/images/pro-poradatele/david-navratil-praha.jpg', poloha: '72% 30%', nad: 'Pro pořadatele a média', vel: 66, titulek: 'Co po řečníkovi obvykle sháníte <span style="white-space:nowrap">e-mailem</span>', veta: `Bio ve třech délkách, úvod pro moderátora, fotky a${N}technické nároky. Na jedné stránce.`, adresa: 'davidnavratil.com/pro-poradatele' }),
+  'atlas-2026': `${atlas.svg}<div class="text" style="top:92px;width:420px"><h1 style="font-size:98px">Atlas myšlenek <span style="font:400 88px/1 'Saira Stencil One'">2026</span></h1><p><b>${atlas.pocet}</b>${N}esejů. Jak se Hormuz dostal do české kuchyně?</p></div><div class="url">davidnavratil.com/atlas-2026</div>`,
   // Anglické verze (stránky /en/...)
   'en-uvod': sMapou({ nad: 'Megatrends · talks · analyses', vel: 70, mezera: 58, titulek: `A map for a world that stopped ${sprej('making-sense', 0.9)}`, veta: `<b>${pocty.sily}</b>${N}forces to ${pocty.vyhled}. A source for every number, and for every uncertainty a test that shows when I am wrong.`, adresa: 'David Navrátil <span>· davidnavratil.com/en</span>' }),
   'en-megatrendy': sMapou({ nad: 'Catalogue · outlook to 2031', vel: 88, mezera: 62, titulek: `Megatrends and ${sprej('uncertainties', 0.76)}`, veta: `<b>${pocty.trendy}</b>${N}trends and <b>${pocty.nejistoty}</b>${N}uncertainties on one map. Every number has a source.`, adresa: 'davidnavratil.com/en/megatrendy' }),
@@ -68,7 +82,8 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'og-'));
 const prohlizec = await chromium.launch({ channel: 'chrome' }).catch(() => chromium.launch());
 const list = await prohlizec.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 fs.mkdirSync(path.join(R, 'public/images/og'), { recursive: true });
-for (const [jmeno, telo] of Object.entries(OBRAZKY)) {
+const jen = process.argv.slice(2);
+for (const [jmeno, telo] of Object.entries(OBRAZKY).filter(([j]) => !jen.length || jen.includes(j))) {
   const f = path.join(tmp, jmeno + '.html');
   fs.writeFileSync(f, `<!doctype html><html lang="${jmeno.startsWith('en-') ? 'en' : 'cs'}"><head><meta charset="utf-8"><style>${CSS}</style></head><body>${telo}</body></html>`);
   await list.goto(pathToFileURL(f).href); await list.evaluate(() => document.fonts.ready); await list.waitForTimeout(300);

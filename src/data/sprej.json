@@ -30,5 +30,13 @@
     "sirka_em": 7.535,
     "vyska_em": 1.39,
     "pod_ucarim_em": 0.375
+  },
+  "nic": {
+    "text": "nic",
+    "sirka_px": 355,
+    "vyska_px": 241,
+    "sirka_em": 1.775,
+    "vyska_em": 1.205,
+    "pod_ucarim_em": 0.3
   }
 }
