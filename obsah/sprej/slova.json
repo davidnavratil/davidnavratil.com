@@ -3,5 +3,6 @@
   { "soubor": "nejistoty", "text": "nejistoty", "kde": "Megatrendy, česky" },
   { "soubor": "making-sense", "text": "making sense", "kde": "úvod, anglicky" },
   { "soubor": "uncertainties", "text": "uncertainties", "kde": "Megatrendy, anglicky" },
-  { "soubor": "nic", "text": "nic", "kde": "Atlas myšlenek 2026, bílá místa" }
+  { "soubor": "nic", "text": "nic", "kde": "Atlas myšlenek 2026, bílá místa" },
+  { "soubor": "myslenek", "text": "myšlenek", "kde": "Atlas myšlenek 2026, titulek" }
 ]

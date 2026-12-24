@@ -210,7 +210,7 @@
 #atlas .am-mapa{grid-area:mapa;margin-right:calc(-1*clamp(0px,(100vw - 1240px)/2,110px));min-width:0}
 #atlas .am-ovladani{grid-area:ovladani}
 #atlas .am-titul{font-size:clamp(56px,4.9vw,70px);line-height:.95;letter-spacing:-.015em}
-#atlas .am-titul span{display:block;font:400 .9em/1.02 var(--font-stencil);letter-spacing:-.02em;margin-top:4px}
+#atlas .am-titul .am-rok{display:block;font:400 .9em/1.02 var(--font-stencil);letter-spacing:-.02em;margin-top:16px}
 #atlas .am-perex{font-size:19px;line-height:1.42;color:var(--c-caption);margin:16px 0 18px;text-wrap:pretty}
 #atlas .am-perex strong{color:var(--c-text);font-weight:600}
 #atlas .am-volby{display:flex;gap:10px}
@@ -272,7 +272,7 @@
 @media(max-width:1000px){
  #atlas .am-uvodni{display:block}
  #atlas .am-mapa{margin-right:0}
- #atlas .am-titul span{display:inline}
+ #atlas .am-titul .am-rok{display:inline}
  #atlas .am-ovladani{margin-top:18px}
  #atlas #am-panel{min-height:300px}
 }
@@ -298,7 +298,7 @@
 <div role="status" id="share-status"></div>
 <section aria-labelledby="atlas-h" class="wrap am-uvodni" id="mapa-niti">
 <div class="am-text">
- <h1 class="am-titul" id="atlas-h">Atlas myšlenek <span>2026</span></h1>
+ <h1 class="am-titul" id="atlas-h">Atlas <span class="sprej" data-text="myšlenek" style="font-size:1em;--sirka:5.225em;--pod:0.45em;--pomer:1045 / 274"><span class="sr-only">myšlenek</span><img src="/images/sprej/myslenek.webp" alt="" aria-hidden="true" width="1045" height="274" decoding="async"></span> <span class="am-rok">2026</span></h1>
  <p class="am-perex"><strong>146 esejů, 12 témat.</strong> Každá nit je jedna esej a&nbsp;vede mezi dvěma tématy, která spojuje.</p>
 </div>
 <div class="am-mapa">

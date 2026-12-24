@@ -38,5 +38,13 @@
     "sirka_em": 1.775,
     "vyska_em": 1.205,
     "pod_ucarim_em": 0.3
+  },
+  "myslenek": {
+    "text": "myšlenek",
+    "sirka_px": 1045,
+    "vyska_px": 274,
+    "sirka_em": 5.225,
+    "vyska_em": 1.37,
+    "pod_ucarim_em": 0.45
   }
 }
