@@ -58,7 +58,7 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
     for (const b of mesice) b.setAttribute('aria-pressed', 'false');
     mista.setAttribute('aria-pressed', String(novy === 'mista'));
     panel.classList.toggle('am-panel-pointa', oranzovy);
-    if (novy !== 'dvojice') { aktualni = null; priZmene(); }
+    if (novy !== 'dvojice') { aktualni = null; priZmene(novy); }
   }
   const ukaz = (podminka) => { for (const [n, nit] of linky) nit.el.classList.toggle('am-videt', podminka(podle.get(n))); };
   const oznac = (temata) => temata.forEach((t) => tlacitka.get(t).classList.add('am-pointa'));
@@ -116,15 +116,40 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
     panel.innerHTML = `<h2>${MESICE[m - 1]}: ${pocetEseji(vydane.length)}</h2>${nej ? `<p>Nejvíc vyčnívá ${esc(nazvy[nej[0]])}: ${pocetEseji(nej[1])} v tomto měsíci, ${celkem(nej[0])} za celý rok.</p>` : ''}<button type="button" class="am-odkaz" data-pair="" data-month="${m}">Seznam esejů z tohoto měsíce ↓</button>`;
   }
 
+  const adresa = 'davidxnavratil@gmail.com';
+  let vybrana = 'AI|Energie';
+  const par = (m) => nazvy[m.a] + ' × ' + nazvy[m.b];
+  function vyberMisto(klic) {
+    const m = prazdna.get(klic);
+    if (!m) return;
+    vybrana = klic;
+    zrusNajeti();
+    vrstvaPointy.replaceChildren();
+    for (const b of tlacitka.values()) b.classList.remove('am-pointa');
+    oznac([m.a, m.b]);
+    svg('path', { class: 'am-prazdna am-prazdna-hlavni', d: m.d }, vrstvaPointy);
+    if (klic === 'AI|Energie') {
+      const [x, y] = m.body[m.body.length >> 1], s = P.sirka * (P === PLATNA.uzke ? 0.24 : 0.15);
+      svg('image', { href: '/images/sprej/nic.webp', x: x - s / 2, y: y - s * 0.34, width: s, height: s * 0.68 }, vrstvaPointy);
+    }
+    $('#am-namet').value = klic;
+    const predmet = 'Atlas 2027 · ' + par(m);
+    const text = 'Dobrý den, Davide,\r\n\r\nnavrhuji, abyste příští rok propojil tato dvě témata – ' + par(m) + '.\r\n\r\n';
+    $('#am-poslat').href = 'mailto:' + adresa + '?subject=' + encodeURIComponent(predmet) + '&body=' + encodeURIComponent(text);
+  }
   function bila() {
     uklid('mista', true);
-    for (const [k, m] of prazdna) {
-      const hlavni = k === 'AI|Energie';
-      svg('path', { class: 'am-prazdna' + (hlavni ? ' am-prazdna-hlavni' : ''), d: m.d }, hlavni ? vrstvaPointy : vrstvaMist);
-      if (hlavni) { const [x, y] = m.body[m.body.length >> 1], s = P.sirka * (P === PLATNA.uzke ? 0.24 : 0.15); svg('image', { href: '/images/sprej/nic.webp', x: x - s / 2, y: y - s * 0.34, width: s, height: s * 0.68 }, vrstvaPointy); }
-    }
-    oznac(['AI', 'Energie']);
-    panel.innerHTML = `<h2>Nit mezi AI a energií letos chybí</h2><p>Dvanáct témat tvoří 66 dvojic. Prázdných zůstalo ${prazdna.size}. Kterou bych měl v roce 2027 zaplnit jako první?</p><p class="am-meta">Každá esej má přiřazená jen dvě hlavní témata. Prázdné místo tedy neznamená, že jsem se souvislosti nikde nedotkl.</p><a class="am-odkaz" href="/#contact">Navrhnout téma →</a>`;
+    for (const m of prazdna.values()) svg('path', { class: 'am-prazdna', d: m.d }, vrstvaMist);
+    const moznosti = [...prazdna].sort((a,b) => par(a[1]).localeCompare(par(b[1]), 'cs'));
+    panel.innerHTML = `<h2>Kterou dvojicí mám začít rok 2027?</h2>
+      <p>Každé eseji jsem přiřadil dvě hlavní témata. Z 66 možných dvojic zbývá ${prazdna.size}. Na mapě je poznáte podle tečkovaných čar.</p>
+      <label class="am-vyber" for="am-namet">Vyberte čáru na mapě nebo dvojici ze seznamu.</label>
+      <select id="am-namet">${moznosti.map(([k,m]) => `<option value="${esc(k)}">${esc(par(m))}</option>`).join('')}</select>
+      <a class="am-odkaz" id="am-poslat">Navrhnout dvojici e-mailem ↗</a>
+      <p class="am-meta">Dvojici do e-mailu doplním za vás. Můžete připsat i konkrétní otázku.</p>
+      <p class="am-meta">${adresa}</p>`;
+    $('#am-namet').addEventListener('change', (e) => vyberMisto(e.target.value));
+    vyberMisto(prazdna.has(vybrana) ? vybrana : moznosti[0][0]);
   }
 
   // Úvodní animace: nitě přibývají v pořadí, v jakém eseje vycházely. Jakýkoli zásah čtenáře ji dokončí.
@@ -179,17 +204,27 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
   platno.addEventListener('click', (ev) => {
     const b = ev.target.closest('.am-tema');
     if (b) return tema(b.dataset.tema);
-    if (rezim === 'mista') return;
     const n = podUkazatelem(ev);
+    if (rezim === 'mista') {
+      if (n !== null) {
+        vyberMisto(n);
+        if (panel.getBoundingClientRect().top > innerHeight - 240) mista.scrollIntoView({block:'start'});
+      }
+      return;
+    }
     if (n !== null) esej(n);
   });
   mesice.forEach((b, i) => b.addEventListener('click', () => mesic(i + 1)));
-  mista.addEventListener('click', () => (rezim === 'mista' ? dvojiceEseji(dvojice[0]) : bila()));
+  mista.addEventListener('click', () => {
+    if (rezim !== 'mista') return bila();
+    dvojiceEseji(dvojice[0]);
+    priZmene('uvod');
+  });
   panel.addEventListener('click', (ev) => { if (ev.target.closest('[data-kopirovat]')) kopirujDvojici(aktualni); });
 
   // Přechod přes hranici telefonu (otočení, změna okna): stejná data, jiné rozložení.
-  uzke.addEventListener('change', () => { const d = aktualni ?? dvojice[0]; dokonci(); nakresli(); dvojiceEseji(d, false); });
+  uzke.addEventListener('change', () => { const d = aktualni ?? dvojice[0]; dokonci(); nakresli(); if (rezim === 'mista') bila(); else dvojiceEseji(d, false); });
 
   nakresli();
-  return { dvojice: dvojiceEseji, dalsi: dalsiDvojice, prehraj, ukazuje: () => rezim !== '' };
+  return { dvojice: dvojiceEseji, dalsi: dalsiDvojice, prehraj, bila, ukazuje: () => rezim !== '' };
 }

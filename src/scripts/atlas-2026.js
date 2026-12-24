@@ -180,13 +180,22 @@ ids.forEach(el=>el.addEventListener(el.id==='query'?'input':'change',onFilters))
 // Úvodní mapa. Dvojice esejů jsou redakční výběr, losování projde všech dvanáct bez opakování.
 const mapa=vytvorMapu({
   koren:$('mapa-niti'),eseje:articles,nazvy:names,dvojice:connections,
-  priZmene:()=>{if(location.hash.startsWith('#dvojice-'))history.replaceState(null,'',location.pathname+location.search)},
+  priZmene:rezim=>{
+    if(rezim==='mista')setHash('#bila-mista',location.hash.startsWith('#dvojice-'));
+    else if(location.hash.startsWith('#dvojice-')||location.hash==='#bila-mista')history.replaceState(null,'',location.pathname+location.search);
+  },
   kopirujDvojici:d=>copyLink('#dvojice-'+d.id),
 });
-$('surprise').addEventListener('click',()=>setHash('#dvojice-'+mapa.dalsi().id,location.hash.startsWith('#dvojice-')));
+$('surprise').addEventListener('click',()=>setHash('#dvojice-'+mapa.dalsi().id,location.hash.startsWith('#dvojice-')||location.hash==='#bila-mista'));
 $('k-hledani').addEventListener('click',()=>{go('all');$('query').focus({preventScroll:true})});
 function restore(){
   const hash=location.hash;
+  if(hash==='#bila-mista'){
+    mapa.bila();
+    const cil=matchMedia('(max-width: 1000px)').matches?$('bila-mista'):$('mapa-niti');
+    cil.scrollIntoView({block:'start'});
+    return;
+  }
   if(hash==='#prekvapte-me')return setHash('#dvojice-'+mapa.dalsi().id,true);
   const entry=connections.find(x=>'#dvojice-'+x.id===hash);
   if(entry){mapa.dvojice(entry);$('mapa-niti').scrollIntoView({block:'start'});return}

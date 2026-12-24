@@ -6,3 +6,19 @@ import obsah from '../data/atlas-2026.html?raw';
   <Fragment set:html={obsah} />
   <script>import '../scripts/atlas-2026.js';</script>
 </Base>
+<style is:global>
+  @media (min-width: 1001px) {
+    #atlas #bila-mista { scroll-margin-top: 360px; }
+  }
+  #atlas .am-vyber { display: block; margin: 14px 0 6px; font-size: 16px; }
+  #atlas #am-namet {
+    display: block; width: 100%; min-width: 0; padding: 9px 6px;
+    color: var(--c-text); background: var(--c-bg-2); border: 1px solid var(--c-data);
+    font: 500 16px/1.35 var(--font-body); white-space: normal; color-scheme: dark;
+  }
+  #atlas #am-poslat {
+    margin-top: 12px; padding: 10px 16px; background: var(--c-point); color: var(--c-ink);
+  }
+  #atlas #am-poslat:hover { background: var(--c-text); }
+  #atlas #am-poslat:focus-visible { outline-color: var(--c-text); }
+</style>
