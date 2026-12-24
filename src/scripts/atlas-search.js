@@ -1,3 +1,5 @@
+import { kmeny } from './cesky-kmen.js';
+
 export function createAtlasSearch(articles, routes = {}, names = {}) {
   // Doplňky k veřejným anotacím. Čísla odkazují na eseje v ročníku 2026.
   const keywords = {
@@ -20,7 +22,8 @@ export function createAtlasSearch(articles, routes = {}, names = {}) {
     146: 'porodnost rodičovství dětské skupiny'
   };
   const words = s => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').match(/[\p{L}\p{N}]+/gu) || [];
-  // Shodu skloňovaných výrazů hledáme po celých slovech, aby se nespojila např. hospoda s hospodářstvím.
+  // Pádové tvary spojuje cesky-kmen.js. Tady jsou nepravidelná slova a výrazy, které mají najít totéž (Hormuz, hormuzský).
+  // Slova hledáme celá, aby se nespojila např. hospoda s hospodářstvím.
   const aliases = new Map();
   for (const forms of [
     'hospoda hospody hospodě hospodu hospodo hospodou hospod hospodám hospodách hospodami hostinec hostinci',
@@ -44,27 +47,54 @@ export function createAtlasSearch(articles, routes = {}, names = {}) {
     'škola školy školu škole školou škol školách', 'jídelna jídelny jídelně jídelnách',
     'firma firmy firmu firem firmě firmou firmám firmách firmami', 'práce práci prací',
     'ekonomika ekonomiky ekonomiku ekonomice ekonomikou', 'rozhodování úsudek úsudku úsudkem',
-    'vzdělání vzdělávání', 'inflace inflaci inflací', 'Česko Česka Česku ČR český česká české českou českých českým českého'
+    'vzdělání vzdělávání', 'inflace inflaci inflací',
+    'mzda mzdy mzdě mzdu mzdou mezd mzdám mzdách mzdami', 'dům domu dome domem domy domů domům domech',
+    'peníze peněz penězům penězi penězích', 'den dne dni dnu dnem dny dnů dnech', 'hra hry hru hře hrou her hrám hrách',
+    'přítel přítele příteli přátelé přátel', 'válka války válku válce válkou válek', 'řád řádu řádem řádů',
+    'rada rady radě radou', 'výrobce výrobci výrobců výrobcem výrobcům výrobcích',
+    'loď lodi lodě lodí lodím lodích loďmi', 'lidé lidi lidí lidem lidech lidmi', 'Česko Česka Česku ČR český česká české českou českých českým českého'
   ]) {
     const group = words(forms);
     for (const word of group) aliases.set(word, group[0]);
   }
+  // Příbuzná slova: stačí jeden tvar od každého, pády si program odvodí.
+  const families = new Map();
+  for (const family of [
+    'ekonom ekonomika ekonomie ekonomický', 'svět světový', 'průmysl průmyslový', 'podnik podnikání podnikat podnikatel',
+    'kapitál kapitalismus kapitalista', 'bezpečnost bezpečnostní', 'obchod obchodní obchodník', 'politika politický politik',
+    'technologie technologický', 'energie energetický energetika', 'demografie demografický', 'věda vědecký vědec',
+    'výzkum výzkumný výzkumník', 'krize krizový', 'stát státní', 'trh tržní', 'banka bankovní bankéř', 'daň daňový',
+    'region regionální', 'Evropa evropský', 'Čína čínský', 'Amerika americký USA', 'Rusko ruský Rus',
+    'Španěl španělský Španělsko', 'rodina rodinný', 'dítě dětský', 'škola školní', 'test testování testovat', 'plán plánování plánovat',
+    'mír mírový', 'vítěz vítězství', 'elita elitářství'
+  ]) {
+    const members = words(family);
+    for (const word of members) for (const key of baseKeys(word)) families.set(key, '#' + members[0]);
+  }
+  function baseKeys(word) { return aliases.has(word) ? ['=' + aliases.get(word)] : kmeny(word); }
+  const keys = word => baseKeys(word).flatMap(key => families.has(key) ? [key, families.get(key)] : [key]);
   const index = new Map();
   for (const a of articles) {
     const notes = Object.values(routes).filter(c => c.steps.includes(a.n))
       .map(c => c.label + ' ' + c.notes[c.steps.indexOf(a.n)]);
     const terms = new Set(words([a.title, a.thesis, a.series, a.idea, a.body, ...notes,
-      ...a.t, ...a.t.map(t => names[t]), a.t.includes('AI') ? 'umělá inteligence' : '', keywords[a.n]].join(' ')));
-    for (const word of terms) if (aliases.has(word)) terms.add(aliases.get(word));
-    index.set(a.n, terms);
+      ...a.t, ...a.t.map(t => names[t]), a.t.includes('AI') ? 'umělá inteligence' : '', keywords[a.n]].join(' ')
+      // Bez háčků a čárek by se tyto výrazy pletly s bytem, radou a mírem.
+      .replace(/(^|[^\p{L}])(být|řada|na míru)(?!\p{L})/giu, '$1 ')));
+    index.set(a.n, { terms, keys: new Set([...terms].flatMap(keys)) });
   }
+  const known = new Set([...index.values()].flatMap(entry => [...entry.keys]));
   return query => {
     const tokens = words(query);
     const important = tokens.filter(q => !/^(a|i|v|ve|s|se|z|ze|o|od|na|do|k|ke|u|pro|po)$/.test(q));
     const filters = (important.length ? important : tokens)
-      .map(q => aliases.has(q) || q.length < 3 || /^\d+$/.test(q)
-        ? set => set.has(aliases.get(q) || q)
-        : set => { for (const word of set) if (word.startsWith(q)) return true; return false; });
+      .map(q => {
+        if (!aliases.has(q) && (q.length < 3 || /^\d+$/.test(q))) return entry => entry.terms.has(q);
+        const wanted = keys(q);
+        if (aliases.has(q) || wanted.some(key => known.has(key))) return entry => wanted.some(key => entry.keys.has(key));
+        // Nedopsané nebo neznámé slovo hledáme podle začátku.
+        return entry => { for (const word of entry.terms) if (word.startsWith(q)) return true; return false; };
+      });
     return a => filters.every(match => match(index.get(a.n)));
   };
 }
