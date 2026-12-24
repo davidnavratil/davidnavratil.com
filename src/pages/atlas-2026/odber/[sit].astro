@@ -1,0 +1,66 @@
+---
+// Každá síť má v Plausible vlastní cestu. Cíl určuje výhradně sestavení webu.
+export function getStaticPaths() {
+  return ['linkedin', 'facebook', 'x', 'notes'].map((sit) => ({ params: { sit } }));
+}
+const zdroj = Astro.params.sit === 'notes' ? 'substack_notes' : Astro.params.sit!;
+const odber = new URL('https://davidnavratil.substack.com/subscribe');
+odber.search = new URLSearchParams({
+  utm_source: zdroj, utm_medium: 'social', utm_campaign: 'atlas_2026', utm_content: 'pozvanka',
+}).toString();
+---
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,follow" />
+    <title>Peníze, procenta a prosperita | David Navrátil</title>
+    <meta property="og:title" content="Peníze, procenta a prosperita | David Navrátil" />
+    <meta property="og:description" content="Nechte si posílat ekonoma do mailu. Vybrané články můžete odebírat zdarma." />
+    <meta property="og:image" content="https://davidnavratil.com/images/og/atlas-2026.jpg" />
+    <noscript><meta http-equiv="refresh" content={`0;url=${odber.href}`} /></noscript>
+    <style>
+      body { background:#0D2436; color:#EEF3F7; margin:9vh auto; padding:24px; max-width:42rem; font:18px/1.5 system-ui,sans-serif; }
+      h1 { font-size:clamp(25px,4vw,36px); }
+      a { color:#67E8F9; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Peníze, procenta a prosperita</h1>
+      <a id="odber" href={odber.href}>Pokračovat k odběru na Substacku ↗</a>
+    </main>
+    <script is:inline>
+      (() => {
+        const link = document.getElementById('odber');
+        function otevrit() {
+          let hotovo = false;
+          function dal() {
+            if (hotovo) return;
+            hotovo = true;
+            location.replace(link.href);
+          }
+          // Zablokovaná nebo pomalá analytika nesmí zastavit přechod k odběru.
+          const limit = setTimeout(dal, 500);
+          link.addEventListener('click', () => { hotovo = true; clearTimeout(limit); }, {once: true});
+          const script = document.createElement('script');
+          script.src = '/js/plausible.js';
+          script.onerror = dal;
+          script.onload = () => {
+            if (hotovo) return;
+            try {
+              // Jedno zobrazení stránky pro síť, bez dat z příchozího odkazu.
+              // Místní skript odesílá události s keepalive i při odchodu ze stránky.
+              window.plausible.init({autoCapturePageviews:false});
+              window.plausible('pageview', {url:location.origin + location.pathname + new URL(link.href).search});
+            } finally { dal(); }
+          };
+          document.head.append(script);
+        }
+        if (document.prerendering) document.addEventListener('prerenderingchange', otevrit, {once:true});
+        else otevrit();
+      })();
+    </script>
+  </body>
+</html>

@@ -4,9 +4,56 @@ import obsah from '../data/atlas-2026.html?raw';
 ---
 <Base title="Atlas myšlenek 2026 | David Navrátil" description="Interaktivní mapa 146 esejů. Prozkoumejte 12 témat, pět doporučených cest četbou a nečekané souvislosti mezi dvojicemi článků." image="/images/og/atlas-2026.jpg">
   <Fragment set:html={obsah} />
+  <section class="atlas-mail" id="odber" aria-labelledby="atlas-mail-nadpis">
+    <div class="wrap atlas-mail-radek">
+      <div>
+        <p class="atlas-mail-nazev">Peníze, procenta a prosperita</p>
+        <h2 id="atlas-mail-nadpis">Jak si nastavit upozornění na zprávu, o které ještě nevíte, že se vás týká?</h2>
+        <p class="atlas-mail-odpoved">Můžete si třeba nechat posílat do mailu <span>ekonoma.</span></p>
+      </div>
+      <div class="atlas-mail-volba">
+        <p>Zdarma vám budu posílat vybrané články v plném znění a úvody placených analýz a esejů.</p>
+        <a class="btn btn--ink" href="https://davidnavratil.substack.com/subscribe?utm_source=davidnavratil.com&amp;utm_medium=referral&amp;utm_campaign=atlas_2026&amp;utm_content=zaver_zdarma" target="_blank" rel="noopener">Odebírat zdarma<span aria-hidden="true">&nbsp;↗</span></a>
+        <p class="atlas-mail-rada">Na Substacku vyberte možnost <b lang="en">Free</b>.</p>
+      </div>
+    </div>
+  </section>
   <script>import '../scripts/atlas-2026.js';</script>
 </Base>
+<style>
+  .atlas-mail { background:var(--c-point); color:var(--c-ink); }
+  .atlas-mail-radek { display:grid; grid-template-columns:1.75fr 1fr; gap:clamp(36px,6vw,80px); align-items:center; padding-block:clamp(40px,5.2vw,68px); }
+  .atlas-mail-nazev { margin-bottom:13px; font-size:18px; font-weight:600; }
+  .atlas-mail h2 { color:inherit; font-size:clamp(36px,4.2vw,58px); line-height:1.04; text-wrap:balance; }
+  .atlas-mail-odpoved { margin-top:21px; font-size:clamp(20px,1.9vw,25px); font-weight:500; text-wrap:pretty; }
+  .atlas-mail-odpoved span { display:inline-block; transform:rotate(-1.5deg); background:white; padding:0 .2em; font-weight:600; }
+  .atlas-mail-volba { font-size:19px; line-height:1.45; font-weight:500; text-wrap:pretty; }
+  .atlas-mail .btn { margin:20px 0 10px; min-height:54px; padding-inline:28px; font-size:19px; }
+  .atlas-mail .btn:hover { color:var(--c-ink); background:var(--c-text); border-color:var(--c-text); }
+  .atlas-mail .btn:focus-visible { outline:3px solid var(--c-ink); outline-offset:4px; }
+  .atlas-mail-rada { font-size:16px; }
+  @media(max-width:800px) {
+    .atlas-mail-radek { grid-template-columns:1fr; gap:24px; }
+    .atlas-mail-volba { border-top:1px solid var(--c-ink-line); padding-top:20px; font-size:18px; }
+  }
+  @media print { .atlas-mail { display:none; } }
+</style>
 <style is:global>
+  #atlas .at-odber {
+    margin:20px 44px 30px 72px; padding:24px 28px; border-left:4px solid var(--c-point);
+    display:flex; flex-wrap:wrap; gap:18px 34px; align-items:center; background:var(--c-bg-2);
+  }
+  #atlas .at-odber > div { flex:1 1 415px; }
+  #atlas .at-odber h3 { font-size:clamp(25px,2.1vw,30px); line-height:1.12; text-wrap:balance; }
+  #atlas .at-odber p { color:var(--c-caption); font-size:17px; line-height:1.4; margin-top:8px; max-width:64ch; text-wrap:pretty; }
+  #atlas .at-odber .at-odber-tip { color:var(--c-muted); font-size:16px; }
+  #atlas .at-odber .btn { padding-inline:18px; text-align:center; }
+  #atlas .at-odber .btn:focus-visible { outline-color:var(--c-text); }
+  @media(max-width:730px) {
+    #atlas .at-odber { margin:14px 0 24px; padding:20px 16px; }
+    #atlas .at-odber .btn { font-size:17px; padding-inline:10px; }
+  }
+  @media print { #atlas .at-odber { display:none; } }
   @media (min-width: 1001px) {
     #atlas #bila-mista { scroll-margin-top: 360px; }
   }
