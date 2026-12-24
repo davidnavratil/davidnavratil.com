@@ -28,13 +28,13 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
   const platno = $('.am-platno'), kresba = $('.am-kresba'), panel = $('#am-panel'), popisek = $('.am-popisek');
   const tlacitka = new Map([...koren.querySelectorAll('.am-tema')].map((b) => [b.dataset.tema, b]));
   const mesice = [...koren.querySelectorAll('.am-roky button')];
-  const mista = $('#bila-mista');
+  const mista = $('#bila-mista'), zpet = $('.am-zpet');
   const podle = new Map(eseje.map((e) => [e.n, e]));
   const celkem = (t) => eseje.filter((e) => e.t.includes(t)).length;
   const uzke = matchMedia('(max-width: 640px)');
   const klid = matchMedia('(prefers-reduced-motion: reduce)');
   let P, linky, prazdna, vrstvaNiti, vrstvaMist, vrstvaPointy, najeta = null;
-  let rezim = '', aktualni = null, zbyva = dvojice.slice(), bezi = 0;
+  let rezim = '', aktualni = null, posledni = dvojice[0], zbyva = dvojice.slice(), bezi = 0;
 
   function nakresli() {
     P = uzke.matches ? PLATNA.uzke : PLATNA.siroke;
@@ -57,6 +57,7 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
     for (const b of tlacitka.values()) { b.classList.remove('am-pointa'); b.setAttribute('aria-pressed', 'false'); }
     for (const b of mesice) b.setAttribute('aria-pressed', 'false');
     mista.setAttribute('aria-pressed', String(novy === 'mista'));
+    zpet.hidden = !['tema', 'mesic', 'esej'].includes(novy);
     panel.classList.toggle('am-panel-pointa', oranzovy);
     if (novy !== 'dvojice') { aktualni = null; priZmene(novy); }
   }
@@ -73,7 +74,7 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
 
   function dvojiceEseji(d, animace = true) {
     uklid('dvojice', true);
-    aktualni = d;
+    aktualni = posledni = d;
     zbyva = zbyva.filter((x) => x !== d);
     animace &&= !klid.matches;
     d.pair.forEach((n, i) => rozsvit(n, animace, i * 0.7));
@@ -81,6 +82,13 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
     svg('path', { class: 'am-spojka' + (animace ? ' am-objev' : ''), d: spojka(a, b, P) }, vrstvaPointy);
     panel.innerHTML = `<h2>${veta(d.title)}</h2><p>${veta(d.text)}</p><ul class="am-eseje">${d.pair.map((n) => { const e = podle.get(n); return `<li>${odkaz(e)}<small>${datum(e)} · ${pristup(e)}</small></li>`; }).join('')}</ul><button type="button" class="am-odkaz" data-kopirovat>Kopírovat odkaz na dvojici</button>`;
   }
+  // Druhé kliknutí na totéž téma nebo měsíc, případně tlačítko v rohu mapy, vrátí mapu celého roku s naposledy ukázanou dvojicí.
+  function celyRok() {
+    const zapnute = koren.querySelector('.am-mapa [aria-pressed="true"]') ?? tlacitka.get(eseje[0].t[0]);
+    dvojiceEseji(posledni, false);
+    zapnute.focus({ preventScroll: true });
+  }
+  const zapnuto = (b) => b.getAttribute('aria-pressed') === 'true';
   function dalsiDvojice() {
     if (!zbyva.length) zbyva = dvojice.filter((x) => x !== aktualni);
     const d = zbyva[Math.floor(Math.random() * zbyva.length)];
@@ -97,6 +105,7 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
 
   // Tlačítka s data-pair, data-other a data-month obsluhuje stránka: otevřou seznam esejů s nastaveným filtrem.
   function tema(t) {
+    if (zapnuto(tlacitka.get(t))) return celyRok();
     uklid('tema');
     tlacitka.get(t).setAttribute('aria-pressed', 'true');
     ukaz((e) => e.t.includes(t));
@@ -107,6 +116,7 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
   }
 
   function mesic(m) {
+    if (zapnuto(mesice[m - 1])) return celyRok();
     uklid('mesic');
     mesice[m - 1].setAttribute('aria-pressed', 'true');
     ukaz((e) => e.m === m);
@@ -189,7 +199,7 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
   platno.addEventListener('pointermove', (ev) => {
     if (ev.pointerType !== 'mouse' || bezi) return;
     zrusNajeti();
-    if (ev.target.closest('.am-tema')) return;
+    if (ev.target.closest('.am-tema, .am-zpet')) return;
     const id = podUkazatelem(ev);
     if (id === null) return;
     const e = podle.get(id), cil = e ? linky.get(id) : prazdna.get(id);
@@ -204,6 +214,7 @@ export function vytvorMapu({ koren, eseje, nazvy, dvojice, priZmene, kopirujDvoj
   platno.addEventListener('click', (ev) => {
     const b = ev.target.closest('.am-tema');
     if (b) return tema(b.dataset.tema);
+    if (ev.target.closest('.am-zpet')) return celyRok();
     const n = podUkazatelem(ev);
     if (rezim === 'mista') {
       if (n !== null) {

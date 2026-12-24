@@ -228,6 +228,9 @@
 #atlas .am-eseje a{display:flex;align-items:flex-end;min-height:44px;padding:8px 0 3px;color:var(--c-text);font-weight:600;font-size:17px;line-height:1.25;text-decoration:none}
 #atlas #am-panel :is(h2,.am-eseje) a:hover{color:var(--c-data);text-decoration:underline;text-underline-offset:4px}
 #atlas .am-eseje small{display:block;font-size:15px;color:var(--c-muted)}
+#atlas .am-zpet{position:absolute;left:0;bottom:0;z-index:3;min-height:44px;padding:8px 14px;background:var(--c-text);color:var(--c-ink);font:600 16px/1.2 var(--font-body)}
+#atlas .am-zpet[hidden]{display:none}
+#atlas .am-zpet:hover{background:var(--c-data)}
 #atlas .am-odkaz,#atlas .am-dal :is(a,button){display:inline-flex;align-items:center;min-height:44px;color:var(--c-data);font:600 16px/1.25 var(--font-body);text-decoration:none}
 #atlas :is(.am-odkaz,.am-dal a,.am-dal button):hover{color:var(--c-text);text-decoration:underline;text-underline-offset:4px}
 #atlas .am-dal{display:flex;flex-wrap:wrap;gap:0 22px;border-top:1px solid var(--c-line);margin:12px 0 0;padding-top:4px}
@@ -281,6 +284,7 @@
  #atlas .am-titul{font-size:clamp(43px,12.4vw,58px)}
  #atlas .am-perex{font-size:18px;margin:10px 0 4px}
  #atlas .am-platno{aspect-ratio:360/462;margin-inline:-12px}
+ #atlas .am-zpet{left:12px;bottom:-8px}
  #atlas .am-tema{--d:calc(var(--ur)*2cqw);left:var(--ux);top:var(--uy)}
  #atlas .am-tema b{font-size:17px}
  #atlas .am-tema span{font-size:14px;line-height:1.05;max-width:92px;top:calc(50% + var(--d)/2 + 2px)}
@@ -316,6 +320,7 @@
     <button type="button" class="am-tema" data-tema="Zdraví" aria-pressed="false" style="--x:3.64%;--y:39.06%;--r:2.855;--ux:7.78%;--uy:34.63%;--ur:3.489"><b>12</b><span>Zdraví</span></button>
     <button type="button" class="am-tema" data-tema="Rodina" aria-pressed="false" style="--x:80.68%;--y:8.59%;--r:2.735;--ux:85.56%;--uy:9.96%;--ur:3.343"><b>10</b><span>Rodina a&nbsp;demografie</span></button>
     <button type="button" class="am-tema" data-tema="Bydlení" aria-pressed="false" style="--x:43.75%;--y:8.59%;--r:2.273;--ux:50.56%;--uy:8.23%;--ur:2.778"><b>4</b><span>Bydlení</span></button>
+  <button type="button" class="am-zpet" hidden>← Celý rok</button>
   <div class="am-popisek" aria-hidden="true" hidden></div>
  </div>
  <div class="am-roky" role="group" aria-label="Eseje podle měsíce vydání"><button type="button" aria-pressed="false" aria-label="led: leden, počet esejů 14"><i style="height:42px"></i>led</button><button type="button" aria-pressed="false" aria-label="úno: únor, počet esejů 14"><i style="height:42px"></i>úno</button><button type="button" aria-pressed="false" aria-label="bře: březen, počet esejů 16"><i style="height:48px"></i>bře</button><button type="button" aria-pressed="false" aria-label="dub: duben, počet esejů 13"><i style="height:39px"></i>dub</button><button type="button" aria-pressed="false" aria-label="kvě: květen, počet esejů 13"><i style="height:39px"></i>kvě</button><button type="button" aria-pressed="false" aria-label="čvn: červen, počet esejů 8"><i style="height:24px"></i>čvn</button><button type="button" aria-pressed="false" aria-label="čvc: červenec, počet esejů 10"><i style="height:30px"></i>čvc</button><button type="button" aria-pressed="false" aria-label="srp: srpen, počet esejů 13"><i style="height:39px"></i>srp</button><button type="button" aria-pressed="false" aria-label="zář: září, počet esejů 11"><i style="height:33px"></i>zář</button><button type="button" aria-pressed="false" aria-label="říj: říjen, počet esejů 14"><i style="height:42px"></i>říj</button><button type="button" aria-pressed="false" aria-label="lis: listopad, počet esejů 13"><i style="height:39px"></i>lis</button><button type="button" aria-pressed="false" aria-label="pro: prosinec, počet esejů 7"><i style="height:21px"></i>pro</button></div>
