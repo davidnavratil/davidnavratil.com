@@ -36,26 +36,25 @@ function choose(t){
 function getRows(){
  const [q,a,b,m,access,sort]=ids.map(el=>el.value);
  const matches=searchAtlas(q);
- let list=articles.filter(r=>(!course(view)||course(view).steps.includes(r.n))&&(view!=='ideas'||r.rank)&&(view!=='saved'||selected.includes(r.n))&&(!a||($('primary').checked?r.t[0]===a:r.t.includes(a)))&&(!b||r.t.includes(b))&&(!m||r.m===+m)&&(!access|| (access==='free'?r.free:access==='paid'?!r.free:access==='cz'?r.cz:!!r.series))&&(view!=='shared'||shared.includes(r.n))&&matches(r));
+ let list=articles.filter(r=>(!course(view)||course(view).steps.includes(r.n))&&(view!=='saved'||selected.includes(r.n))&&(!a||($('primary').checked?r.t[0]===a:r.t.includes(a)))&&(!b||r.t.includes(b))&&(!m||r.m===+m)&&(!access|| (access==='free'?r.free:access==='paid'?!r.free:access==='cz'?r.cz:!!r.series))&&(view!=='shared'||shared.includes(r.n))&&matches(r));
  if(sort==='old')list.sort((l,r)=>l.n-r.n);
  else if(sort==='az')list.sort((l,r)=>l.title.localeCompare(r.title,'cs'));
  else if(!sort&&course(view))list.sort((l,r)=>course(view).steps.indexOf(l.n)-course(view).steps.indexOf(r.n));
- else if(!sort&&view==='ideas')list.sort((l,r)=>l.rank-r.rank);
  else list.sort((l,r)=>r.n-l.n);
  return list;
 }
 function item(a){
- const marked=selected.includes(a.n), idea=view==='ideas', group=course(view),step=group?group.steps.indexOf(a.n)+1:0;
+ const marked=selected.includes(a.n), group=course(view),step=group?group.steps.indexOf(a.n)+1:0;
  const button='<button type="button" class="at-save" data-save="'+a.n+'" aria-pressed="'+marked+'" aria-label="'+(marked?'Odebrat z výběru':'Uložit na později')+' · '+esc(a.title)+'">'+(marked?'✓ Uloženo':'+ Uložit')+'</button>';
  const anchor='<a rel="noopener noreferrer" target="_blank" href="'+esc(a.url)+'">';
- return '<li><div class="at-meta">'+(idea||step?'<b>'+String(step||a.rank).padStart(2,'0')+'</b>':'')+'<time datetime="'+a.date+'">'+Number(a.date.slice(-2))+'. '+dv[a.m-1]+'</time><span>'+(a.free?'Volně':'Předplatné')+'</span></div><div class="at-entry"><h3>'+anchor+esc(idea?a.idea:a.title)+'&nbsp;↗</a></h3><p>'+esc(idea?a.body:group?group.notes[step-1]:a.thesis)+'</p>'+(idea?'<div class="at-kicker">'+anchor+esc(a.title)+'</a>'+(a.other?'<a target="_blank" rel="noopener noreferrer" href="'+esc(byId.get(a.other).url)+'">'+esc(byId.get(a.other).title)+' ↗</a>':'')+'</div>':'')+'<div class="at-kicker">'+a.t.map(t=>'<button type="button" data-pair="'+esc(t)+'">'+esc(names[t])+'</button>').join('')+(a.series?'<span>Cyklus · '+esc(a.series)+'</span>':'')+'</div></div>'+button+'</li>';
+ return '<li><div class="at-meta">'+(step?'<b>'+String(step).padStart(2,'0')+'</b>':'')+'<time datetime="'+a.date+'">'+Number(a.date.slice(-2))+'. '+dv[a.m-1]+'</time><span>'+(a.free?'Volně':'Předplatné')+'</span></div><div class="at-entry"><h3>'+anchor+esc(a.title)+'&nbsp;↗</a></h3><p>'+esc(group?group.notes[step-1]:a.thesis)+'</p>'+'<div class="at-kicker">'+a.t.map(t=>'<button type="button" data-pair="'+esc(t)+'">'+esc(names[t])+'</button>').join('')+(a.series?'<span>Cyklus · '+esc(a.series)+'</span>':'')+'</div></div>'+button+'</li>';
 }
 function render(){
  const first=$('first').value,second=$('second').value, row=getRows(), n=row.length;
  const pick=[first,second].filter(Boolean);
  toggleFilters($('filters').classList.contains('expanded'));
  $('share-list').disabled=view==='saved'&&!selected.length;
- $('at-title').textContent=course(view)?course(view).label:view==='ideas'?'Původní desítka':view==='saved'?'Uložené články':view==='shared'?'Sdílený výběr':pick.length?pick.map(t=>names[t]).join(' × '):$('query').value?'Výsledky hledání':'Všechny eseje';
+ $('at-title').textContent=course(view)?course(view).label:view==='saved'?'Uložené články':view==='shared'?'Sdílený výběr':pick.length?pick.map(t=>names[t]).join(' × '):$('query').value?'Výsledky hledání':'Všechny eseje';
  const broad=view==='all' && first==='Rozhodování' && !second;
  const key=view==='all'&&first&&!second?linked[first]:null, route=course(view);
  $('related').hidden=!key&&!route;
@@ -69,11 +68,11 @@ function render(){
  }
  $('saved').textContent='Uložené ('+selected.length+')';
  $('download').hidden=view!=='saved'||!selected.length;
- $('sort').options[0].textContent=course(view)?'Doporučené pořadí':view==='ideas'?'Pořadí výběru':'Výchozí';
+ $('sort').options[0].textContent=course(view)?'Doporučené pořadí':'Výchozí';
  $('primary').disabled=!first;if(!first)$('primary').checked=false;
  app.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.mode===view)));
- $('count').textContent='Nalezeno '+n+' z '+(route?route.steps.length:view==='ideas'?10:view==='saved'?selected.length:view==='shared'?shared.length:articles.length);
- $('hint').textContent=route?'Čísla u článků označují doporučené pořadí četby.':view==='saved'?(canStore?'Výběr se ukládá jen v tomto prohlížeči.':'Výběr zůstane jen do zavření stránky. Stáhněte si ho jako soubor.'):view==='ideas'?'Z těchto deseti myšlenek vznikla kratší bilance roku. Titulek otevře původní esej.':broad?'Jak hodnotíme důkazy, co nám připadá fér a čemu věnujeme pozornost.':'Přístup v archivu k 22. prosinci. Celé texty se otevírají na Substacku.';
+ $('count').textContent='Nalezeno '+n+' z '+(route?route.steps.length:view==='saved'?selected.length:view==='shared'?shared.length:articles.length);
+ $('hint').textContent=route?'Čísla u článků označují doporučené pořadí četby.':view==='saved'?(canStore?'Výběr se ukládá jen v tomto prohlížeči.':'Výběr zůstane jen do zavření stránky. Stáhněte si ho jako soubor.'):broad?'Jak hodnotíme důkazy, co nám připadá fér a čemu věnujeme pozornost.':'Přístup v archivu k 22. prosinci. Celé texty se otevírají na Substacku.';
  $('items').innerHTML=row.slice(0,limit).map(item).join('');
  $('empty').hidden=!!n;
  $('empty').textContent=view==='saved'&&!selected.length?'U eseje stiskněte „+ Uložit“. Potom ji tu najdete.':'Této kombinaci nic neodpovídá. Zkuste zrušit některý filtr.';
@@ -114,7 +113,7 @@ function listHash(forSharing=false) {
   ids.forEach((input,i)=>{ if(input.value) params.set(fields[i],input.value) });
   if ($('primary').checked) params.set('hlavni','1');
   const search=params.toString();
-  return search==='vyber=ideas' ? '#desitka' : search ? '#vyber?'+search : '#prehled';
+  return search ? '#vyber?'+search : '#prehled';
 }
 function setHash(hash,replace=false) {
   if(location.hash!==hash) history[replace?'replaceState':'pushState'](null,'',hash);
@@ -128,7 +127,7 @@ function readList(hash) {
   const params=new URLSearchParams(hash.split('?')[1]||'');
   const mode=params.get('vyber');
   shared=[...new Set((params.get('clanky')||'').split(',').map(Number).filter(n=>byId.has(n)))];
-  view=hash==='#ulozene'?'saved':shared.length?'shared':hash==='#desitka'||mode==='ideas'?'ideas':course(mode)?mode:'all';
+  view=hash==='#ulozene'?'saved':shared.length?'shared':course(mode)?mode:'all';
   ids.forEach((el,i)=>{
     const val=(params.get(fields[i])||'').slice(0,160);
     el.value=i===0||Array.from(el.options).some(opt=>opt.value===val)?val:'';
@@ -192,7 +191,7 @@ function restore(){
   const entry=connections.find(x=>'#dvojice-'+x.id===hash);
   if(entry){mapa.dvojice(entry);$('mapa-niti').scrollIntoView({block:'start'});return}
   if(!hash||!mapa.ukazuje())mapa.dvojice(connections[0],false);
-  if(['#desitka','#ulozene','#prehled'].includes(hash)||hash.startsWith('#vyber?')) return readList(hash);
+  if(['#ulozene','#prehled'].includes(hash)||hash.startsWith('#vyber?')) return readList(hash);
   if(course(hash.slice(1)))return openCourse(hash.slice(1));
   if(hash==='#vybery')return $('vybery').scrollIntoView({block:'start'});  // panel u mapy se právě naplnil a posunul stránku
   if(!hash){clear();view='all';render()}

@@ -9,14 +9,14 @@ export function createAtlasSearch(articles, routes = {}, names = {}) {
     41: 'Hormuzský průliv Katar nábytek síra helium hnojiva čipy lepidlo',
     44: 'Hormuz Katar QatarEnergy LNG výměník tepla', 45: 'Hormuz Katar LNG čipy',
     46: 'Hormuzský průliv LNG', 48: 'Hormuz ropa nafta',
-    50: 'Silnější regiony', 54: 'rodičovství', 67: 'Pearl Harbor USA embargo ropa',
+    50: 'Silnější regiony', 54: 'rodičovství', 67: 'Pearl Harbor USA embargo sankce ropa',
     73: 'Komenský Bílá hora', 79: 'vedra spánek', 90: 'Homér', 91: 'Homér Achilles',
     92: 'Haber Bosch hnojiva', 93: 'Haber Bosch hnojiva', 94: 'Hormuz dodavatelský řetězec',
     96: 'Rýn Kaub sucho', 98: 'Carlo Cordasco reinvence testování nápadů hypotézy utopené náklady',
     100: 'Homér Sirény Odysseus', 112: 'Adam Smith neviditelná ruka',
     113: 'Duna Frank Herbert', 132: 'školní jídelny stravování',
-    136: 'reinvence kariéra', 138: 'de Cos', 139: 'Philip Lane de Cos',
-    140: 'Jocelyn Bell Burnell Herbert Simon pozornost pulsar astronomie',
+    136: 'reinvence kariéra', 138: 'de Cos', 139: 'Philip Lane de Cos Rada guvernérů',
+    140: 'Jocelyn Bell Burnell Herbert Simon pozornost pulsar kvasar astronomie',
     144: 'George Loewenstein zvědavost',
     145: 'americká prohibice USA alkohol hospoda vynálezy patenty rekombinace inovace Martin Weitzman Michael Andrews',
     146: 'porodnost rodičovství dětské skupiny'
@@ -77,7 +77,7 @@ export function createAtlasSearch(articles, routes = {}, names = {}) {
   for (const a of articles) {
     const notes = Object.values(routes).filter(c => c.steps.includes(a.n))
       .map(c => c.label + ' ' + c.notes[c.steps.indexOf(a.n)]);
-    const terms = new Set(words([a.title, a.thesis, a.series, a.idea, a.body, ...notes,
+    const terms = new Set(words([a.title, a.thesis, a.series, ...notes,
       ...a.t, ...a.t.map(t => names[t]), a.t.includes('AI') ? 'umělá inteligence' : '', keywords[a.n]].join(' ')
       // Bez háčků a čárek by se tyto výrazy pletly s bytem, radou a mírem.
       .replace(/(^|[^\p{L}])(být|řada|na míru)(?!\p{L})/giu, '$1 ')));
