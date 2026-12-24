@@ -5,6 +5,7 @@
 import { useTranslations } from '../i18n/utils';
 import { getObalky } from '../data/obalky';
 import type { Analysis } from '../data/analyses';
+import AtlasCover from './AtlasCover.astro';
 
 interface Props { a: Analysis; hlavni?: boolean }
 const { a, hlavni = false } = Astro.props;
@@ -16,6 +17,7 @@ const cislo = m ? m[1] : '';
 const zbytek = c ? (m ? m[2] : c.n) : '';
 ---
 <div class:list={['karta-panel', { 'karta-panel--hlavni': hlavni }]}>
+  {a.key === 'atlas-2026' ? <AtlasCover /> : <>
   {c && <img src={`/images/obalky/${a.key}.jpg`} alt="" loading="lazy" decoding="async" width="900" height="600" />}
   <div class="karta-prechod" aria-hidden="true"></div>
   <div class="karta-panel-text">
@@ -28,6 +30,7 @@ const zbytek = c ? (m ? m[2] : c.n) : '';
       <p class="karta-pointa">{t(`analyses.${a.key}.why` as any)}</p>
     )}
   </div>
+  </>}
 </div>
 
 <style>

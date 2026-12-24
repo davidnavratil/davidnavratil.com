@@ -116,7 +116,7 @@ export const translations = {
     'analyses.chloristan-amonny.why': 'Ne každé „palivo" v muničním boomu je chloristan amonný. A ne každá AP-závislost běží přes Ameriku.',
     'analyses.chloristan-amonny.cta': 'Otevřít analýzu',
     'analyses.atlas-2026.title': 'Atlas myšlenek 2026',
-    'analyses.atlas-2026.desc': '146 českých esejů, 12 témat a 5 výběrů s doporučeným pořadím četby.',
+    'analyses.atlas-2026.desc': '146 esejů. 12 témat. Pět doporučených cest četbou.',
     'analyses.atlas-2026.why': 'Co má česká skříň společného s Hormuzem?',
     'analyses.atlas-2026.cta': 'Prozkoumat atlas',
     'analyses.potravinovy-sok.title': 'Potravinový šok 2026\u00a0až 2027: od drahých vstupů ke sklizni',
