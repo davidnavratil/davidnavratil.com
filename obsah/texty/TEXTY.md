@@ -44,7 +44,7 @@ Odebírat
 ### Úvod: popisek nad titulkem
 
 <!-- uvod:hero.eyebrow (30) -->
-Katalog Megatrendy a nejistoty
+Katalog megatrendů a nejistot
 
 
 ### Úvod: titulek (za ním je nasprejované slovo „přehledný“)
@@ -56,13 +56,13 @@ Mapa světa, který přestal být
 ### Úvod: odstavec
 
 <!-- uvod:hero.sub (281) -->
-Stárnutí, umělá inteligence, drahá energie a válka se obvykle probírají každé zvlášť. Firmy a domácnosti je ale potkávají všechny najednou. Kreslím je proto do jedné mapy. V katalogu má každá síla čísla se zdrojem a u každé nejistoty je předem dané, podle čeho poznám, že se mýlím.
+Stárnutí, umělá inteligence, drahá energie, válka, změna světového řádu, polarizace společnosti, změna klimatu... o tom všem máme tendenci uvažovat jednotlivě. V polykrizi se ale potkávají všechny najednou. Jak se v takovém světě orientovat? A jak navíc identifikovat příležitosti? Kreslím megatrendy a nejistototy do jedné mapy. Každá síla má čísla se zdrojem a u každé nejistoty je předem dané, podle čeho poznáme, který směr se prosazuje. S takovým katalogem můžeme společně připravit strategické scénáře, idenfitikovat, jak posílit odolnost a jak (ne navzdory, ale díky) v polykrizi prosperovat.
 
 
 ### Úvod: řádek s rolí
 
 <!-- uvod:hero.identity (79) -->
-Hlavní ekonom České spořitelny, autor newsletteru Peníze, procenta a prosperita
+David Navrátil, hlavní ekonom České spořitelny, autor newsletteru Peníze, procenta a prosperita
 
 
 ### Úvod: tlačítka
@@ -104,7 +104,7 @@ Prozkoumat
 Megatrendy a analýzy
 
 <!-- uvod:doors.explore.text (94) -->
-Mapa [[sily]] sil do roku 2031 a interaktivní analýzy, ve kterých si čísla můžete sami posunout.
+Mapa [[sily]] sil do roku 2031 a interaktivní analýzy. 
 
 
 ### Troje dveře: Pozvat
@@ -116,7 +116,7 @@ Pozvat
 Přednášky a debaty
 
 <!-- uvod:doors.invite.text (118) -->
-Přednáška pro plný sál, nebo debata s vedením firmy u jednoho stolu. Bio, fotky a úvod pro moderátora jsou připravené.
+Přednáška pro plný sál, nebo debata s vedením firmy.
 
 
 ### Troje dveře: Číst
@@ -128,7 +128,7 @@ Přednáška pro plný sál, nebo debata s vedením firmy u jednoho stolu. Bio, 
 Newsletter
 
 <!-- uvod:doors.read.text (49) -->
-Peníze, procenta a prosperita: zdarma do e-mailu.
+Peníze, procenta a prosperita: možnost volného odběru přímo do e-mailu.
 
 
 ### Výčet médií: popisek
@@ -146,7 +146,7 @@ Bloomberg, Financial Times, Reuters, ČT24, CNN Prima News, Hospodářské novin
 Film, 1 minuta
 
 <!-- uvod:film.title (52) -->
-Svět se nemění po kapitolách. Mění se všechno naráz.
+Svět se nemění po kapitolách. Mění se všechno naráz. Zlomy a asymetrie
 
 <!-- uvod:film.sources (29) -->
 Čísla z filmu a jejich zdroje
@@ -170,7 +170,7 @@ Prohlédnout, jak spolu souvisejí
 Analýzy, ve kterých si čísla posunete sami
 
 <!-- uvod:analyses.subtitle (73) -->
-Každá začíná otázkou, kterou přineslo dění, a končí tím, co sledovat dál.
+Každá začíná popisem a pochopením toho, co se děje. A končí tím, co sledovat dál.
 
 <!-- uvod:analyses.open (15) -->
 Otevřít analýzu
@@ -185,13 +185,13 @@ Zobrazit všechny analýzy
 Peníze, procenta a prosperita
 
 <!-- uvod:newsletter.desc (90) -->
-Newsletter o tom, co se děje s ekonomikou, technologiemi a státem a co to znamená pro vás.
+Newsletter o tom, co se děje s ekonomikou, technologiemi, společností a státem. A co to znamená pro vás.
 
 <!-- uvod:newsletter.value1 (43) -->
-jedno téma, jeden text, žádný přehled zpráv
+širší kontext k aktuálním událostem
 
 <!-- uvod:newsletter.value2 (35) -->
-širší kontext k aktuálním událostem
+v roce 2026: 146 esejů. Atlas myšlenek vás provede.
 
 <!-- uvod:newsletter.value3 (59) -->
 eseje, které se nevejdou do jedné věty na sociálních sítích
@@ -224,13 +224,13 @@ Všechny články na Substacku
 O mně
 
 <!-- uvod:about.lead (54) -->
-Začínal jsem v ČNB, dnes vedu ekonomy České spořitelny
+Hlavní ekonom České spořitelny a autor Peníze, procenta a prosperita.
 
 <!-- uvod:about.text (170) -->
 Od roku 2008 vedu v České spořitelně tým Ekonomické a strategické analýzy. Dlouhodobě se věnuji tomu, jak ekonomiku mění technologie, geopolitika, demografie a instituce.
 
 <!-- uvod:about.text2 (187) -->
-Nejvíc mě zajímá, kde se věci doopravdy zadrhávají: v dodavatelských řetězcích, v cenách energie, v tom, jak se lidé rozhodují o penězích, a v tom, jak státy a firmy reagují na nejistotu.
+Nejvíc mě zajímá, kde se věci doopravdy zadrhávají: v dodavatelských řetězcích, v cenách energie, v tom, jak se lidé rozhodují nejen o penězích, a v tom, jak státy a firmy reagují na nejistotu.
 
 <!-- uvod:about.text3 (106) -->
 Proto kromě textů stavím i interaktivní analýzy. Některé věci člověk pochopí, až když si s nimi sám pohne.
@@ -248,7 +248,7 @@ víc než 15 let komentuji ekonomiku v médiích
 Na pódiu i u jednoho stolu s vedením
 
 <!-- uvod:speaking.desc (215) -->
-Na konferenci mívám 40 až 60 minut, s vedením firmy 2 až 3 hodiny. V sále ukážu síly, které váš obor do roku 2031 změní. U stolu z nich navíc poskládáme scénáře a vybereme čísla, která řeknou, že je čas změnit plán.
+Na konferenci mívám 20 až 60 minut, s vedením firmy 2 až 3 hodiny. V sále ukážu síly, které váš obor do roku 2031 změní. U stolu z nich navíc poskládáme scénáře a vybereme čísla, která řeknou, že je čas změnit strategii.
 
 <!-- uvod:speaking.case1 (63) -->
 Prognóza nestačí: jak být připraven na víc než jednu budoucnost
@@ -260,7 +260,7 @@ AI: zisk pro všechny, nebo pro hrstku?
 Stárnutí: zákazníci, práce, úspory
 
 <!-- uvod:speaking.tags (64) -->
-V roce 2026 například ReVize, Eastlog a konference CRR „Třicet!“
+V roce 2026 například ReVize a konference CRR „Třicet!“
 
 <!-- uvod:speaking.cta (28) -->
 Přednášky a debaty v detailu
@@ -908,7 +908,7 @@ Katalog · horizont 2031 · stav [[stav]]
 Megatrendy a [sprej: nejistoty]
 
 <!-- megatrendy-uvod:002 (190) -->
-Katalog sleduje, co se do roku 2031 stane s penězi, prací, technologiemi a státem, a předem říká, podle čeho poznáme, že se mýlí. Každé číslo má zdroj, každá teze podmínku, za které neplatí.
+Katalog sleduje, co se do roku 2031 stane s penězi, prací, technologiemi a státem, a předem říká, podle čeho poznáme, že se směr působení. Každé číslo má zdroj, každá teze podmínku, za které neplatí.
 
 <!-- megatrendy-uvod:003 (171) -->
 O stárnutí, AI, klimatu i geopolitice se píšou samostatné knihy a pořádají samostatné konference. Katalog je dává na jednu mapu, protože firma je potkává všechny najednou.
@@ -1213,7 +1213,7 @@ Pozvánka
 ### Úvod stránky
 
 <!-- prednasky:000 (47) -->
-Megatrendy · scénáře · odolnost · horizont 2031
+Megatrendy · scénáře · odolnost · horizont 2032
 
 <!-- prednasky:001 (47) -->
 Nevíme, co přijde. Víme, podle čeho to poznáme.
@@ -1228,7 +1228,7 @@ Nejdřív ukázka čísel
 Podklady pro pořadatele a novináře
 
 <!-- prednasky:007 (73) -->
-Hlavní ekonom České spořitelny · pravidelně v ČT a Hospodářských novinách
+Hlavní ekonom České spořitelny · Peníze, procenta a prosperita
 
 
 ### Úvod stránky · popisy obrázků a tlačítek pro čtečky
@@ -1725,7 +1725,7 @@ Krátké
 do programu, na pozvánku · 41 slov
 
 <!-- pro-poradatele:016 (279) -->
-David Navrátil je hlavní ekonom České spořitelny a spoluautor Indexu prosperity a finančního zdraví i projektu Silnější regiony. K prognózám přidává scénáře: ukazuje několik možných budoucností, podle jakých čísel poznáme, která se blíží, a jak se připravit na kteroukoli z nich.
+David Navrátil je hlavní ekonom České spořitelny, autor newsletteru Peníze, procenta a prosperita. Podílí se na přípravě Indexu prosperity a finančního zdraví i projektu Silnější regiony. K prognózám přidává scénáře: ukazuje několik možných budoucností, podle jakých čísel poznáme, která se blíží, a jak se připravit na kteroukoli z nich.
 
 <!-- pro-poradatele:017 (10) -->
 Zkopírovat
@@ -1737,7 +1737,7 @@ Střední
 na web akce, do tiskové zprávy · 127 slov
 
 <!-- pro-poradatele:020 (841) -->
-David Navrátil je hlavní ekonom České spořitelny, kde od roku 2008 vede tým ekonomických a strategických analýz. Rodák z Ostravska začínal v České národní bance. Složitá témata vysvětluje ostravskou kadencí, napřímo a bez mlhy. Je spoluautorem Indexu prosperity a finančního zdraví a projektu Silnější regiony, které ukazují, v čem Česko a jeho regiony zaostávají a kde mají náskok. Zajímá ho, jak udržet prosperitu v době polykrize, kdy se stárnutí, umělá inteligence, drahá energie a válka potkávají najednou. K prognóze přidává scénáře různých budoucností a cestu přes odolnost a schopnost reinvence: umět včas změnit to, co přestalo fungovat. Mluví lidsky, s čísly, která si lidé pamatují ještě cestou domů, a s humorem, který neubírá na přesnosti. CzechCrunch ho označil za jednoho ze dvou mediálně nejvýraznějších makroekonomů v Česku.
+David Navrátil je hlavní ekonom České spořitelny, kde od roku 2008 vede tým ekonomických a strategických analýz. Rodák z Ostravska začínal v České národní bance. Složitá témata vysvětluje ostravskou kadencí, napřímo a v kontextu. Podílí na Indexu prosperity a finančního zdraví a projektu Silnější regiony, které ukazují, v čem Česko a jeho regiony zaostávají a kde mají náskok. Zajímá ho, jak udržet prosperitu v době polykrize, kdy se stárnutí, umělá inteligence, drahá energie a válka potkávají najednou. K prognóze přidává scénáře různých budoucností a cestu přes odolnost a schopnost reinvence: umět včas změnit to, co přestalo fungovat. Mluví lidsky, s čísly, která si lidé pamatují ještě cestou domů, a s humorem, který neubírá na přesnosti. CzechCrunch ho označil za mediálně nejvýraznějšího makroekonoma v Česku.
 
 <!-- pro-poradatele:021 (10) -->
 Zkopírovat
@@ -1749,7 +1749,7 @@ Dlouhé
 do sborníku, pro moderátora · 172 slov
 
 <!-- pro-poradatele:024 (1114) -->
-David Navrátil je hlavní ekonom České spořitelny. Rodák z Ostravska vystudoval VŠB-TU Ostrava, začínal jako analytik v České národní bance, do České spořitelny přešel v roce 2004 a od roku 2008 je jejím hlavním ekonomem a vede tým ekonomických a strategických analýz. Z Ostravy si přivezl kadenci a zvyk říkat věci napřímo, a tak i složitá témata vysvětluje bez mlhy a bez strašení. Je spoluautorem Indexu prosperity a finančního zdraví, který porovnává Česko s Evropou, a projektu Silnější regiony, který hledá, proč se některým regionům daří lépe, než by napovídala jejich výchozí pozice. Zajímá ho, jak podpořit prosperitu v době polykrize. Sestavuje proto katalog Megatrendy a nejistoty a u každé nejistoty předem určuje, podle čeho se pozná, kam se věci hýbou. Na konferencích a ve strategických debatách s vedením firem ukazuje scénáře různých budoucností a cestu přes odolnost a schopnost reinvence. Ročně má přes 50 přednášek a přes 15 let komentuje ekonomiku v médiích; CzechCrunch ho označil za jednoho ze dvou mediálně nejvýraznějších makroekonomů v Česku. Píše newsletter Peníze, procenta a prosperita.
+David Navrátil je hlavní ekonom České spořitelny. Rodák z Ostravska vystudoval VŠB-TU Ostrava, začínal jako analytik v České národní bance, do České spořitelny přešel v roce 2004 a od roku 2008 je jejím hlavním ekonomem a vede tým ekonomických a strategických analýz. Z Ostravy si přivezl kadenci a zvyk říkat věci napřímo, a tak i složitá témata vysvětluje bez mlhy a bez strašení. Podílí se na Indexu prosperity a finančního zdraví, který porovnává Česko s Evropou, a projektu Silnější regiony, který hledá, proč se některým regionům daří lépe, než by napovídala jejich výchozí pozice. Zajímá ho, jak podpořit prosperitu v době polykrize. Sestavuje proto katalog Megatrendy a nejistoty a u každé nejistoty předem určuje, podle čeho se pozná, kam se věci hýbou. Na konferencích a ve strategických debatách s vedením firem ukazuje scénáře různých budoucností a cestu přes odolnost a schopnost reinvence. Ročně má přes 50 přednášek a přes 15 let komentuje ekonomiku v médiích; CzechCrunch ho označil za mediálně nejvýraznějšího makroekonoma v Česku. Píše newsletter Peníze, procenta a prosperita.
 
 <!-- pro-poradatele:025 (10) -->
 Zkopírovat
