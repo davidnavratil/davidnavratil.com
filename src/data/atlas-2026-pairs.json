@@ -1,0 +1,110 @@
+[
+  {
+    "id": "skrin",
+    "pair": [
+      41,
+      118
+    ],
+    "title": "Jak se Hormuz dostal do české kuchyně?",
+    "text": "Když přes Hormuz nepropluje loď s metanolem, může českému výrobci skříněk zdražit lepidlo do dřevotřísky. A pokud jeho zákazník slyší v práci, že ubývá zakázek, nákup kuchyně odloží. Truhláři tak mohou současně růst náklady a ubývat objednávky."
+  },
+  {
+    "id": "odysseus",
+    "pair": [
+      100,
+      111
+    ],
+    "title": "Kterého Odyssea má AI poslechnout?",
+    "text": "Toho, který se nechal přivázat ke stěžni, nebo toho, který teď žádá, aby ho odvázali? Posádka si za neuposlechnutí posledního rozkazu zasloužila pochvalu. Jak by dopadla v testu, kde dostane bod za každý splněný pokyn?"
+  },
+  {
+    "id": "hospoda",
+    "pair": [
+      145,
+      15
+    ],
+    "title": "Koho si po zavření hospody nepozvete domů?",
+    "text": "Člověka, se kterým jste se tam teprve měli seznámit. Za americké prohibice vynálezci méně často podávali patenty s novými kolegy. Kde se ještě pravidelně potkáváme s lidmi, které bychom si sami ke stolu nevybrali? Třeba v práci."
+  },
+  {
+    "id": "pulsar",
+    "pair": [
+      98,
+      140
+    ],
+    "title": "Vyhodil bych i pulsar?",
+    "text": "S AI rychleji přijdu na to, co v mém vysvětlení nesedí. Jocelyn Bellovou přivedla k objevu pulsaru drobná změť čárek v záznamu. Kdyby mi ty čárky nezapadaly do mého vysvětlení, co bych zahodil dřív?"
+  },
+  {
+    "id": "dodavatele",
+    "pair": [
+      42,
+      133
+    ],
+    "title": "Kolik dodavatelů máte, když máte dva?",
+    "text": "Pokud oba kupují klíčovou součástku v téže továrně, stačí k zastavení vaší výroby jediný požár. Když se mě na stejnou věc zeptáte u deseti ekonomických prognóz, taky bych se nejdřív podíval, odkud bereme součástky."
+  },
+  {
+    "id": "vlaky",
+    "pair": [
+      128,
+      110
+    ],
+    "title": "Co by se měl školák s ChatGPT naučit od Číny?",
+    "text": "Když si Čína objednávala rychlovlaky u Siemensu, chtěla se je taky naučit vyrábět. Kolik z toho, co vám dnes dodal ChatGPT, zvládnete příště sami?"
+  },
+  {
+    "id": "sluchatka",
+    "pair": [
+      78,
+      85
+    ],
+    "title": "Má se kilometr se sluchátky počítat za míň?",
+    "text": "Větší námaze rádi přiznáváme větší zásluhy. Když mi oblíbená písnička běh usnadní, mám u vás za stejný kilometr o něco menší uznání? A co když díky ní vyběhnu i zítra?"
+  },
+  {
+    "id": "pojistka",
+    "pair": [
+      13,
+      31
+    ],
+    "title": "Kdo zastaví tanker a zamítne hypotéku?",
+    "text": "Průliv může být otevřený a dům na pobřeží ještě dlouho v suchu. Pokud pojišťovna odmítne krýt riziko, rejdař může nechat loď v přístavu a banka odmítnout dům jako zástavu. V obou případech se vyplatí sledovat vedle hladiny moře i cenu pojistky."
+  },
+  {
+    "id": "talent",
+    "pair": [
+      72,
+      70
+    ],
+    "title": "Kdy jste vlastně rozhodli, koho povýšíte?",
+    "text": "Možná už před dvěma lety, když jste jednomu ze dvou kolegů svěřili nejzajímavější projekt. Ve škole má podobnou výhodu dítě, kterému učitel i po chybě zadá těžší příklad. Šéf i učitel si pak mohou gratulovat, jak dobrý mají odhad na lidi."
+  },
+  {
+    "id": "svarec",
+    "pair": [
+      103,
+      44
+    ],
+    "title": "O kolik dřív odpluje tanker díky AI?",
+    "text": "Představte si, že AI přes noc připraví kompletní dokumentaci k opravě katarské linky na zkapalňování plynu. Co to udělá s termínem opravy, když na výrobu výměníku čekáte u stejné hrstky specialistů jako včera?"
+  },
+  {
+    "id": "porada",
+    "pair": [
+      146,
+      56
+    ],
+    "title": "Kdo u vás ve firmě dělá demografickou politiku?",
+    "text": "Třeba kolega, který pravidelně svolává porady na čtvrtou. O pružnosti pracovní doby se hodně mluví, když potřebujete vyzvednout dítě ze školky. O pár desítek let později může možnost posunout začátek směny rozhodnout o tom, zda firma nepřijde o zkušenou kolegyni v menopauze."
+  },
+  {
+    "id": "souhlas",
+    "pair": [
+      141,
+      117
+    ],
+    "title": "Kolik vás stojí špatná zpráva?",
+    "text": "Zkuste spočítat, kolik stojí člověka, který vám ji má přinést. Pokud vedoucí projektu jeho ukončením přijde o tým i šanci na povýšení, troufnu si na jednu prognózu. Na příští poradě se dozvíte, že projekt má pořád budoucnost."
+  }
+]

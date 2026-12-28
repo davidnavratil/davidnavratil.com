@@ -1,0 +1,96 @@
+---
+const en = Astro.currentLocale === 'en';
+const label = en
+  ? 'Explore 146 essays in the Atlas of ideas. What connects the Strait of Hormuz, methanol and a wardrobe?'
+  : 'Prozkoumat 146 esejů v Atlasu myšlenek. Co spojuje Hormuz, metanol a skříň?';
+
+// Ilustrace, nikoli síť naměřených vztahů. Dvanáct uzlů a 134 drobných bodů.
+const hubs = [
+  [54, 74], [176, 100], [307, 52], [10, 126], [102, 14], [115, 116],
+  [203, 34], [251, 85], [276, 164], [346, 119], [232, 210], [343, 186],
+];
+const links = [[3,5,0,4,6,7,2], [4,5,1,6,2,9,7], [5,6,0,3], [9,8,7,1,8,10,11,9], [2,8,11]];
+const names = ['Hormuz', en ? 'methanol' : 'metanol', en ? 'wardrobe' : 'skříň'];
+const clusters = hubs.map(([x, y], i) =>
+  Array.from({ length: i < 2 ? 12 : 11 }, (_, j) => {
+    const radius = 14 + j * 3.8;
+    const a = i * 1.8 + j * 2.4;
+    return 'M' + Math.round(x + radius * Math.cos(a)) + ' ' + Math.round(y + radius * Math.sin(a)) + 'h0';
+  }).join('')
+);
+---
+<a class="atlas-cover" href="/atlas-2026/" aria-label={label} data-atlas-cover>
+  <svg aria-hidden="true" viewBox="0 0 360 224" fill="none">
+    <g class="stars" stroke-linecap="round" stroke-width="2.4">
+      {clusters.map(d => <path d={d} />)}
+    </g>
+    <g class="mesh">
+      {links.map(ids => <polyline points={ids.map(i => hubs[i].join(',')).join(' ')} pathLength="1" />)}
+      {hubs.map(([x, y]) => <circle cx={x} cy={y} r="3" />)}
+    </g>
+    <path class="route" pathLength="1" d="M54 74 C115 74 119 100 176 100 S250 52 307 52" />
+    {names.map((name, i) => (
+      <g class="station" style={`--start:${[3,3.8,4.6][i]}s`} transform={`translate(${hubs[i].join(' ')})`}>
+        <circle r="6.5" />
+        <text y={i === 1 ? 28 : -15} text-anchor="middle">{name}</text>
+      </g>
+    ))}
+    <text class="count" x="21" y="201">146<tspan dx="8">{en ? 'essays' : 'esejů'}</tspan></text>
+  </svg>
+</a>
+
+<style>
+  .atlas-cover {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 68% 28%, #193f53, var(--c-bg) 65%, var(--c-bg-3));
+  }
+  .atlas-cover:focus-visible { outline-offset: -4px; }
+  svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .stars { stroke: var(--c-data); opacity: .35; }
+  .mesh polyline { stroke: var(--c-muted); stroke-width: .8; opacity: .42; }
+  .mesh circle { fill: var(--c-data); }
+  .route { stroke: var(--c-point); stroke-width: 2.8; }
+  .station circle { fill: var(--c-point); stroke: var(--c-bg); stroke-width: 2.5; }
+  text {
+    fill: var(--c-text); font: 700 20px/1 var(--font-display);
+    stroke: var(--c-bg); stroke-width: 5px; stroke-linejoin: round; paint-order: stroke fill;
+  }
+  .count { font: 400 74px/1 var(--font-stencil); }
+  .count tspan { font: 700 32px/1 var(--font-display); }
+  @media (prefers-reduced-motion: no-preference) {
+    .playing .stars { animation: sparkle 6s ease-out; }
+    .playing .mesh polyline, .playing .route {
+      stroke-dasharray: 1;
+      animation: trace 1.8s 1.35s ease-in-out backwards;
+    }
+    .playing .route { animation-delay: 3s; }
+    .playing .station { animation: appear .35s var(--start) ease-out backwards; }
+  }
+  @keyframes sparkle {
+    0%, 20% { opacity: .85; }
+    55%, 100% { opacity: .35; }
+  }
+  @keyframes trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+</style>
+
+<script>
+  // Jedno přehrání až po odrolování ke kartě. Další jen na přání.
+  for (const card of document.querySelectorAll<HTMLElement>('[data-atlas-cover]')) {
+    const play = () => card.classList.add('playing');
+    card.addEventListener('animationend', event => {
+      if (event.elapsedTime === 6) card.classList.remove('playing');
+    });
+    card.addEventListener('pointerenter', play);
+    card.addEventListener('focus', play);
+    if ('IntersectionObserver' in window) {
+      const once = new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting) {
+          once.disconnect();
+          play();
+        }
+      }, { threshold: .35 });
+      once.observe(card);
+    }
+  }
+</script>

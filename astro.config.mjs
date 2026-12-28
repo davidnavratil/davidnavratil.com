@@ -30,6 +30,8 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      // Odkazy pro jednotlivé sítě jen předávají čtenáře na Substack.
+      filter: (url) => !new URL(url).pathname.startsWith('/atlas-2026/odber/'),
       customPages: [
         // Hormuz (static)
         'https://davidnavratil.com/analyses/hormuz/',

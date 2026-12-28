@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const D = path.join(R, 'dist');
-const CESTY = ['/', '/en/', '/megatrendy/', '/en/megatrendy/', '/prednasky/', '/en/prednasky/', '/pro-poradatele/', '/en/pro-poradatele/', '/analyses/', '/en/analyses/', '/404.html'];
+const CESTY = ['/', '/en/', '/megatrendy/', '/en/megatrendy/', '/prednasky/', '/en/prednasky/', '/pro-poradatele/', '/en/pro-poradatele/', '/analyses/', '/en/analyses/', '/atlas-2026/', '/404.html'];
 const MIME = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.woff2': 'font/woff2', '.woff': 'font/woff', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json', '.mp4': 'video/mp4' };
 const soubor = (p) => { let f = path.join(D, decodeURIComponent(p)); if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html'); return fs.existsSync(f) ? f : null; };
 
