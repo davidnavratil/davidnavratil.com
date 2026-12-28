@@ -45,7 +45,7 @@ assert '#poptavka' not in cisla
 
 metoda = sekce('metoda')
 metoda = nahrad(metoda, '<p class="eyebrow">Co stojí za každým vystoupením</p>', '<p class="eyebrow">Jak katalog funguje</p>')
-metoda = nahrad(metoda, '<h2 id="metoda-title">Mapa [[sily]]&nbsp;sil <em>s&nbsp;výhledem do roku 2031</em></h2>',
+metoda = nahrad(metoda, '<h2 id="metoda-title">Mapa [[sily]]&nbsp;sil <em>s&nbsp;výhledem do roku 2032</em></h2>',
                 '<h2 id="metoda-title">Podle čeho poznáme, <em>která budoucnost přichází</em></h2>')
 metoda = nahrad(metoda, '<p>O&nbsp;stárnutí, AI, klimatu i&nbsp;geopolitice se píšou samostatné knihy a&nbsp;pořádají samostatné konference. Katalog Megatrendy a&nbsp;nejistoty je dává na jednu mapu, protože firma je potkává všechny najednou.</p>',
                 '<p>Každá [[z_sily]]&nbsp;sil má v&nbsp;katalogu vlastní kartu s&nbsp;ověřenými čísly, hypotézami a&nbsp;ukazateli. Karty vznikají podle tří pravidel.</p>')
@@ -65,17 +65,17 @@ rozcesti = f"""<section class="section rozcesti" id="rozcesti" aria-label="Pří
 hero = f"""<section class="hero mega-hero" aria-labelledby="mega-title">
       <div class="wrap mega-top">
         <div class="mega-text">
-          <p class="eyebrow">Katalog · horizont 2031 · stav [[stav]]</p>
+          <p class="eyebrow">Katalog · horizont 2032 · stav [[stav]]</p>
           <h1 id="mega-title">Megatrendy a&nbsp;{sprej('nejistoty', 1.12)}</h1>
           <div class="mega-lead one">
-            <p>Katalog sleduje, co se do roku 2031 stane s&nbsp;penězi, prací, technologiemi a&nbsp;státem, a&nbsp;předem říká, podle čeho poznáme, že se mýlí. Každé číslo má zdroj, každá teze podmínku, za které neplatí.</p>
+            <p>Katalog sleduje, co se do roku 2032 stane s&nbsp;penězi, prací, technologiemi a&nbsp;státem, a&nbsp;předem říká, podle čeho poznáme, že se směr působení mění. Každé číslo má zdroj, každá teze podmínku, za které neplatí.</p>
             <p>O&nbsp;stárnutí, AI, klimatu i&nbsp;geopolitice se píšou samostatné knihy a&nbsp;pořádají samostatné konference. Katalog je dává na jednu mapu, protože firma je potkává všechny najednou.</p>
           </div>
           <div class="hero-actions"><a class="button" href="#mapa">Prohlédnout mapu</a><a class="button ghost" href="/prednasky/">Přednášky a&nbsp;debaty nad katalogem</a></div>
           <div class="hero-person"><img src="/images/prednasky/foto-gesto.jpg" width="46" height="46" alt=""><div><strong>David Navrátil</strong><span>Hlavní ekonom České spořitelny · katalog sestavuje a&nbsp;pravidelně aktualizuje</span></div></div>
         </div>
         <dl class="mega-stats">
-          <div><dt>[[sily]]</dt><dd>sil s&nbsp;výhledem do roku 2031</dd></div>
+          <div><dt>[[sily]]</dt><dd>sil s&nbsp;výhledem do roku 2032</dd></div>
           <div><dt>[[trendy]]</dt><dd>trendů: směr známe</dd></div>
           <div><dt>[[nejistoty]]</dt><dd>nejistot: rozhodnou data</dd></div>
           <div><dt>[[tvrzeni]]</dt><dd>tvrzení se zdrojem a&nbsp;stupněm spolehlivosti</dd></div>

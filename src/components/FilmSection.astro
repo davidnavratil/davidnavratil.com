@@ -1,5 +1,5 @@
 ---
-// Film „Svět se nemění po kapitolách“, verze v3: jedna minuta, bez zvuku, jen česky. Jedna verze na úvodu i na Megatrendech.
+// Film „Svět se nemění po kapitolách“, verze v3: jedna minuta, s hudbou (ElevenLabs, 28. 12. 2026), bez mluveného slova, jen česky. Jedna verze na úvodu i na Megatrendech.
 // Záběry jsou z Mixkit. Pozor na licenci: 11 ze 14 klipů má na stránce Mixkit licenci jen pro osobní užití.
 // David o tom ví a klipy 8. 12. 2026 ponechal (zápis: megatrends/04_vystupy/video_intro/zdroje/ZDROJE.txt v pracovním prostoru).
 // Film se vyrábí mimo web (keynote-library/video/film-web-2026-12-08/film.py). Seznam čísel pod ním vzniká
@@ -10,7 +10,7 @@ import { useTranslations } from '../i18n/utils';
 
 interface Props { /** Dřívější rozlišení krátké a plné verze; od verze v3 je film jeden a hodnota se nepoužívá. */ verze?: string }
 const t = useTranslations(Astro.currentLocale);
-const popisFilmu = `Krátký film bez zvuku: ${cisla.length} čísel z oblastí ${[...new Set(cisla.map((c) => c.oblast.toLowerCase()))].join(', ')}. Všechna čísla jsou vypsaná v seznamu vedle filmu.`;
+const popisFilmu = `Krátký film s hudbou, bez mluveného slova: ${cisla.length} čísel z oblastí ${[...new Set(cisla.map((c) => c.oblast.toLowerCase()))].join(', ')}. Všechna čísla jsou vypsaná v seznamu vedle filmu.`;
 ---
 
 <section class="film pruh" aria-labelledby="film-title">
@@ -34,11 +34,10 @@ const popisFilmu = `Krátký film bez zvuku: ${cisla.length} čísel z oblastí 
     <div class="film-box">
       <video
         class="film-video"
-        data-src="/video/svet-se-nemeni-po-kapitolach-v3.mp4"
+        data-src="/video/svet-se-nemeni-po-kapitolach-v3-hudba.mp4"
         poster="/video/svet-plakat-v3.webp"
         width="1280"
         height="720"
-        muted
         playsinline
         preload="none"
         aria-label={popisFilmu}
@@ -66,6 +65,8 @@ const popisFilmu = `Krátký film bez zvuku: ${cisla.length} čísel z oblastí 
     display: flex; align-items: center; justify-content: center;
   }
   .film-play:hover { background: var(--c-text); }
+  /* display: flex výše by jinak přebil atribut hidden a tlačítko by po spuštění zůstalo přes film */
+  .film-play[hidden] { display: none; }
 
   .film-cisla { margin-top: 14px; font-size: 17px; }
   .film-cisla summary { cursor: pointer; list-style-position: outside; }

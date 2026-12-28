@@ -95,7 +95,7 @@ for a,b in KF.items(): script=script.replace("'"+a+"'","'"+b+"'")
 os.makedirs(S+'astro/src/data',exist_ok=True); os.makedirs(S+'astro/src/pages',exist_ok=True)
 open(S+'astro/src/data/prednasky.html','w',encoding='utf8').write(markup)
 title='David Navrátil: scénáře budoucnosti pro konference a vedení firem'
-desc='Přednášky a strategické debaty Davida Navrátila o megatrendech, scénářích a odolnosti firem do roku 2031. Více možných budoucností a čísla, podle kterých poznáte, která přichází.'
+desc='Přednášky a strategické debaty Davida Navrátila o megatrendech, scénářích a odolnosti firem do roku 2032. Více možných budoucností a čísla, podle kterých poznáte, která přichází.'
 astro=f'''---
 // Prodejní stránka přednášek a strategických debat (scénářové plánování).
 // Obsah je v src/data/prednasky.html, aby se text dal upravovat bez zásahu do kódu.

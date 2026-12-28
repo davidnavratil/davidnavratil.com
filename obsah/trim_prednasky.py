@@ -19,6 +19,9 @@ kratky=('<div class="method-short">\n          '+m.group(0)+'\n        </div>\n 
  '<p class="method-more"><a href="/megatrendy/">Celá mapa [[sily]]&nbsp;sil a&nbsp;příklad jednoho rozcestí <span aria-hidden="true">→</span></a></p>\n      </div>\n    ')
 h=h[:a]+kratky+h[b:]
 assert 'pole-panel' not in h and 'fork-ex' not in h
+# Úvodní odstavec bloku je na /megatrendy celý; tady stačí jedna věta v první osobě.
+a='<p>O&nbsp;stárnutí, AI, klimatu i&nbsp;geopolitice se píšou samostatné knihy a&nbsp;pořádají samostatné konference. Katalog Megatrendy a&nbsp;nejistoty je dává na jednu mapu, protože firma je potkává všechny najednou.</p>'; assert h.count(a)==1
+h=h.replace(a,'<p>Stárnutí, AI, klima i&nbsp;geopolitiku dávám na jednu mapu, protože firma je potkává všechny najednou.</p>')
 # Na mobilu zůstává po opuštění úvodu dole tlačítko k poptávce (schová se u formuláře).
 a='<section class="section contact" id="poptavka"'; assert h.count(a)==1
 h=h.replace(a,'<a class="cta-dock" href="#poptavka" id="cta-dock" hidden>Domluvit vystoupení <span aria-hidden="true">→</span></a>\n    '+a)

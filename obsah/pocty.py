@@ -15,7 +15,7 @@ out = sys.argv[3].rstrip('/') + '/'
 p = dict(frag['pocty'])                       # síly, trendy, nejistoty, vazby, svazky tak, jak je kreslí mapa
 p['verze'] = mapa['verze']                    # den, ke kterému katalog je (RRRR-MM-DD)
 p['tvrzeni_pouzita'] = mapa['pocty']['tvrzeni_pouzita']   # tvrzení použitá v kartách (rozhodnutí Davida z 8. 12. 2026)
-p['vyhled'] = 2031
+p['vyhled'] = 2032
 # Síly podle oblastí pro animaci „pole karet“ na /megatrendy: [oblast, trendů, nejistot], pořadí jako v animaci.
 c = collections.Counter((f['oblast'], f['typ'] == 'trend') for f in mapa['faktory'])
 PORADI = ['Společnost', 'Ekonomika', 'Technologie', 'Regulace a politika', 'Fyzický svět']

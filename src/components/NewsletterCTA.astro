@@ -16,7 +16,7 @@ const values = (['newsletter.value1', 'newsletter.value2', 'newsletter.value3', 
     </div>
     <div class="newsletter-side">
       <ul class="newsletter-values">
-        {values.map((v) => <li>{v}</li>)}
+        {values.map((v) => <li set:html={v} />)}
       </ul>
       <a href="https://davidnavratil.substack.com/subscribe" target="_blank" rel="noopener" class="btn btn--ink newsletter-btn">{t('newsletter.cta')}</a>
       <p class="newsletter-note">{t('newsletter.note')}</p>
@@ -34,6 +34,7 @@ const values = (['newsletter.value1', 'newsletter.value2', 'newsletter.value3', 
   .newsletter-lead { margin: 22px 0 0; max-width: 30em; font-size: 20px; font-weight: 500; }
   .newsletter-values { margin: 0 0 26px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 18px; font-weight: 500; }
   .newsletter-values li { padding-left: 22px; position: relative; }
+  .newsletter-values li :global(a) { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
   .newsletter-values li::before { content: ''; position: absolute; left: 0; top: .72em; width: 12px; height: 3px; background: var(--c-ink); }
   .newsletter-btn { font-size: 19px; min-height: 56px; padding-inline: 30px; }
   .newsletter-btn:hover { background: #fff !important; border-color: #fff !important; color: var(--c-ink) !important; }

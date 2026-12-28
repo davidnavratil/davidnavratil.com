@@ -27,8 +27,8 @@ POLE_STARE = [  # obálka /prednasky nese starší kopii téhož skriptu (animac
 STRANKY = {
 'prednasky': SPOLECNE + POLE_STARE + [
     ("import surovy from '../data/prednasky.html?raw';", "import surovy from '../../data/en/prednasky.html?raw';"),
-    ('<Base title="David Navrátil: scénáře budoucnosti pro konference a vedení firem" description="Přednášky a strategické debaty Davida Navrátila o megatrendech, scénářích a odolnosti firem do roku 2031. Více možných budoucností a čísla, podle kterých poznáte, která přichází." image="/images/og/prednasky.jpg">',
-     '<Base title="David Navrátil: future scenarios for conferences and leadership teams" description="Keynotes and strategy sessions by David Navrátil, Chief Economist of Česká spořitelna, on megatrends, scenarios and corporate resilience to 2031. Several possible futures and the numbers that tell you which one is coming." image="/images/og/en-prednasky.jpg">'),
+    ('<Base title="David Navrátil: scénáře budoucnosti pro konference a vedení firem" description="Přednášky a strategické debaty Davida Navrátila o megatrendech, scénářích a odolnosti firem do roku 2032. Více možných budoucností a čísla, podle kterých poznáte, která přichází." image="/images/og/prednasky.jpg">',
+     '<Base title="David Navrátil: future scenarios for conferences and leadership teams" description="Keynotes and strategy sessions by David Navrátil, Chief Economist of Česká spořitelna, on megatrends, scenarios and corporate resilience to 2032. Several possible futures and the numbers that tell you which one is coming." image="/images/og/en-prednasky.jpg">'),
     ("'Zajímá mě téma „' + a.dataset.topic + '“'", "'I am interested in the topic “' + a.dataset.topic + '”'"),
     ("'Vyplňte prosím tento údaj.'", "'Please fill in this field.'"),
     ("zprava('Odesílá se…');", "zprava('Sending…');"),
@@ -58,9 +58,9 @@ STRANKY = {
     ("import uvod from '../data/megatrendy-uvod.html?raw';", "import uvod from '../../data/en/megatrendy-uvod.html?raw';"),
     ("import obsah from '../data/megatrendy.html?raw';", "import obsah from '../../data/en/megatrendy.html?raw';"),
     ("import pocty from '../data/katalog-pocty.json';", "import pocty from '../../data/katalog-pocty.json';"),
-    ("d('Megatrendy a nejistoty: mapa [[sily]] sil do roku 2031 | David Navrátil')", "d('Megatrends and uncertainties: a map of [[sily]] forces to 2031 | David Navrátil')"),
-    ("d('Katalog [[trendy]] trendů a [[nejistoty]] nejistot s výhledem do roku 2031: co se děje s penězi, prací, technologiemi a státem a podle čeho poznáme, že se mýlíme. Každé číslo má zdroj.')",
-     "d('A catalogue of [[trendy]] trends and [[nejistoty]] uncertainties looking ahead to 2031: what is happening to money, work, technology and the state, and how we will know we are wrong. Every number has a source.')"),
+    ("d('Megatrendy a nejistoty: mapa [[sily]] sil do roku 2032 | David Navrátil')", "d('Megatrends and uncertainties: a map of [[sily]] forces to 2032 | David Navrátil')"),
+    ("d('Katalog [[trendy]] trendů a [[nejistoty]] nejistot s výhledem do roku 2032: co se děje s penězi, prací, technologiemi a státem a podle čeho poznáme, že se mýlíme. Každé číslo má zdroj.')",
+     "d('A catalogue of [[trendy]] trends and [[nejistoty]] uncertainties looking ahead to 2032: what is happening to money, work, technology and the state, and how we will know we are wrong. Every number has a source.')"),
     ('image="/images/og/megatrendy.jpg"', 'image="/images/og/en-megatrendy.jpg"'),
     ('  <FilmSection />\n', ''),  # film je česky
     ("det.setAttribute('aria-label', 'Detail síly');", "det.setAttribute('aria-label', 'Force detail');"),

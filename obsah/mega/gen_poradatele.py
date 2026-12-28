@@ -14,16 +14,16 @@ def nbsp(t):
 vbig = pr[pr.index('<a class="vbig"'):pr.index('</a>', pr.index('<a class="vbig"')) + 4]
 t = pr[pr.index('id="temata"'):pr.index('id="formaty"')]
 temata = re.findall(r'<h3[^>]*>(.*?)</h3>', t)
-assert len(temata) == 7
+assert len(temata) == 8
 
 BIO = [
     ('Krátké', 'do programu, na pozvánku',
-     'David Navrátil je hlavní ekonom České spořitelny a spoluautor Indexu prosperity a finančního zdraví i projektu Silnější regiony. K prognózám přidává scénáře: ukazuje několik možných budoucností, podle jakých čísel poznáme, která se blíží, a jak se připravit na kteroukoli z nich.'),
+     'David Navrátil je hlavní ekonom České spořitelny, autor newsletteru Peníze, procenta a prosperita. Podílí se na přípravě Indexu prosperity a finančního zdraví i projektu Silnější regiony. K prognózám přidává scénáře: ukazuje několik možných budoucností, podle jakých čísel poznáme, která se blíží, a jak se připravit na kteroukoli z nich.'),
     ('Střední', 'na web akce, do tiskové zprávy',
      'David Navrátil je hlavní ekonom České spořitelny, kde od roku 2008 vede tým ekonomických a strategických analýz. '
      'Rodák z Ostravska začínal v České národní bance. '
-     'Složitá témata vysvětluje ostravskou kadencí, napřímo a bez mlhy. '
-     'Je spoluautorem Indexu prosperity a finančního zdraví a projektu Silnější regiony, které ukazují, v čem Česko a jeho regiony zaostávají a kde mají náskok. '
+     'Složitá témata vysvětluje ostravskou kadencí, napřímo a v kontextu. '
+     'Podílí se na Indexu prosperity a finančního zdraví a projektu Silnější regiony, které ukazují, v čem Česko a jeho regiony zaostávají a kde mají náskok. '
      'Zajímá ho, jak udržet prosperitu v době polykrize, kdy se stárnutí, umělá inteligence, drahá energie a válka potkávají najednou. '
      'K prognóze přidává scénáře různých budoucností a cestu přes odolnost a schopnost reinvence: umět včas změnit to, co přestalo fungovat. '
      'Mluví lidsky, s čísly, která si lidé pamatují ještě cestou domů, a s humorem, který neubírá na přesnosti. '
@@ -32,7 +32,7 @@ BIO = [
      'David Navrátil je hlavní ekonom České spořitelny. '
      'Rodák z Ostravska vystudoval VŠB-TU Ostrava, začínal jako analytik v České národní bance, do České spořitelny přešel v roce 2004 a od roku 2008 je jejím hlavním ekonomem a vede tým ekonomických a strategických analýz. '
      'Z Ostravy si přivezl kadenci a zvyk říkat věci napřímo, a tak i složitá témata vysvětluje bez mlhy a bez strašení. '
-     'Je spoluautorem Indexu prosperity a finančního zdraví, který porovnává Česko s Evropou, a projektu Silnější regiony, který hledá, proč se některým regionům daří lépe, než by napovídala jejich výchozí pozice. '
+     'Podílí se na Indexu prosperity a finančního zdraví, který porovnává Česko s Evropou, a projektu Silnější regiony, který hledá, proč se některým regionům daří lépe, než by napovídala jejich výchozí pozice. '
      'Zajímá ho, jak podpořit prosperitu v době polykrize. '
      'Sestavuje proto katalog Megatrendy a nejistoty a u každé nejistoty předem určuje, podle čeho se pozná, kam se věci hýbou. '
      'Na konferencích a ve strategických debatách s vedením firem ukazuje scénáře různých budoucností a cestu přes odolnost a schopnost reinvence. '
@@ -132,7 +132,7 @@ markup = f'''<div class="pr">
 {temata_html}
         </ol>
         <div class="facts">
-          <div><h3>Přednáška</h3><p>Konference a&nbsp;firemní akce, 40&nbsp;až 60&nbsp;minut včetně prostoru pro otázky.</p></div>
+          <div><h3>Přednáška</h3><p>Konference a&nbsp;firemní akce, 20&nbsp;až 60&nbsp;minut včetně prostoru pro otázky.</p></div>
           <div><h3>Strategická debata</h3><p>S&nbsp;vedením firmy u&nbsp;jednoho stolu, 2&nbsp;až 3&nbsp;hodiny.</p></div>
           <div><h3>Publikum</h3><p>Od jednoho stolu v&nbsp;zasedačce po zaplněný sál; formát se přizpůsobí počtu židlí.</p></div>
         </div>
